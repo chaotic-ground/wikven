@@ -14,10 +14,10 @@
 	},
 	"require-dev": {
 		"chaotic-ground/mago-mediawiki-style": "^0.1",
-		"mediawiki/mediawiki-codesniffer": "52.0.1",
+		"mediawiki/mediawiki-codesniffer": "52.0.2",
 		"mediawiki/mediawiki-phan-config": "0.20.0",
 		"mediawiki/minus-x": "2.0.1",
-		"phpro/grumphp": "2.26.0"
+		"phpro/grumphp": "2.27.2"
 	},
 	"repositories": [
 		{
