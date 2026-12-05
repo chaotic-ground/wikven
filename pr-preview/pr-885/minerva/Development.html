@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Development - Wikven</title>
-<script>(function(){var className="client-js minerva-badge-clientpref-0 skin-theme-clientpref-day mf-font-size-clientpref-regular skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )my_wikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Development","wgTitle":"Development","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Development","wgRelevantArticleId":0,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSAcceptLanguageList":[],"wgParsoidHtmlVersion":"2.8.0","wgTranslatePageTranslation":"source","wgTranslatePageTranslationGroup":"page-Development","wgTranslatePriorityLanguages":[],"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true,"wgMinervaPermissions":{"watchable":true,"watch":false},"wgMinervaFeatures":{"donateBanner":false,"donate":true,"mobileOptionsLink":false,"categories":false,"pageIssues":false,"talkAtTop":true,"historyInPageActions":true,"overflowSubmenu":true,"tabsOnSpecials":true,"mainMenuExpanded":true,"minimal":false},"wgMinervaDownloadNamespaces":[0]};
+<script>(function(){var className="client-js minerva-badge-clientpref-0 skin-theme-clientpref-day mf-font-size-clientpref-regular skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )my_wikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Development","wgTitle":"Development","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Development","wgRelevantArticleId":0,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSAcceptLanguageList":[],"wgTranslatePageTranslation":"source","wgTranslatePageTranslationGroup":"page-Development","wgTranslatePriorityLanguages":[],"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true,"wgMinervaPermissions":{"watchable":true,"watch":false},"wgMinervaFeatures":{"donateBanner":false,"donate":true,"mobileOptionsLink":false,"categories":false,"pageIssues":false,"talkAtTop":true,"historyInPageActions":true,"overflowSubmenu":true,"tabsOnSpecials":true,"mainMenuExpanded":true,"minimal":false},"wgMinervaDownloadNamespaces":[0]};
 RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.options":"loading","ext.translate.tag.languages":"ready","ext.pygments":"ready","skins.minerva.styles":"ready","skins.minerva.content.styles.images":"ready","mediawiki.hlist":"ready","skins.minerva.codex.styles":"ready","skins.minerva.icons":"ready","skins.minerva.mainMenu.advanced.icons":"ready","ext.translate.edit.documentation.styles":"ready","ext.translate":"ready","ext.Wikven.minervaStyles":"ready","ext.Wikven.styles":"ready","mobile.init.styles":"ready"};RLPAGEMODULES=[];</script>
 <script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
 }];});});</script>
@@ -15,6 +15,7 @@ RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.option
 <meta name="robots" content="noindex,follow,max-image-preview:standard">
 <meta name="format-detection" content="telephone=no">
 <meta name="google-site-verification" content="2rzhjoB0M6oJLKFCyvqcW6_SGAkxpf7o4RIWOGfpfPY">
+<meta name="description" content="This page explains how Wikven is built, for people who want to work on it. Wikven is a MediaWiki extension plus a handful of maintenance scripts that turn a directory...">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23157f93%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2223%22%20font-family%3D%22sans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EW%3C%2Ftext%3E%3C%2Fsvg%3E">
@@ -38,12 +39,13 @@ RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.option
 <meta property="og:title" content="Development">
 <meta property="og:site_name" content="Wikven">
 <meta property="og:url" content="https://chaotic-ground.github.io/wikven/Development.html">
+<meta property="og:description" content="This page explains how Wikven is built, for people who want to work on it. Wikven is a MediaWiki extension plus a handful of maintenance scripts that turn a directory...">
 <meta property="og:image" content="https://chaotic-ground.github.io/wikven/assets/img-0d4a6695d20b.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:modified_time" content="2026-10-09T22:21:50Z">
 <meta property="article:published_time" content="2026-10-09T22:21:50Z">
-<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"Article","name":"Development - Wikven","headline":"Development - Wikven","mainEntityOfPage":"Development","identifier":"https:\/\/chaotic-ground.github.io\/wikven\/Development.html","url":"https:\/\/chaotic-ground.github.io\/wikven\/Development.html","dateModified":"2026-10-09T22:21:50Z","datePublished":"2026-10-09T22:21:50Z","image":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-0d4a6695d20b.png","width":1200,"height":630},"author":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"publisher":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/chaotic-ground.github.io\/wikven\/Search.html?search={search_term}","query-input":"required name=search_term"}}</script>
+<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"Article","name":"Development - Wikven","headline":"Development - Wikven","mainEntityOfPage":"Development","identifier":"https:\/\/chaotic-ground.github.io\/wikven\/Development.html","url":"https:\/\/chaotic-ground.github.io\/wikven\/Development.html","description":"This page explains how Wikven is built, for people who want to work on it. Wikven is a MediaWiki extension plus a handful of maintenance scripts that turn a directory...","dateModified":"2026-10-09T22:21:50Z","datePublished":"2026-10-09T22:21:50Z","image":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-0d4a6695d20b.png","width":1200,"height":630},"author":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"publisher":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/chaotic-ground.github.io\/wikven\/Search.html?search={search_term}","query-input":"required name=search_term"}}</script>
 <link rel="stylesheet" href="./assets/webfonts.css"><link rel="stylesheet" href="./assets/site.styles.css"></head>
 <body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Development rootpage-Development skin-minerva action-view skin--responsive minerva--history-page-action-enabled">
 <div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><div id="mw-mf-viewport">
@@ -220,250 +222,168 @@ Wikven
 				
 			</div>
 			<div id="bodyContent" class="content">
-				<div id="mw-content-text" class="mw-body-content"><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.2.0" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none"/><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div><ul><li class="toclevel-1 tocsection-1"><a href="#Architecture"><span class="tocnumber">1</span> <span class="toctext">Architecture</span></a></li><li class="toclevel-1 tocsection-2"><a href="#Building_the_image"><span class="tocnumber">2</span> <span class="toctext">Building the image</span></a></li><li class="toclevel-1 tocsection-3"><a href="#Running_a_build"><span class="tocnumber">3</span> <span class="toctext">Running a build</span></a></li><li class="toclevel-1 tocsection-4"><a href="#The_build_pipeline"><span class="tocnumber">4</span> <span class="toctext">The build pipeline</span></a><ul><li class="toclevel-2 tocsection-5"><a href="#Phase_1:_filling_the_wiki"><span class="tocnumber">4.1</span> <span class="toctext">Phase 1: filling the wiki</span></a></li><li class="toclevel-2 tocsection-6"><a href="#Phase_2:_one_pass_per_skin"><span class="tocnumber">4.2</span> <span class="toctext">Phase 2: one pass per skin</span></a></li></ul></li><li class="toclevel-1 tocsection-7"><a href="#Configuration"><span class="tocnumber">5</span> <span class="toctext">Configuration</span></a></li><li class="toclevel-1 tocsection-8"><a href="#Why_these_steps_exist"><span class="tocnumber">6</span> <span class="toctext">Why these steps exist</span></a></li><li class="toclevel-1 tocsection-9"><a href="#Third-party_extensions_and_skins"><span class="tocnumber">7</span> <span class="toctext">Third-party extensions and skins</span></a></li><li class="toclevel-1 tocsection-10"><a href="#Standalone_binary"><span class="tocnumber">8</span> <span class="toctext">Standalone binary</span></a></li><li class="toclevel-1 tocsection-11"><a href="#Tests"><span class="tocnumber">9</span> <span class="toctext">Tests</span></a></li><li class="toclevel-1 tocsection-12"><a href="#Continuous_integration"><span class="tocnumber">10</span> <span class="toctext">Continuous integration</span></a></li></ul></div>
+				<div id="mw-content-text" class="mw-body-content"><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#Architecture"><span class="tocnumber">1</span> <span class="toctext">Architecture</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Building_the_image"><span class="tocnumber">2</span> <span class="toctext">Building the image</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Running_a_build"><span class="tocnumber">3</span> <span class="toctext">Running a build</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#The_build_pipeline"><span class="tocnumber">4</span> <span class="toctext">The build pipeline</span></a>
+<ul>
+<li class="toclevel-2 tocsection-5"><a href="#Phase_1:_filling_the_wiki"><span class="tocnumber">4.1</span> <span class="toctext">Phase 1: filling the wiki</span></a></li>
+<li class="toclevel-2 tocsection-6"><a href="#Phase_2:_one_pass_per_skin"><span class="tocnumber">4.2</span> <span class="toctext">Phase 2: one pass per skin</span></a></li>
+</ul>
+</li>
+<li class="toclevel-1 tocsection-7"><a href="#Configuration"><span class="tocnumber">5</span> <span class="toctext">Configuration</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Why_these_steps_exist"><span class="tocnumber">6</span> <span class="toctext">Why these steps exist</span></a></li>
+<li class="toclevel-1 tocsection-9"><a href="#Third-party_extensions_and_skins"><span class="tocnumber">7</span> <span class="toctext">Third-party extensions and skins</span></a></li>
+<li class="toclevel-1 tocsection-10"><a href="#Standalone_binary"><span class="tocnumber">8</span> <span class="toctext">Standalone binary</span></a></li>
+<li class="toclevel-1 tocsection-11"><a href="#Tests"><span class="tocnumber">9</span> <span class="toctext">Tests</span></a></li>
+<li class="toclevel-1 tocsection-12"><a href="#Continuous_integration"><span class="tocnumber">10</span> <span class="toctext">Continuous integration</span></a></li>
+</ul>
+</div>
 
-<div class="mw-pt-languages noprint navigation-not-searchable" lang="en" dir="ltr" typeof="mw:Extension/languages" about="#mwt1" id="mwAw" data-mw='{"name":"languages","attrs":{}}'><div class="mw-pt-languages-label">Other languages:</div><ul class="mw-pt-languages-list"><li><span class="mw-pt-languages-ui mw-pt-languages-selected mw-pt-progress mw-pt-progress--complete" lang="en" dir="ltr">English</span></li>
-<li><a href="https://chaotic-ground.github.io/index.php/Development/ko.html" class="mw-pt-progress mw-pt-progress--complete" title="개발 (100% translated)" lang="ko" dir="ltr">한국어</a></li></ul></div>
-<meta typeof="mw:Annotation/translate" id="mwBA" data-mw='{"rangeId":"mwa40","extendedRange":false,"wtOffsets":[23,34]}'/>
-<!--T:1-->
-<p id="mwBQ">This page explains how <span about="#mwt2" typeof="mw:Transclusion" id="mwBg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> is built, for people who want to work on it. <span about="#mwt3" typeof="mw:Transclusion" id="mwBw" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> is a <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt5" rel="mw:ExtLink" href="https://www.mediawiki.org/wiki/Special:MyLanguage/MediaWiki" class="external text" id="mwCg" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwCA\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa3\",\"extendedRange\":false,\"wtOffsets\":[146,161]}&apos;/>https://www.mediawiki.org/wiki/Special:MyLanguage/MediaWiki&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwCQ\" data-mw=&apos;{\"wtOffsets\":[220,227]}&apos;/>"}]]}'>MediaWiki</a> extension plus a handful of maintenance scripts that turn a directory of wikitext into a static website; it does not add a new rendering engine, it drives MediaWiki itself and then captures the result. If you are writing an extension or skin that has to survive a build rather than working on <span about="#mwt4" typeof="mw:Transclusion" id="mwCw" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> itself, <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt6" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Writing_an_extension" title="Special:MyLanguage/Writing an extension" id="mwDg" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwDA\" data-mw=&apos;{\"attrs\":{\"name\":\"2\"},\"rangeId\":\"mwa2\",\"extendedRange\":false,\"wtOffsets\":[555,570]}&apos;/>Special:MyLanguage/Writing an extension&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwDQ\" data-mw=&apos;{\"wtOffsets\":[609,616]}&apos;/>"}]]}'>Writing an extension</a> is the page for that.</p>
-
-</section><section data-mw-section-id="1" id="mwDw" aria-labelledby="Architecture"><div class="mw-heading mw-heading2"><h2 id="Architecture">Architecture</h2></div> <!--T:2-->
-
-<!--T:3-->
-<p id="mwEA">A <span about="#mwt7" typeof="mw:Transclusion" id="mwEQ" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> build has four moving parts:</p>
-
-<!--T:4-->
-<ul id="mwEg"><li id="mwEw">The <b id="mwFA">extension</b> (<code id="mwFQ">extension.json</code>, <code id="mwFg">includes/</code>). It registers <span about="#mwt8" typeof="mw:Transclusion" id="mwFw" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span>'s configuration and a few hooks that adapt MediaWiki's output for a static host: hiding the edit/history UI and the sidebar's wiki-only links, swapping footer links for the configured <code id="mwGA">WikvenFooterUrl</code>/<code id="mwGQ">WikvenEditUrl</code>/<code id="mwGg">WikvenHistoryUrl</code>, and rewriting internal URLs so they point at <code id="mwGw">.html</code> files instead of <code id="mwHA">index.php?title=</code>.</li>
-<li id="mwHQ">The <b id="mwHg">maintenance scripts</b> (<code id="mwHw">maintenance/</code>). These are the build pipeline, described below.</li>
-<li id="mwIA"><b id="mwIQ"><code id="mwIg">WikvenSettings.php</code></b>. The <code id="mwIw">LocalSettings.php</code> the build runs under: it loads the configuration, detects the image backend, and applies <span about="#mwt9" typeof="mw:Transclusion" id="mwJA" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span>'s defaults.</li>
-<li id="mwJQ">The <b id="mwJg"><code id="mwJw">bin/entrypoint</code></b> script and <b id="mwKA"><code id="mwKQ">Dockerfile</code></b>. They package MediaWiki plus the extension into an image whose default command runs one build.</li></ul>
-
-</section><section data-mw-section-id="2" id="mwKg" aria-labelledby="Building_the_image"><div class="mw-heading mw-heading2"><h2 id="Building_the_image">Building the image</h2></div> <!--T:5-->
-<meta typeof="mw:Annotation/translate/End" id="mwKw" data-mw='{"wtOffsets":[1758,1770]}'/>
-
-<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt10" id="mwLA" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\ndocker build --tag wikven .\n"}}'><pre id="mwLQ"><span id="mwLg"></span>docker<span class="w" id="mwLw"> </span>build<span class="w" id="mwMA"> </span>--tag<span class="w" id="mwMQ"> </span>wikven<span class="w" id="mwMg"> </span>.
+<div class="mw-pt-languages noprint navigation-not-searchable" lang="en" dir="ltr"><div class="mw-pt-languages-label">Other languages:</div><ul class="mw-pt-languages-list"><li><span class="mw-pt-languages-ui mw-pt-languages-selected mw-pt-progress mw-pt-progress--complete" lang="en" dir="ltr">English</span></li>
+<li><a href="./Development/ko.html" class="mw-pt-progress mw-pt-progress--complete" title="개발 (100% translated)" lang="ko" dir="ltr">한국어</a></li></ul></div>
+<p>This page explains how Wikven is built, for people who want to work on it. Wikven is a <a class="external text" href="https://www.mediawiki.org/wiki/Special:MyLanguage/MediaWiki">MediaWiki</a> extension plus a handful of maintenance scripts that turn a directory of wikitext into a static website; it does not add a new rendering engine, it drives MediaWiki itself and then captures the result. If you are writing an extension or skin that has to survive a build rather than working on Wikven itself, <a href="./Writing_an_extension.html" title="Special:MyLanguage/Writing an extension">Writing an extension</a> is the page for that.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Architecture">Architecture</h2></div>
+<p>A Wikven build has four moving parts:
+</p>
+<ul><li>The <b>extension</b> (<code>extension.json</code>, <code>includes/</code>). It registers Wikven's configuration and a few hooks that adapt MediaWiki's output for a static host: hiding the edit/history UI and the sidebar's wiki-only links, swapping footer links for the configured <code>WikvenFooterUrl</code>/<code>WikvenEditUrl</code>/<code>WikvenHistoryUrl</code>, and rewriting internal URLs so they point at <code>.html</code> files instead of <code>index.php?title=</code>.</li>
+<li>The <b>maintenance scripts</b> (<code>maintenance/</code>). These are the build pipeline, described below.</li>
+<li><b><code>WikvenSettings.php</code></b>. The <code>LocalSettings.php</code> the build runs under: it loads the configuration, detects the image backend, and applies Wikven's defaults.</li>
+<li>The <b><code>bin/entrypoint</code></b> script and <b><code>Dockerfile</code></b>. They package MediaWiki plus the extension into an image whose default command runs one build.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Building_the_image">Building the image</h2></div>
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span>docker<span class="w"> </span>build<span class="w"> </span>--tag<span class="w"> </span>wikven<span class="w"> </span>.
 </pre></div>
-
-<meta typeof="mw:Annotation/translate" id="mwMw" data-mw='{"rangeId":"mwa41","extendedRange":false,"wtOffsets":[1856,1867]}'/>
-<!--T:6-->
-<p id="mwNA">The <code id="mwNQ">Dockerfile</code> is <code id="mwNg">FROM mediawiki</code>. It adds Composer (for fetching third-party components at bake time) and the image tools <code id="mwNw">rsvg-convert</code> and ImageMagick's JPEG and WebP delegates, fetches the three extensions <span about="#mwt11" typeof="mw:Transclusion" id="mwOA" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> bundles beyond MediaWiki's own (<a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt12" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Extensions" title="Special:MyLanguage/Extensions" id="mwOw" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwOQ\" data-mw=&apos;{\"attrs\":{\"name\":\"2\"},\"rangeId\":\"mwa5\",\"extendedRange\":false,\"wtOffsets\":[2172,2187]}&apos;/>Special:MyLanguage/Extensions&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwOg\" data-mw=&apos;{\"wtOffsets\":[2216,2223]}&apos;/>"}]]}'>SifterSearch, Translate and UniversalLanguageSelector</a>), copies the extension into <code id="mwPA">/var/www/html/extensions/Wikven</code>, copies <code id="mwPQ">WikvenSettings.php</code> into the MediaWiki root, and sets the <code id="mwPg">bin/entrypoint</code> script as the image's entry point.</p>
-
-</section><section data-mw-section-id="3" id="mwPw" aria-labelledby="Running_a_build"><div class="mw-heading mw-heading2"><h2 id="Running_a_build">Running a build</h2></div> <!--T:7-->
-<meta typeof="mw:Annotation/translate/End" id="mwQA" data-mw='{"wtOffsets":[2528,2540]}'/>
-
-<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt13" id="mwQQ" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\ndocker run --rm \\\n  -v \"$(pwd)/docs:/workspace/src\" \\\n  -v \"$(pwd)/dist:/workspace/dist\" \\\n  wikven\n"}}'><pre id="mwQg"><span id="mwQw"></span>docker<span class="w" id="mwRA"> </span>run<span class="w" id="mwRQ"> </span>--rm<span class="w" id="mwRg"> </span><span class="se" id="mwRw">\</span>
-<span class="w" id="mwSA">  </span>-v<span class="w" id="mwSQ"> </span><span class="s2" id="mwSg">"</span><span class="k" id="mwSw">$(</span><span class="nb" id="mwTA">pwd</span><span class="k" id="mwTQ">)</span><span class="s2" id="mwTg">/docs:/workspace/src"</span><span class="w" id="mwTw"> </span><span class="se" id="mwUA">\</span>
-<span class="w" id="mwUQ">  </span>-v<span class="w" id="mwUg"> </span><span class="s2" id="mwUw">"</span><span class="k" id="mwVA">$(</span><span class="nb" id="mwVQ">pwd</span><span class="k" id="mwVg">)</span><span class="s2" id="mwVw">/dist:/workspace/dist"</span><span class="w" id="mwWA"> </span><span class="se" id="mwWQ">\</span>
-<span class="w" id="mwWg">  </span>wikven
+<p>The <code>Dockerfile</code> is <code>FROM mediawiki</code>. It adds Composer (for fetching third-party components at bake time) and the image tools <code>rsvg-convert</code> and ImageMagick's JPEG and WebP delegates, fetches the three extensions Wikven bundles beyond MediaWiki's own (<a href="./Extensions.html" title="Special:MyLanguage/Extensions">SifterSearch, Translate and UniversalLanguageSelector</a>), copies the extension into <code>/var/www/html/extensions/Wikven</code>, copies <code>WikvenSettings.php</code> into the MediaWiki root, and sets the <code>bin/entrypoint</code> script as the image's entry point.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Running_a_build">Running a build</h2></div>
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-v<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/docs:/workspace/src"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-v<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/dist:/workspace/dist"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>wikven
 </pre></div>
+<p>The container mounts the source at <code>/workspace/src</code> and writes the rendered site to <code>/workspace/dist</code>. Both paths derive from <code>WIKVEN_WORKDIR</code> (default <code>/workspace</code>), which also has a <code>.cache/</code> for ephemeral state; the same layout lets the <a href="./Standalone_binary.html" title="Special:MyLanguage/Standalone binary">standalone binary</a> point everything at a writable host directory.
+</p><p>The <code>bin/entrypoint</code> script:
+</p>
+<ol><li>installs a throwaway MediaWiki into an SQLite database (no web server; the admin account it creates is never used),</li>
+<li>fetches any third-party extensions and skins (see below),</li>
+<li>appends <code>require_once 'WikvenSettings.php';</code> to the generated <code>LocalSettings.php</code>,</li>
+<li>applies the schema updates a bundled extension asks for that the installer does not create,</li>
+<li>runs the build pipeline,</li>
+<li>hands the output back to the owner of the mounted directory, since the build runs as root.</li></ol>
+<div class="mw-heading mw-heading2"><h2 id="The_build_pipeline">The build pipeline</h2></div>
+<p><code>maintenance/build.php</code> is one script playing two parts. Run with no environment set, it is the <b>orchestrator</b>: it boots MediaWiki once, fills a throwaway wiki with your content, and then starts a <b>render pass per skin</b> as a separate process, each with <code>WIKVEN_BUILD_SKIN</code> naming its skin. Run with that variable set, the same script is that pass. Every step of either part is a child maintenance script, so the whole build pays MediaWiki's bootstrap cost once per process rather than once per step.
+</p><p>The division is what makes the passes safe to run beside each other: the orchestrator does every write, and by the time a pass starts, the content is final and a pass only reads it. Passes run up to one per available processor.
+</p>
+<div class="mw-heading mw-heading3"><h3 id="Phase_1:_filling_the_wiki">Phase 1: filling the wiki</h3></div>
+<dl><dt><code>checkLuaAgainstThisBuild</code></dt>
+<dd>Says what this site's <a href="./Lua_modules.html" title="Special:MyLanguage/Lua modules">Lua</a> and this build's Lua make of each other, before anything else happens. A site that lists Scribunto where no engine can run it ends the build, because it asked for something this build cannot do; a site with <code>Module:</code> files that never listed Scribunto is only told what those files come to, since with no engine to run them an <code>#invoke</code> is published as the text of the call. It runs first so the last bake is still in place when a site is refused.</dd></dl>
+<dl><dt><code>clearOutputDirectory</code></dt>
+<dd>Empties the output directory, so a bake never inherits a file from the last one.</dd></dl>
+<dl><dt><code>setMainPage</code></dt>
+<dd>Points <code>MediaWiki:Mainpage</code> at the imported <code>index</code> article, so the site root resolves to <code>index.html</code>.</dd></dl>
+<dl><dt><code>importImages</code></dt>
+<dd>Uploads the image files in the source directory into the <code>File:</code> namespace. It runs <b>before</b> the wikitext import, so pages that embed a local image render a real thumbnail instead of a broken-media placeholder.</dd></dl>
+<dl><dt><code>importWikitext</code></dt>
+<dd>Imports every <code>*.wikitext</code> file (recursing into subdirectories, so a page like <code>Template:Foo/styles.css</code> can be the nested file <code>Template/Foo/styles.css</code>). <code>File:</code> description pages and <code>MediaWiki:</code> system pages are saved as the current revision so their edit hooks fire; ordinary pages are imported as old revisions. The build aborts here if the main page is missing.</dd></dl>
+<dl><dt><code>setLicensesPage</code> and <code>setSettingsPage</code></dt>
+<dd>Write the two pages a build generates: the <a href="./Configuration.html#WikvenLicensesPage" title="Special:MyLanguage/Configuration">Licenses page</a> listing what the site publishes and under which licenses, which the footer links from every page, and the <a href="./Skins.html#settings" title="Special:MyLanguage/Skins">Settings page</a> carrying the reader's colour theme and skin. A source page of either name is used instead of the generated one.</dd></dl>
+<dl><dt><code>dropDeadPlaceLinks</code> and <code>dropDeadCategoryLink</code></dt>
+<dd>Blank the system messages behind footer and menu entries that would link pages the export does not contain (privacy policy, disclaimers, community portal).</dd></dl>
+<dl><dt><code>buildTranslations</code></dt>
+<dd>Materializes each <code>&lt;translate&gt;</code>-marked page's translations as real pages, so the job queue and the render passes treat them like any other page. See <a href="./Translating.html" title="Special:MyLanguage/Translating">Translating</a>.</dd></dl>
+<dl><dt><code>RunJobs</code></dt>
+<dd>Runs MediaWiki's job queue, mainly thumbnail generation and link-table updates, one job type at a time in name order. The search-index job is held back to the very end, because it is enqueued per revision and would otherwise run once per pass of the queue and throw all but the last result away.</dd></dl>
+<dl><dt><code>stampSourceHistory</code> and <code>hideBuildAuthors</code></dt>
+<dd>Date each page at the commit that last changed its source file, and credit that commit's author, so the footer's "last edited" line agrees with the top of the history it links to. Where the repository's history is out of reach — a shallow checkout, or a source directory that is not one — every page is dated at the commit being built and named to nobody.</dd></dl>
+<dl><dt><code>freezePageTouched</code></dt>
+<dd>Pins every page's <code>page_touched</code>, which is a version input of any module carrying a version callback. This is the last write the database takes; everything after it reads.</dd></dl>
+<div class="mw-heading mw-heading3"><h3 id="Phase_2:_one_pass_per_skin">Phase 2: one pass per skin</h3></div>
+<p>Each pass renders the whole site in its own skin, into its own directory: the first skin in <code>skins</code> renders into the output root, and every other into <code>dist/&lt;skin&gt;/</code>. Each gets a copy of the database to work on, because SQLite takes one writer at a time and a pass still writes to the object cache.
+</p>
+<dl><dt><code>RebuildFileCache</code></dt>
+<dd>Renders every content page to an HTML file. This is MediaWiki's own file cache; Wikven treats <code>File:</code> as a content namespace too, so file description pages are exported without dumping every template.</dd></dl>
+<dl><dt><code>renderPreviewPages</code></dt>
+<dd>In a skin preview, renders the special pages, histories and diffs <a href="./Configuration.html#WikvenPreviewExtraPages" title="Special:MyLanguage/Configuration"><code>WikvenPreviewExtraPages</code></a> lists, writing each where the file cache would have, so every step after it treats them as pages. A no-op otherwise.</dd></dl>
+<dl><dt><code>retranslateChrome</code></dt>
+<dd>Re-renders each page written in a language other than the wiki's own — the translations, and the language copies of the <a href="./Configuration.html#WikvenLicensesPage" title="Special:MyLanguage/Configuration">Licenses page</a> the build writes — with that language as the interface language. The file cache only caches the canonical anonymous view, which would leave every one of them wearing the content language's chrome.</dd></dl>
+<dl><dt><code>stripBuildStamps</code></dt>
+<dd>Removes the request ids, render ids and timestamps MediaWiki stamps into every rendered page, which differ between bakes.</dd></dl>
+<dl><dt><code>buildStyles</code></dt>
+<dd>Re-renders each CSS module the pages reference into a local file, and renders the <code>site.styles</code> module (<code>MediaWiki:Common.css</code> and the skin's site CSS) to its own file.</dd></dl>
+<dl><dt><code>bakeWebfonts</code></dt>
+<dd>With <code>WikvenBundleWebfonts</code> set, writes UniversalLanguageSelector's webfonts for the export's languages as a plain stylesheet with the font files beside it. A no-op otherwise.</dd></dl>
+<dl><dt><code>buildScripts</code></dt>
+<dd>Dumps the JavaScript the pages need into two files: <code>startup-static.js</code> (the loader manifest, with its network auto-load removed) and <code>modules-static.js</code> (the full dependency closure, so every module self-executes). It seeds the <code>site</code> module (<code>MediaWiki:Common.js</code> and the skin's JS) and any default <a href="./JavaScript.html" title="Special:MyLanguage/JavaScript">gadgets</a>, which a live wiki pulls in implicitly.</dd></dl>
+<dl><dt><code>rewriteScripts</code></dt>
+<dd>Rewrites the cached HTML to load the local bundle instead of <code>load.php</code>: it swaps the async startup tag for the static files plus an explicit <code>mw.loader.load()</code>, links the site styles last so they win the cascade, and removes the search box, which needs a live API, unless <a href="./Searching.html" title="Special:MyLanguage/Searching">SifterSearch</a> is providing a static index.</dd></dl>
+<dl><dt><code>fillMinervaMenu</code></dt>
+<dd>Writes the site's own navigation into Minerva's main menu in each rendered page. Minerva builds that menu from its own definitions and never reads <code>MediaWiki:Sidebar</code>, and nothing in PHP can add an entry to it.</dd></dl>
+<dl><dt><code>storeImages</code></dt>
+<dd>Copies every referenced image (from Wikimedia Commons via InstantCommons, or from local uploads) to a content-hashed local file and rewrites the URLs, so nothing is fetched over the network at view time.</dd></dl>
+<dl><dt><code>rename</code></dt>
+<dd>Gives the namespace-prefixed cache files readable names (for example <code>ns6%3A...</code> becomes <code>File:...</code>), and reparents each page's relative links by its own depth.</dd></dl>
+<dl><dt><code>resolveTranslationLinks</code></dt>
+<dd>Rewrites <code>Special:MyLanguage/</code> links over the finished tree, now that each translation is at a known path, so a link leads to the language of the page it sits on.</dd></dl>
+<dl><dt><code>buildSitemap</code></dt>
+<dd>With <a href="./Configuration.html#WikvenSiteUrl" title="Special:MyLanguage/Configuration"><code>WikvenSiteUrl</code></a> set, writes <code>sitemap.xml</code> naming every page the pass exported, at absolute URLs. A crawler needs absolute URLs, and a build has none to give until a site says where it will be published, so this writes nothing otherwise. A page that asks not to be indexed is left out, since a sitemap is an invitation to index and naming such a page would contradict the page itself; where no page is left, no file is written. Only the pass rendering into the output root writes one, for the same reason: the other passes are previews whose pages carry that refusal.</dd></dl>
+<p>A pass that renders a non-default skin also copies the search index into its own directory, so a search from that copy answers inside it.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Configuration">Configuration</h2></div>
+<p>Configuration is layered. <code>default.yml</code> ships Wikven's baseline MediaWiki settings; the site's <a href="./Configuration.html" title="Special:MyLanguage/Configuration">.wikven.yaml</a> is merged on top. <code>WikvenSettings.php</code> reads both with MediaWiki's own YAML settings parser, applies the merged <code>config</code> map, loads the listed <code>extensions</code> and <code>skins</code>, and points <code>$wgLogos</code> at the uploaded <code>WikvenLogos</code> files. It also detects the thumbnailing backend at run time, ImageMagick and rsvg when available, otherwise the built-in GD library plus native inline SVG, so the same build works in the image and in a binary that has only GD.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Why_these_steps_exist">Why these steps exist</h2></div>
+<p>A live wiki relies on <code>load.php</code>, an action API, and a database; a static host has none of these. Each pipeline step removes one such dependency: the file cache replaces the renderer, <code>buildStyles</code>/<code>buildScripts</code>/<code>rewriteScripts</code> replace <code>load.php</code>, <code>storeImages</code> replaces the thumbnail/Commons endpoints, and the extension's hooks remove the UI that would call the API. What is left is plain HTML, CSS, JS, and images.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Third-party_extensions_and_skins">Third-party extensions and skins</h2></div>
+<p>Names in <code>extensions</code>/<code>skins</code> that are not bundled with Wikven are fetched at build time by <code>maintenance/fetchExtensions.php</code>, from a source declared in the <a href="./Configuration.html#WikvenRepositories" title="Special:MyLanguage/Configuration"><code>WikvenRepositories</code> map</a> (a tarball, a <a rel="nofollow" class="external text" href="https://git-scm.com/">Git</a> repository, or a <a rel="nofollow" class="external text" href="https://getcomposer.org/">Composer</a> package). This runs after install but before <code>WikvenSettings.php</code> is wired in, so the components are on disk by the time MediaWiki loads them.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Standalone_binary">Standalone binary</h2></div>
+<p>The same MediaWiki + Wikven tree is embedded into a single <a href="./Standalone_binary.html" title="Special:MyLanguage/Standalone binary">FrankenPHP executable</a> (see <code>binary.Dockerfile</code>), so a site can be built with no Docker. The binary extracts its app to a writable temporary directory at startup and runs the same pipeline, which is why all writable paths are kept under <code>WIKVEN_WORKDIR</code>. Its <code>build</code> and <code>serve</code> subcommands are registered by a small Caddy module in <code>caddy/</code>, and <code>bin/build.php</code> is the entry point they run.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Tests">Tests</h2></div>
+<p>Four suites, each covering something the others cannot:
+</p>
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span><span class="c1"># PHPUnit, run against a MediaWiki install (CI does this with quibble).</span>
+php<span class="w"> </span>tests/phpunit/phpunit.php<span class="w"> </span>extensions/Wikven/tests/phpunit/unit
+php<span class="w"> </span>tests/phpunit/phpunit.php<span class="w"> </span>extensions/Wikven/tests/phpunit/integration
 
-<meta typeof="mw:Annotation/translate" id="mwWw" data-mw='{"rangeId":"mwa42","extendedRange":false,"wtOffsets":[2698,2709]}'/>
-<!--T:8-->
-<p id="mwXA">The container mounts the source at <code id="mwXQ">/workspace/src</code> and writes the rendered site to <code id="mwXg">/workspace/dist</code>. Both paths derive from <code id="mwXw">WIKVEN_WORKDIR</code> (default <code id="mwYA">/workspace</code>), which also has a <code id="mwYQ">.cache/</code> for ephemeral state; the same layout lets the <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt14" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwZA" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwYg\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa7\",\"extendedRange\":false,\"wtOffsets\":[3018,3033]}&apos;/>Special:MyLanguage/Standalone binary&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwYw\" data-mw=&apos;{\"wtOffsets\":[3069,3076]}&apos;/>"}]]}'>standalone binary</a> point everything at a writable host directory.</p>
+<span class="c1"># Linters and coding standards.</span>
+composer<span class="w"> </span>phpcs
+composer<span class="w"> </span>test:comments<span class="w"> </span><span class="c1"># the comment budget: tests/comments/Budget.php</span>
+composer<span class="w"> </span><span class="nb">test</span><span class="w">          </span><span class="c1"># minus-x: file modes and shebangs</span>
 
-<!--T:9-->
-<p id="mwZQ">The <code id="mwZg">bin/entrypoint</code> script:</p>
+<span class="c1"># Assertions on a site you have already baked into dist/. Plain PHP, so no install.</span>
+composer<span class="w"> </span>test:bake
 
-<!--T:10-->
-<ol id="mwZw"><li id="mwaA">installs a throwaway MediaWiki into an SQLite database (no web server; the admin account it creates is never used),</li>
-<li id="mwaQ">fetches any third-party extensions and skins (see below),</li>
-<li id="mwag">appends <code id="mwaw">require_once 'WikvenSettings.php';</code> to the generated <code id="mwbA">LocalSettings.php</code>,</li>
-<li id="mwbQ">applies the schema updates a bundled extension asks for that the installer does not create,</li>
-<li id="mwbg">runs the build pipeline,</li>
-<li id="mwbw">hands the output back to the owner of the mounted directory, since the build runs as root.</li></ol>
-
-</section><section data-mw-section-id="4" id="mwcA" aria-labelledby="The_build_pipeline"><div class="mw-heading mw-heading2"><h2 id="The_build_pipeline">The build pipeline</h2></div> <!--T:25-->
-
-<!--T:26-->
-<p id="mwcQ"><code id="mwcg">maintenance/build.php</code> is one script playing two parts. Run with no environment set, it is the <b id="mwcw">orchestrator</b>: it boots MediaWiki once, fills a throwaway wiki with your content, and then starts a <b id="mwdA">render pass per skin</b> as a separate process, each with <code id="mwdQ">WIKVEN_BUILD_SKIN</code> naming its skin. Run with that variable set, the same script is that pass. Every step of either part is a child maintenance script, so the whole build pays MediaWiki's bootstrap cost once per process rather than once per step.</p>
-
-<!--T:27-->
-<p id="mwdg">The division is what makes the passes safe to run beside each other: the orchestrator does every write, and by the time a pass starts, the content is final and a pass only reads it. Passes run up to one per available processor.</p>
-
-<section data-mw-section-id="5" id="mwdw" aria-labelledby="Phase_1:_filling_the_wiki"><div class="mw-heading mw-heading3"><h3 id="Phase_1:_filling_the_wiki">Phase 1: filling the wiki</h3></div> <!--T:28-->
-
-<!--T:29-->
-<dl id="mweA"><dt id="mweQ"><code id="mweg">checkLuaAgainstThisBuild</code></dt>
-<dd id="mwew">Says what this site's <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt15" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Lua_modules" title="Special:MyLanguage/Lua modules" id="mwfg" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwfA\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa9\",\"extendedRange\":false,\"wtOffsets\":[4656,4671]}&apos;/>Special:MyLanguage/Lua modules&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwfQ\" data-mw=&apos;{\"wtOffsets\":[4701,4708]}&apos;/>"}]]}'>Lua</a> and this build's Lua make of each other, before anything else happens. A site that lists Scribunto where no engine can run it ends the build, because it asked for something this build cannot do; a site with <code id="mwfw">Module:</code> files that never listed Scribunto is only told what those files come to, since with no engine to run them an <code id="mwgA">#invoke</code> is published as the text of the call. It runs first so the last bake is still in place when a site is refused.</dd></dl>
-
-<!--T:38-->
-<dl id="mwgQ"><dt id="mwgg"><code id="mwgw">clearOutputDirectory</code></dt>
-<dd id="mwhA">Empties the output directory, so a bake never inherits a file from the last one.</dd></dl>
-
-<!--T:39-->
-<dl id="mwhQ"><dt id="mwhg"><code id="mwhw">setMainPage</code></dt>
-<dd id="mwiA">Points <code id="mwiQ">MediaWiki:Mainpage</code> at the imported <code id="mwig">index</code> article, so the site root resolves to <code id="mwiw">index.html</code>.</dd></dl>
-
-<!--T:40-->
-<dl id="mwjA"><dt id="mwjQ"><code id="mwjg">importImages</code></dt>
-<dd id="mwjw">Uploads the image files in the source directory into the <code id="mwkA">File:</code> namespace. It runs <b id="mwkQ">before</b> the wikitext import, so pages that embed a local image render a real thumbnail instead of a broken-media placeholder.</dd></dl>
-
-<!--T:41-->
-<dl id="mwkg"><dt id="mwkw"><code id="mwlA">importWikitext</code></dt>
-<dd id="mwlQ">Imports every <code id="mwlg">*.wikitext</code> file (recursing into subdirectories, so a page like <code id="mwlw">Template:Foo/styles.css</code> can be the nested file <code id="mwmA">Template/Foo/styles.css</code>). <code id="mwmQ">File:</code> description pages and <code id="mwmg">MediaWiki:</code> system pages are saved as the current revision so their edit hooks fire; ordinary pages are imported as old revisions. The build aborts here if the main page is missing.</dd></dl>
-
-<!--T:42-->
-<dl id="mwmw"><dt id="mwnA"><code id="mwnQ">setLicensesPage</code> and <code id="mwng">setSettingsPage</code></dt>
-<dd id="mwnw">Write the two pages a build generates: the <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt16" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration#WikvenLicensesPage" title="Special:MyLanguage/Configuration" id="mwog" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwoA\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa12\",\"extendedRange\":false,\"wtOffsets\":[6357,6372]}&apos;/>Special:MyLanguage/Configuration#WikvenLicensesPage&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwoQ\" data-mw=&apos;{\"wtOffsets\":[6423,6430]}&apos;/>"}]]}'>Licenses page</a> listing what the site publishes and under which licenses, which the footer links from every page, and the <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt17" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Skins#settings" title="Special:MyLanguage/Skins" id="mwpQ" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwow\" data-mw=&apos;{\"attrs\":{\"name\":\"2\"},\"rangeId\":\"mwa13\",\"extendedRange\":false,\"wtOffsets\":[6555,6570]}&apos;/>Special:MyLanguage/Skins#settings&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwpA\" data-mw=&apos;{\"wtOffsets\":[6603,6610]}&apos;/>"}]]}'>Settings page</a> carrying the reader's colour theme and skin. A source page of either name is used instead of the generated one.</dd></dl>
-
-<!--T:43-->
-<dl id="mwpg"><dt id="mwpw"><code id="mwqA">dropDeadPlaceLinks</code> and <code id="mwqQ">dropDeadCategoryLink</code></dt>
-<dd id="mwqg">Blank the system messages behind footer and menu entries that would link pages the export does not contain (privacy policy, disclaimers, community portal).</dd></dl>
-
-<!--T:44-->
-<dl id="mwqw"><dt id="mwrA"><code id="mwrQ">buildTranslations</code></dt>
-<dd id="mwrg">Materializes each <code id="mwrw"><span typeof="mw:Nowiki" id="mwsA">&lt;translate></span></code>-marked page's translations as real pages, so the job queue and the render passes treat them like any other page. See <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt18" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Translating" title="Special:MyLanguage/Translating" id="mwsw" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwsQ\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa15\",\"extendedRange\":false,\"wtOffsets\":[7209,7224]}&apos;/>Special:MyLanguage/Translating&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwsg\" data-mw=&apos;{\"wtOffsets\":[7254,7261]}&apos;/>"}]]}'>Translating</a>.</dd></dl>
-
-<!--T:45-->
-<dl id="mwtA"><dt id="mwtQ"><code id="mwtg">RunJobs</code></dt>
-<dd id="mwtw">Runs MediaWiki's job queue, mainly thumbnail generation and link-table updates, one job type at a time in name order. The search-index job is held back to the very end, because it is enqueued per revision and would otherwise run once per pass of the queue and throw all but the last result away.</dd></dl>
-
-<!--T:46-->
-<dl id="mwuA"><dt id="mwuQ"><code id="mwug">stampSourceHistory</code> and <code id="mwuw">hideBuildAuthors</code></dt>
-<dd id="mwvA">Date each page at the commit that last changed its source file, and credit that commit's author, so the footer's "last edited" line agrees with the top of the history it links to. Where the repository's history is out of reach — a shallow checkout, or a source directory that is not one — every page is dated at the commit being built and named to nobody.</dd></dl>
-
-<!--T:47-->
-<dl id="mwvQ"><dt id="mwvg"><code id="mwvw">freezePageTouched</code></dt>
-<dd id="mwwA">Pins every page's <code id="mwwQ">page_touched</code>, which is a version input of any module carrying a version callback. This is the last write the database takes; everything after it reads.</dd></dl>
-
-</section><section data-mw-section-id="6" id="mwwg" aria-labelledby="Phase_2:_one_pass_per_skin"><div class="mw-heading mw-heading3"><h3 id="Phase_2:_one_pass_per_skin">Phase 2: one pass per skin</h3></div> <!--T:30-->
-
-<!--T:31-->
-<p id="mwww">Each pass renders the whole site in its own skin, into its own directory: the first skin in <code id="mwxA">skins</code> renders into the output root, and every other into <code id="mwxQ">dist/<span typeof="mw:Entity" id="mwxg">&lt;</span>skin<span typeof="mw:Entity" id="mwxw">></span>/</code>. Each gets a copy of the database to work on, because SQLite takes one writer at a time and a pass still writes to the object cache.</p>
-
-<!--T:32-->
-<dl id="mwyA"><dt id="mwyQ"><code id="mwyg">RebuildFileCache</code></dt>
-<dd id="mwyw">Renders every content page to an HTML file. This is MediaWiki's own file cache; <span about="#mwt19" typeof="mw:Transclusion" id="mwzA" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> treats <code id="mwzQ">File:</code> as a content namespace too, so file description pages are exported without dumping every template.</dd></dl>
-
-<!--T:59-->
-<dl id="mwzg"><dt id="mwzw"><code id="mw0A">renderPreviewPages</code></dt>
-<dd id="mw0Q">In a skin preview, renders the special pages, histories and diffs <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt20" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration#WikvenPreviewExtraPages" title="Special:MyLanguage/Configuration" id="mw1A" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mw0g\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa17\",\"extendedRange\":false,\"wtOffsets\":[9055,9070]}&apos;/>Special:MyLanguage/Configuration#WikvenPreviewExtraPages&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mw0w\" data-mw=&apos;{\"wtOffsets\":[9126,9133]}&apos;/>"}]]}'><code id="mw1Q">WikvenPreviewExtraPages</code></a> lists, writing each where the file cache would have, so every step after it treats them as pages. A no-op otherwise.</dd></dl>
-
-<!--T:48-->
-<dl id="mw1g"><dt id="mw1w"><code id="mw2A">retranslateChrome</code></dt>
-<dd id="mw2Q">Re-renders each page written in a language other than the wiki's own — the translations, and the language copies of the <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt21" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration#WikvenLicensesPage" title="Special:MyLanguage/Configuration" id="mw3A" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mw2g\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa19\",\"extendedRange\":false,\"wtOffsets\":[9462,9477]}&apos;/>Special:MyLanguage/Configuration#WikvenLicensesPage&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mw2w\" data-mw=&apos;{\"wtOffsets\":[9528,9535]}&apos;/>"}]]}'>Licenses page</a> the build writes — with that language as the interface language. The file cache only caches the canonical anonymous view, which would leave every one of them wearing the content language's chrome.</dd></dl>
-
-<!--T:49-->
-<dl id="mw3Q"><dt id="mw3g"><code id="mw3w">stripBuildStamps</code></dt>
-<dd id="mw4A">Removes the request ids, render ids and timestamps MediaWiki stamps into every rendered page, which differ between bakes.</dd></dl>
-
-<!--T:50-->
-<dl id="mw4Q"><dt id="mw4g"><code id="mw4w">buildStyles</code></dt>
-<dd id="mw5A">Re-renders each CSS module the pages reference into a local file, and renders the <code id="mw5Q">site.styles</code> module (<code id="mw5g">MediaWiki:Common.css</code> and the skin's site CSS) to its own file.</dd></dl>
-
-<!--T:51-->
-<dl id="mw5w"><dt id="mw6A"><code id="mw6Q">bakeWebfonts</code></dt>
-<dd id="mw6g">With <code id="mw6w">WikvenBundleWebfonts</code> set, writes UniversalLanguageSelector's webfonts for the export's languages as a plain stylesheet with the font files beside it. A no-op otherwise.</dd></dl>
-
-<!--T:52-->
-<dl id="mw7A"><dt id="mw7Q"><code id="mw7g">buildScripts</code></dt>
-<dd id="mw7w">Dumps the JavaScript the pages need into two files: <code id="mw8A">startup-static.js</code> (the loader manifest, with its network auto-load removed) and <code id="mw8Q">modules-static.js</code> (the full dependency closure, so every module self-executes). It seeds the <code id="mw8g">site</code> module (<code id="mw8w">MediaWiki:Common.js</code> and the skin's JS) and any default <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt22" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/JavaScript" title="Special:MyLanguage/JavaScript" id="mw9g" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mw9A\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa21\",\"extendedRange\":false,\"wtOffsets\":[10773,10788]}&apos;/>Special:MyLanguage/JavaScript&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mw9Q\" data-mw=&apos;{\"wtOffsets\":[10817,10824]}&apos;/>"}]]}'>gadgets</a>, which a live wiki pulls in implicitly.</dd></dl>
-
-<!--T:53-->
-<dl id="mw9w"><dt id="mw-A"><code id="mw-Q">rewriteScripts</code></dt>
-<dd id="mw-g">Rewrites the cached HTML to load the local bundle instead of <code id="mw-w">load.php</code>: it swaps the async startup tag for the static files plus an explicit <code id="mw_A">mw.loader.load()</code>, links the site styles last so they win the cascade, and removes the search box, which needs a live API, unless <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt23" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Searching" title="Special:MyLanguage/Searching" id="mw_w" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mw_Q\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa23\",\"extendedRange\":false,\"wtOffsets\":[11217,11232]}&apos;/>Special:MyLanguage/Searching&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mw_g\" data-mw=&apos;{\"wtOffsets\":[11260,11267]}&apos;/>"}]]}'>SifterSearch</a> is providing a static index.</dd></dl>
-
-<!--T:54-->
-<dl id="mwAQA"><dt id="mwAQE"><code id="mwAQI">fillMinervaMenu</code></dt>
-<dd id="mwAQM">Writes the site's own navigation into Minerva's main menu in each rendered page. Minerva builds that menu from its own definitions and never reads <code id="mwAQQ">MediaWiki:Sidebar</code>, and nothing in PHP can add an entry to it.</dd></dl>
-
-<!--T:55-->
-<dl id="mwAQU"><dt id="mwAQY"><code id="mwAQc">storeImages</code></dt>
-<dd id="mwAQg">Copies every referenced image (from Wikimedia Commons via InstantCommons, or from local uploads) to a content-hashed local file and rewrites the URLs, so nothing is fetched over the network at view time.</dd></dl>
-
-<!--T:56-->
-<dl id="mwAQk"><dt id="mwAQo"><code id="mwAQs">rename</code></dt>
-<dd id="mwAQw">Gives the namespace-prefixed cache files readable names (for example <code id="mwAQ0">ns6%3A...</code> becomes <code id="mwAQ4">File:...</code>), and reparents each page's relative links by its own depth.</dd></dl>
-
-<!--T:57-->
-<dl id="mwAQ8"><dt id="mwARA"><code id="mwARE">resolveTranslationLinks</code></dt>
-<dd id="mwARI">Rewrites <code id="mwARM">Special:MyLanguage/</code> links over the finished tree, now that each translation is at a known path, so a link leads to the language of the page it sits on.</dd></dl>
-
-<!--T:58-->
-<dl id="mwARQ"><dt id="mwARU"><code id="mwARY">buildSitemap</code></dt>
-<dd id="mwARc">With <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt24" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration#WikvenSiteUrl" title="Special:MyLanguage/Configuration" id="mwARo" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwARg\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa25\",\"extendedRange\":false,\"wtOffsets\":[12324,12339]}&apos;/>Special:MyLanguage/Configuration#WikvenSiteUrl&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwARk\" data-mw=&apos;{\"wtOffsets\":[12385,12392]}&apos;/>"}]]}'><code id="mwARs">WikvenSiteUrl</code></a> set, writes <code id="mwARw">sitemap.xml</code> naming every page the pass exported, at absolute URLs. A crawler needs absolute URLs, and a build has none to give until a site says where it will be published, so this writes nothing otherwise. A page that asks not to be indexed is left out, since a sitemap is an invitation to index and naming such a page would contradict the page itself; where no page is left, no file is written. Only the pass rendering into the output root writes one, for the same reason: the other passes are previews whose pages carry that refusal.</dd></dl>
-
-<!--T:33-->
-<p id="mwAR0">A pass that renders a non-default skin also copies the search index into its own directory, so a search from that copy answers inside it.</p>
-
-</section></section><section data-mw-section-id="7" id="mwAR4" aria-labelledby="Configuration"><div class="mw-heading mw-heading2"><h2 id="Configuration">Configuration</h2></div> <!--T:14-->
-
-<!--T:15-->
-<p id="mwAR8">Configuration is layered. <code id="mwASA">default.yml</code> ships <span about="#mwt25" typeof="mw:Transclusion" id="mwASE" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span>'s baseline MediaWiki settings; the site's <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt26" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration" title="Special:MyLanguage/Configuration" id="mwASQ" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwASI\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa27\",\"extendedRange\":false,\"wtOffsets\":[13295,13310]}&apos;/>Special:MyLanguage/Configuration&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwASM\" data-mw=&apos;{\"wtOffsets\":[13342,13349]}&apos;/>"}]]}'>.wikven.yaml</a> is merged on top. <code id="mwASU">WikvenSettings.php</code> reads both with MediaWiki's own YAML settings parser, applies the merged <code id="mwASY">config</code> map, loads the listed <code id="mwASc">extensions</code> and <code id="mwASg">skins</code>, and points <code id="mwASk">$wgLogos</code> at the uploaded <code id="mwASo">WikvenLogos</code> files. It also detects the thumbnailing backend at run time, ImageMagick and rsvg when available, otherwise the built-in GD library plus native inline SVG, so the same build works in the image and in a binary that has only GD.</p>
-
-</section><section data-mw-section-id="8" id="mwASs" aria-labelledby="Why_these_steps_exist"><div class="mw-heading mw-heading2"><h2 id="Why_these_steps_exist">Why these steps exist</h2></div> <!--T:16-->
-
-<!--T:17-->
-<p id="mwASw">A live wiki relies on <code id="mwAS0">load.php</code>, an action API, and a database; a static host has none of these. Each pipeline step removes one such dependency: the file cache replaces the renderer, <code id="mwAS4">buildStyles</code>/<code id="mwAS8">buildScripts</code>/<code id="mwATA">rewriteScripts</code> replace <code id="mwATE">load.php</code>, <code id="mwATI">storeImages</code> replaces the thumbnail/Commons endpoints, and the extension's hooks remove the UI that would call the API. What is left is plain HTML, CSS, JS, and images.</p>
-
-</section><section data-mw-section-id="9" id="mwATM" aria-labelledby="Third-party_extensions_and_skins"><div class="mw-heading mw-heading2"><h2 id="Third-party_extensions_and_skins">Third-party extensions and skins</h2></div> <!--T:18-->
-
-<!--T:19-->
-<p id="mwATQ">Names in <code id="mwATU">extensions</code>/<code id="mwATY">skins</code> that are not bundled with <span about="#mwt27" typeof="mw:Transclusion" id="mwATc" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> are fetched at build time by <code id="mwATg">maintenance/fetchExtensions.php</code>, from a source declared in the <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt28" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration#WikvenRepositories" title="Special:MyLanguage/Configuration" id="mwATs" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwATk\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa31\",\"extendedRange\":false,\"wtOffsets\":[14682,14697]}&apos;/>Special:MyLanguage/Configuration#WikvenRepositories&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwATo\" data-mw=&apos;{\"wtOffsets\":[14748,14755]}&apos;/>"}]]}'><code id="mwATw">WikvenRepositories</code> map</a> (a tarball, a <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt29" rel="mw:ExtLink nofollow" href="https://git-scm.com/" class="external text" id="mwAT8" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwAT0\" data-mw=&apos;{\"attrs\":{\"name\":\"2\"},\"rangeId\":\"mwa32\",\"extendedRange\":false,\"wtOffsets\":[14809,14824]}&apos;/>https://git-scm.com/&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwAT4\" data-mw=&apos;{\"wtOffsets\":[14844,14851]}&apos;/>"}]]}'>Git</a> repository, or a <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt30" rel="mw:ExtLink nofollow" href="https://getcomposer.org/" class="external text" id="mwAUI" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwAUA\" data-mw=&apos;{\"attrs\":{\"name\":\"3\"},\"rangeId\":\"mwa33\",\"extendedRange\":false,\"wtOffsets\":[14875,14890]}&apos;/>https://getcomposer.org/&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwAUE\" data-mw=&apos;{\"wtOffsets\":[14914,14921]}&apos;/>"}]]}'>Composer</a> package). This runs after install but before <code id="mwAUM">WikvenSettings.php</code> is wired in, so the components are on disk by the time MediaWiki loads them.</p>
-
-</section><section data-mw-section-id="10" id="mwAUQ" aria-labelledby="Standalone_binary"><div class="mw-heading mw-heading2"><h2 id="Standalone_binary">Standalone binary</h2></div> <!--T:20-->
-
-<!--T:21-->
-<p id="mwAUU">The same MediaWiki + <span about="#mwt31" typeof="mw:Transclusion" id="mwAUY" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> tree is embedded into a single <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt32" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwAUk" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwAUc\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa35\",\"extendedRange\":false,\"wtOffsets\":[15203,15218]}&apos;/>Special:MyLanguage/Standalone binary&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwAUg\" data-mw=&apos;{\"wtOffsets\":[15254,15261]}&apos;/>"}]]}'>FrankenPHP executable</a> (see <code id="mwAUo">binary.Dockerfile</code>), so a site can be built with no Docker. The binary extracts its app to a writable temporary directory at startup and runs the same pipeline, which is why all writable paths are kept under <code id="mwAUs">WIKVEN_WORKDIR</code>. Its <code id="mwAUw">build</code> and <code id="mwAU0">serve</code> subcommands are registered by a small Caddy module in <code id="mwAU4">caddy/</code>, and <code id="mwAU8">bin/build.php</code> is the entry point they run.</p>
-
-</section><section data-mw-section-id="11" id="mwAVA" aria-labelledby="Tests"><div class="mw-heading mw-heading2"><h2 id="Tests">Tests</h2></div> <!--T:34-->
-
-<!--T:35-->
-<p id="mwAVE">Four suites, each covering something the others cannot:</p>
-<meta typeof="mw:Annotation/translate/End" id="mwAVI" data-mw='{"wtOffsets":[15815,15827]}'/>
-
-<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt33" id="mwAVM" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\n# PHPUnit, run against a MediaWiki install (CI does this with quibble).\nphp tests/phpunit/phpunit.php extensions/Wikven/tests/phpunit/unit\nphp tests/phpunit/phpunit.php extensions/Wikven/tests/phpunit/integration\n\n# Linters and coding standards.\ncomposer phpcs\ncomposer test:comments # the comment budget: tests/comments/Budget.php\ncomposer test          # minus-x: file modes and shebangs\n\n# Assertions on a site you have already baked into dist/. Plain PHP, so no install.\ncomposer test:bake\n\n# Browser tests, against a site you have already baked into dist/.\nnpm ci\nnpm run test:e2e\n"}}'><pre id="mwAVQ"><span id="mwAVU"></span><span class="c1" id="mwAVY"># PHPUnit, run against a MediaWiki install (CI does this with quibble).</span>
-php<span class="w" id="mwAVc"> </span>tests/phpunit/phpunit.php<span class="w" id="mwAVg"> </span>extensions/Wikven/tests/phpunit/unit
-php<span class="w" id="mwAVk"> </span>tests/phpunit/phpunit.php<span class="w" id="mwAVo"> </span>extensions/Wikven/tests/phpunit/integration
-
-<span class="c1" id="mwAVs"># Linters and coding standards.</span>
-composer<span class="w" id="mwAVw"> </span>phpcs
-composer<span class="w" id="mwAV0"> </span>test:comments<span class="w" id="mwAV4"> </span><span class="c1" id="mwAV8"># the comment budget: tests/comments/Budget.php</span>
-composer<span class="w" id="mwAWA"> </span><span class="nb" id="mwAWE">test</span><span class="w" id="mwAWI">          </span><span class="c1" id="mwAWM"># minus-x: file modes and shebangs</span>
-
-<span class="c1" id="mwAWQ"># Assertions on a site you have already baked into dist/. Plain PHP, so no install.</span>
-composer<span class="w" id="mwAWU"> </span>test:bake
-
-<span class="c1" id="mwAWY"># Browser tests, against a site you have already baked into dist/.</span>
-npm<span class="w" id="mwAWc"> </span>ci
-npm<span class="w" id="mwAWg"> </span>run<span class="w" id="mwAWk"> </span>test:e2e
+<span class="c1"># Browser tests, against a site you have already baked into dist/.</span>
+npm<span class="w"> </span>ci
+npm<span class="w"> </span>run<span class="w"> </span>test:e2e
 </pre></div>
+<ul><li><b>Unit tests</b> (<code>tests/phpunit/unit/</code>) cover the helper classes that are pure string or path work.</li>
+<li><b>Integration tests</b> (<code>tests/phpunit/integration/</code>) cover the hooks and the classes that need services around them.</li>
+<li><b>The bake assertions</b> (<code>tests/bake/</code>) read a site that has already been baked and say whether it is complete and self-contained: no <code>load.php</code> left in the CSS, a search bundle in every skin copy, every print-footer link resolving. What is this site's rather than Wikven's -- where it is published, which pages it keeps out of the index, which skins it builds -- is named in <code>tests/bake/docs.php</code>, so the same command reads any site's bake. <code>smoke.yml</code> bakes this documentation site with the real image, runs them, and diffs the whole site against a second bake, because two bakes of one source have to be byte-identical.</li>
+<li><b>Browser tests</b> (<code>tests/e2e/</code>, Playwright) drive the baked site in Chromium: the skin switcher, the settings page, search in each skin, and Minerva's menu.</li></ul>
+<p>The e2e run serves <code>dist/</code> under a <code>/wikven/</code> path prefix, the way GitHub Pages does, so the same command works locally and in CI. Point it elsewhere with <code>WIKVEN_BASE_URL</code>.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Continuous_integration">Continuous integration</h2></div>
+<ul><li><code>lint.yml</code> runs the formatters and linters (Biome, golangci-lint, mago, rumdl, taplo, typos, yamllint, zizmor, and phpcs), holds every source comment to a word budget, and checks that this site documents every Wikven configuration variable and every step of the build.</li>
+<li><code>test.yml</code> runs the PHPUnit suites, phan and coverage against a real MediaWiki, and builds and tests the Caddy plugin.</li>
+<li><code>semantic-pull-request.yml</code> reads the pull request title, which becomes the squash commit's subject: it has to follow Conventional Commits, and a change to the repository rather than to Wikven — <code>docs/</code>, the readmes, <code>.tf/</code>, <code>.github/</code> — cannot call itself <code>feat</code> or <code>fix</code>, which release-please would read as something to put in the changelog and move the version for.</li>
+<li><code>smoke.yml</code> bakes this site and asserts the output, in a browser and byte for byte.</li>
+<li><code>translations.yml</code> reports out-of-date translations in <code>docs/</code>, through the <a rel="nofollow" class="external text" href="https://github.com/chaotic-ground/wikven/blob/main/actions/check-translations/action.yml">check-translations action</a>.</li>
+<li><code>docker-image.yml</code> builds the image, and publishes it only when a release or a nightly asks it to: a push to <code>main</code> builds and stops, which is what keeps the layer cache the other image jobs read from going cold. A publish goes from the one build to both <code>ghcr.io/chaotic-ground/wikven</code> and <code>quay.io/chaotic-ground/wikven</code>, and reads every tag back afterwards, so one that reaches one registry and not the other fails rather than passes. quay.io authenticates through a robot account federated to this repository's OIDC identity, so there is no registry token in the repository secrets.</li>
+<li><code>deploy-docs.yml</code> builds the <code>docs/</code> directory with the image and deploys the result to GitHub Pages, so this site is itself a Wikven build; <code>pr-preview.yml</code> does the same per pull request, into a subdirectory that is torn down when the pull request closes.</li>
+<li><code>binary.yml</code> builds the standalone <a href="./Standalone_binary.html" title="Special:MyLanguage/Standalone binary">binary</a>, on pull requests that touch it and for each platform on a release. <code>release-please.yml</code> calls it to attach the binaries to a version release, and <code>nightly.yml</code> calls it daily to publish a dated <code>nightly-YYYY-MM-DD</code> pre-release. Both create the release as a draft, attach the binaries, then publish it, because GitHub's immutable releases lock a release's assets once it is published. A draft release has no tag until it is published, so release-please creates the version's tag along with the draft. Without the tag, the next release pull request cannot find the release it follows, and it counts every commit since the first release as a change. <code>nightly.yml</code> publishes the image under that same dated tag, and <code>:latest</code> with it until a released version takes that over.</li>
+<li><code>updatecli.yml</code> moves the version pins the image and the docs site carry. <code>tofu.yml</code> compares the repository's own settings in <code>.tf/</code> against what GitHub has and comments the difference on a pull request; it applies nothing that would change GitHub, only the imports that adopt what is already there, so a merged change to <code>.tf/</code> is live once somebody runs <code>tofu apply</code> and not before.</li>
+<li><code>image-diff.yml</code> comments on a pull request that repins a container image, linking the commits the two images were built from against each other. A digest names a build and compares to nothing; the images themselves say which commit they came from.</li></ul>
+<p>Versions follow <a rel="nofollow" class="external text" href="https://www.conventionalcommits.org/">Conventional Commits</a>, which release-please uses to generate the changelog and bump the version.
+</p>
+<style data-mw-deduplicate="TemplateStyles:r128">.mw-parser-output .wikven-prevnext{clear:both;overflow:hidden}.mw-parser-output .wikven-prevnext-prev{float:left}.mw-parser-output .wikven-prevnext-next{float:right}</style><div class="wikven-prevnext"><div class="wikven-prevnext-prev">&#8592;&#160;<a href="./Building_from_source.html" title="Special:MyLanguage/Building from source">Building from source</a></div></div>
 
-<meta typeof="mw:Annotation/translate" id="mwAWo" data-mw='{"rangeId":"mwa43","extendedRange":false,"wtOffsets":[16471,16482]}'/>
-<!--T:36-->
-<ul id="mwAWs"><li id="mwAWw"><b id="mwAW0">Unit tests</b> (<code id="mwAW4">tests/phpunit/unit/</code>) cover the helper classes that are pure string or path work.</li>
-<li id="mwAW8"><b id="mwAXA">Integration tests</b> (<code id="mwAXE">tests/phpunit/integration/</code>) cover the hooks and the classes that need services around them.</li>
-<li id="mwAXI"><b id="mwAXM">The bake assertions</b> (<code id="mwAXQ">tests/bake/</code>) read a site that has already been baked and say whether it is complete and self-contained: no <code id="mwAXU">load.php</code> left in the CSS, a search bundle in every skin copy, every print-footer link resolving. What is this site's rather than <span about="#mwt34" typeof="mw:Transclusion" id="mwAXY" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span>'s -- where it is published, which pages it keeps out of the index, which skins it builds -- is named in <code id="mwAXc">tests/bake/docs.php</code>, so the same command reads any site's bake. <code id="mwAXg">smoke.yml</code> bakes this documentation site with the real image, runs them, and diffs the whole site against a second bake, because two bakes of one source have to be byte-identical.</li>
-<li id="mwAXk"><b id="mwAXo">Browser tests</b> (<code id="mwAXs">tests/e2e/</code>, Playwright) drive the baked site in Chromium: the skin switcher, the settings page, search in each skin, and Minerva's menu.</li></ul>
-
-<!--T:37-->
-<p id="mwAXw">The e2e run serves <code id="mwAX0">dist/</code> under a <code id="mwAX4">/wikven/</code> path prefix, the way GitHub Pages does, so the same command works locally and in CI. Point it elsewhere with <code id="mwAX8">WIKVEN_BASE_URL</code>.</p>
-
-</section><section data-mw-section-id="12" id="mwAYA" aria-labelledby="Continuous_integration"><div class="mw-heading mw-heading2"><h2 id="Continuous_integration">Continuous integration</h2></div> <!--T:22-->
-
-<!--T:23-->
-<ul id="mwAYE"><li id="mwAYI"><code id="mwAYM">lint.yml</code> runs the formatters and linters (Biome, golangci-lint, mago, rumdl, taplo, typos, yamllint, zizmor, and phpcs), holds every source comment to a word budget, and checks that this site documents every <span about="#mwt35" typeof="mw:Transclusion" id="mwAYQ" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> configuration variable and every step of the build.</li>
-<li id="mwAYU"><code id="mwAYY">test.yml</code> runs the PHPUnit suites, phan and coverage against a real MediaWiki, and builds and tests the Caddy plugin.</li>
-<li id="mwAYc"><code id="mwAYg">semantic-pull-request.yml</code> reads the pull request title, which becomes the squash commit's subject: it has to follow Conventional Commits, and a change to the repository rather than to <span about="#mwt36" typeof="mw:Transclusion" id="mwAYk" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> — <code id="mwAYo">docs/</code>, the readmes, <code id="mwAYs">.tf/</code>, <code id="mwAYw">.github/</code> — cannot call itself <code id="mwAY0">feat</code> or <code id="mwAY4">fix</code>, which release-please would read as something to put in the changelog and move the version for.</li>
-<li id="mwAY8"><code id="mwAZA">smoke.yml</code> bakes this site and asserts the output, in a browser and byte for byte.</li>
-<li id="mwAZE"><code id="mwAZI">translations.yml</code> reports out-of-date translations in <code id="mwAZM">docs/</code>, through the <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt37" rel="mw:ExtLink nofollow" href="https://github.com/chaotic-ground/wikven/blob/main/actions/check-translations/action.yml" class="external text" id="mwAZY" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwAZQ\" data-mw=&apos;{\"attrs\":{\"name\":\"2\"},\"rangeId\":\"mwa37\",\"extendedRange\":false,\"wtOffsets\":[18931,18946]}&apos;/>https://github.com/chaotic-ground/wikven/blob/main/actions/check-translations/action.yml&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwAZU\" data-mw=&apos;{\"wtOffsets\":[19034,19041]}&apos;/>"}]]}'>check-translations action</a>.</li>
-<li id="mwAZc"><code id="mwAZg">docker-image.yml</code> builds the image, and publishes it only when a release or a nightly asks it to: a push to <code id="mwAZk">main</code> builds and stops, which is what keeps the layer cache the other image jobs read from going cold. A publish goes from the one build to both <code id="mwAZo">ghcr.io/chaotic-ground/wikven</code> and <code id="mwAZs">quay.io/chaotic-ground/wikven</code>, and reads every tag back afterwards, so one that reaches one registry and not the other fails rather than passes. quay.io authenticates through a robot account federated to this repository's OIDC identity, so there is no registry token in the repository secrets.</li>
-<li id="mwAZw"><code id="mwAZ0">deploy-docs.yml</code> builds the <code id="mwAZ4">docs/</code> directory with the image and deploys the result to GitHub Pages, so this site is itself a <span about="#mwt38" typeof="mw:Transclusion" id="mwAZ8" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> build; <code id="mwAaA">pr-preview.yml</code> does the same per pull request, into a subdirectory that is torn down when the pull request closes.</li>
-<li id="mwAaE"><code id="mwAaI">binary.yml</code> builds the standalone <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt39" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwAaU" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwAaM\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa39\",\"extendedRange\":false,\"wtOffsets\":[20052,20067]}&apos;/>Special:MyLanguage/Standalone binary&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwAaQ\" data-mw=&apos;{\"wtOffsets\":[20103,20110]}&apos;/>"}]]}'>binary</a>, on pull requests that touch it and for each platform on a release. <code id="mwAaY">release-please.yml</code> calls it to attach the binaries to a version release, and <code id="mwAac">nightly.yml</code> calls it daily to publish a dated <code id="mwAag">nightly-YYYY-MM-DD</code> pre-release. Both create the release as a draft, attach the binaries, then publish it, because GitHub's immutable releases lock a release's assets once it is published. A draft release has no tag until it is published, so release-please creates the version's tag along with the draft. Without the tag, the next release pull request cannot find the release it follows, and it counts every commit since the first release as a change. <code id="mwAak">nightly.yml</code> publishes the image under that same dated tag, and <code id="mwAao">:latest</code> with it until a released version takes that over.</li>
-<li id="mwAas"><code id="mwAaw">updatecli.yml</code> moves the version pins the image and the docs site carry. <code id="mwAa0">tofu.yml</code> compares the repository's own settings in <code id="mwAa4">.tf/</code> against what GitHub has and comments the difference on a pull request; it applies nothing that would change GitHub, only the imports that adopt what is already there, so a merged change to <code id="mwAa8">.tf/</code> is live once somebody runs <code id="mwAbA">tofu apply</code> and not before.</li>
-<li id="mwAbE"><code id="mwAbI">image-diff.yml</code> comments on a pull request that repins a container image, linking the commits the two images were built from against each other. A digest names a build and compares to nothing; the images themselves say which commit they came from.</li></ul>
-
-<!--T:24-->
-<p id="mwAbM">Versions follow <a rel="mw:ExtLink nofollow" href="https://www.conventionalcommits.org/" class="external text" id="mwAbQ">Conventional Commits</a>, which release-please uses to generate the changelog and bump the version.</p>
-<meta typeof="mw:Annotation/translate/End" id="mwAbU" data-mw='{"wtOffsets":[21817,21829]}'/>
-
-<span class="mw-empty-elt" about="#mwt40" typeof="mw:Transclusion" id="mwAbY" data-mw='{"parts":[{"template":{"target":{"wt":"prevnext","href":"./Template:prevnext"},"params":{},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r128" typeof="mw:Extension/templatestyles" about="#mwt41" data-mw='{"name":"templatestyles","attrs":{"src":"prevnext/styles.css"}}'>.mw-parser-output .wikven-prevnext{clear:both;overflow:hidden}.mw-parser-output .wikven-prevnext-prev{float:left}.mw-parser-output .wikven-prevnext-next{float:right}</style></span><div class="wikven-prevnext" about="#mwt40" id="mwAbc"><div class="wikven-prevnext-prev"><span typeof="mw:Entity">←</span><span typeof="mw:Entity"> </span><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Building_from_source" title="Special:MyLanguage/Building from source">Building from source</a></div></div></section>
-
-<!-- Parsoid 0.24.2.0 -->
-</div><!--
-Post‐processing cache key my_wiki:postproc‐pcache:22:|#|:idhash:postproc=1!skin=minerva!useParsoid=1, generated at 20261205103402
--->
+</div>
 <div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://chaotic-ground.github.io/wikven/Development.html">https://chaotic-ground.github.io/wikven/Development.html</a>"</div></div>
 				
 			</div>
@@ -503,7 +423,6 @@ Wikven
 		</ul>	</div>
 			<ul id="footer-info" class="footer-info hlist hlist-separated">
 		<li id="footer-info-lastmod"> This page was last edited on 9 October 2026, at 22:21.</li>
-		<li id="footer-info-renderedwith">Page was rendered with <a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid" class="extiw" title="mw:Special:MyLanguage/Parsoid">Parsoid</a>.</li>
 	</ul>
 	<ul id="footer-places" class="footer-places hlist hlist-separated">
 		<li id="footer-places-source"><a href="https://github.com/chaotic-ground/wikven">View project on GitHub</a></li>
@@ -520,6 +439,6 @@ Wikven
         </ul>
 </div>
 <div class="mw-notification-area" data-mw-interface></div>
-<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"4371a228f4f6","wgBackendResponseTime":0});});</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"e9819d8528ce","wgBackendResponseTime":0});});</script>
 </body>
 </html>

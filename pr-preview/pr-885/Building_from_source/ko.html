@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>소스에서 빌드 - Wikven</title>
-<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-0 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )my_wikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"ko","wgMonthNames":["","1월","2월","3월","4월","5월","6월","7월","8월","9월","10월","11월","12월"],"wgRequestId":"","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Building_from_source/ko","wgTitle":"Building from source/ko","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"ko","wgPageContentLanguage":"ko","wgPageContentModel":"wikitext","wgRelevantPageName":"Building_from_source/ko","wgRelevantArticleId":0,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSAcceptLanguageList":[],"wgParsoidHtmlVersion":"2.8.0","wgTranslatePageTranslation":"translation","wgTranslatePageTranslationGroup":"page-Building from source/ko","wgTranslatePriorityLanguages":[],"wgULSPosition":"personal","wgULSisCompactLinksEnabled":false,"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true};
+<script>(function(){var className="client-js vector-feature-language-in-header-enabled vector-feature-language-in-main-menu-disabled vector-feature-language-in-main-page-header-disabled vector-feature-page-tools-pinned-disabled vector-feature-toc-pinned-clientpref-1 vector-feature-main-menu-pinned-disabled vector-feature-limited-width-clientpref-1 vector-feature-limited-width-content-enabled vector-feature-custom-font-size-clientpref-0 vector-feature-appearance-pinned-clientpref-1 skin-theme-clientpref-day vector-sticky-header-enabled vector-toc-available skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )my_wikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"ko","wgMonthNames":["","1월","2월","3월","4월","5월","6월","7월","8월","9월","10월","11월","12월"],"wgRequestId":"","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Building_from_source/ko","wgTitle":"Building from source/ko","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"ko","wgPageContentLanguage":"ko","wgPageContentModel":"wikitext","wgRelevantPageName":"Building_from_source/ko","wgRelevantArticleId":0,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSAcceptLanguageList":[],"wgTranslatePageTranslation":"translation","wgTranslatePageTranslationGroup":"page-Building from source/ko","wgTranslatePriorityLanguages":[],"wgULSPosition":"personal","wgULSisCompactLinksEnabled":false,"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true};
 RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.options":"loading","ext.translate.tag.languages":"ready","ext.pygments":"ready","skins.vector.search.codex.styles":"ready","skins.vector.styles":"ready","skins.vector.icons":"ready","ext.translate":"ready","ext.Wikven.styles":"ready","ext.uls.pt":"ready"};RLPAGEMODULES=[];</script>
 <script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
 }];});});</script>
@@ -15,7 +15,7 @@ RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.option
 <meta name="robots" content="max-image-preview:standard">
 <meta name="format-detection" content="telephone=no">
 <meta name="google-site-verification" content="2rzhjoB0M6oJLKFCyvqcW6_SGAkxpf7o4RIWOGfpfPY">
-<meta name="description" content="이 문서가 필요한 경우는 드뭅니다. 설치는 미리 빌드된 바이너리와 이미지를 제공하며, 완성된 사이트에 이르는 길로는 어느 쪽이든 이쪽보다 짧습니다. 직접 고친 내용을 실행하거나, 아직 어떤 릴리스에도 담기지 않은 커밋을 실행할 때 소스에서 빌드하십시오.  아무것도 빌드하지 않고 배포 전...">
+<meta name="description" content="이 문서가 필요한 경우는 드뭅니다. 설치는 미리 빌드된 바이너리와 이미지를 제공하며, 완성된 사이트에 이르는 길로는 어느 쪽이든 이쪽보다 짧습니다. 직접 고친 내용을 실행하거나, 아직 어떤 릴리스에도 담기지 않은 커밋을 실행할 때 소스에서 빌드하십시오. 아무것도 빌드하지 않고 배포 전 커밋을...">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23157f93%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2223%22%20font-family%3D%22sans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EW%3C%2Ftext%3E%3C%2Fsvg%3E">
@@ -34,13 +34,13 @@ RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.option
 <meta property="og:title" content="Building from source/ko">
 <meta property="og:site_name" content="Wikven">
 <meta property="og:url" content="https://chaotic-ground.github.io/wikven/Building_from_source/ko.html">
-<meta property="og:description" content="이 문서가 필요한 경우는 드뭅니다. 설치는 미리 빌드된 바이너리와 이미지를 제공하며, 완성된 사이트에 이르는 길로는 어느 쪽이든 이쪽보다 짧습니다. 직접 고친 내용을 실행하거나, 아직 어떤 릴리스에도 담기지 않은 커밋을 실행할 때 소스에서 빌드하십시오.  아무것도 빌드하지 않고 배포 전...">
+<meta property="og:description" content="이 문서가 필요한 경우는 드뭅니다. 설치는 미리 빌드된 바이너리와 이미지를 제공하며, 완성된 사이트에 이르는 길로는 어느 쪽이든 이쪽보다 짧습니다. 직접 고친 내용을 실행하거나, 아직 어떤 릴리스에도 담기지 않은 커밋을 실행할 때 소스에서 빌드하십시오. 아무것도 빌드하지 않고 배포 전 커밋을...">
 <meta property="og:image" content="https://chaotic-ground.github.io/wikven/assets/img-0d4a6695d20b.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="article:modified_time" content="2026-09-09T16:11:23Z">
 <meta property="article:published_time" content="2026-09-09T16:11:23Z">
-<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"Article","name":"\uc18c\uc2a4\uc5d0\uc11c \ube4c\ub4dc - Wikven","headline":"\uc18c\uc2a4\uc5d0\uc11c \ube4c\ub4dc - Wikven","mainEntityOfPage":"\uc18c\uc2a4\uc5d0\uc11c \ube4c\ub4dc","identifier":"https:\/\/chaotic-ground.github.io\/wikven\/Building_from_source\/ko.html","url":"https:\/\/chaotic-ground.github.io\/wikven\/Building_from_source\/ko.html","description":"\uc774 \ubb38\uc11c\uac00 \ud544\uc694\ud55c \uacbd\uc6b0\ub294 \ub4dc\ubb45\ub2c8\ub2e4. \uc124\uce58\ub294 \ubbf8\ub9ac \ube4c\ub4dc\ub41c \ubc14\uc774\ub108\ub9ac\uc640 \uc774\ubbf8\uc9c0\ub97c \uc81c\uacf5\ud558\uba70, \uc644\uc131\ub41c \uc0ac\uc774\ud2b8\uc5d0 \uc774\ub974\ub294 \uae38\ub85c\ub294 \uc5b4\ub290 \ucabd\uc774\ub4e0 \uc774\ucabd\ubcf4\ub2e4 \uc9e7\uc2b5\ub2c8\ub2e4. \uc9c1\uc811 \uace0\uce5c \ub0b4\uc6a9\uc744 \uc2e4\ud589\ud558\uac70\ub098, \uc544\uc9c1 \uc5b4\ub5a4 \ub9b4\ub9ac\uc2a4\uc5d0\ub3c4 \ub2f4\uae30\uc9c0 \uc54a\uc740 \ucee4\ubc0b\uc744 \uc2e4\ud589\ud560 \ub54c \uc18c\uc2a4\uc5d0\uc11c \ube4c\ub4dc\ud558\uc2ed\uc2dc\uc624.  \uc544\ubb34\uac83\ub3c4 \ube4c\ub4dc\ud558\uc9c0 \uc54a\uace0 \ubc30\ud3ec \uc804...","dateModified":"2026-09-09T16:11:23Z","datePublished":"2026-09-09T16:11:23Z","image":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-0d4a6695d20b.png","width":1200,"height":630},"author":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"publisher":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/chaotic-ground.github.io\/wikven\/Search.html?search={search_term}","query-input":"required name=search_term"}}</script>
+<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"Article","name":"\uc18c\uc2a4\uc5d0\uc11c \ube4c\ub4dc - Wikven","headline":"\uc18c\uc2a4\uc5d0\uc11c \ube4c\ub4dc - Wikven","mainEntityOfPage":"\uc18c\uc2a4\uc5d0\uc11c \ube4c\ub4dc","identifier":"https:\/\/chaotic-ground.github.io\/wikven\/Building_from_source\/ko.html","url":"https:\/\/chaotic-ground.github.io\/wikven\/Building_from_source\/ko.html","description":"\uc774 \ubb38\uc11c\uac00 \ud544\uc694\ud55c \uacbd\uc6b0\ub294 \ub4dc\ubb45\ub2c8\ub2e4. \uc124\uce58\ub294 \ubbf8\ub9ac \ube4c\ub4dc\ub41c \ubc14\uc774\ub108\ub9ac\uc640 \uc774\ubbf8\uc9c0\ub97c \uc81c\uacf5\ud558\uba70, \uc644\uc131\ub41c \uc0ac\uc774\ud2b8\uc5d0 \uc774\ub974\ub294 \uae38\ub85c\ub294 \uc5b4\ub290 \ucabd\uc774\ub4e0 \uc774\ucabd\ubcf4\ub2e4 \uc9e7\uc2b5\ub2c8\ub2e4. \uc9c1\uc811 \uace0\uce5c \ub0b4\uc6a9\uc744 \uc2e4\ud589\ud558\uac70\ub098, \uc544\uc9c1 \uc5b4\ub5a4 \ub9b4\ub9ac\uc2a4\uc5d0\ub3c4 \ub2f4\uae30\uc9c0 \uc54a\uc740 \ucee4\ubc0b\uc744 \uc2e4\ud589\ud560 \ub54c \uc18c\uc2a4\uc5d0\uc11c \ube4c\ub4dc\ud558\uc2ed\uc2dc\uc624. \uc544\ubb34\uac83\ub3c4 \ube4c\ub4dc\ud558\uc9c0 \uc54a\uace0 \ubc30\ud3ec \uc804 \ucee4\ubc0b\uc744...","dateModified":"2026-09-09T16:11:23Z","datePublished":"2026-09-09T16:11:23Z","image":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-0d4a6695d20b.png","width":1200,"height":630},"author":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"publisher":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/chaotic-ground.github.io\/wikven\/Search.html?search={search_term}","query-input":"required name=search_term"}}</script>
 <link rel="stylesheet" href="../assets/webfonts.css"><link rel="stylesheet" href="../assets/site.styles.css"></head>
 <body class="skin--responsive skin-vector skin-vector-search-vue mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Building_from_source_ko rootpage-Building_from_source_ko skin-vector-2022 action-view">
 <div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><a class="mw-jump-link" href="#bodyContent">본문으로 이동</a>
@@ -577,68 +577,52 @@ RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.option
 						
 					</div>
 					
-					<div id="mw-content-text" class="mw-body-content"><div class="mw-pt-translate-header noprint" dir="ltr" lang="ko">이 문서는 <a href="../Building_from_source.html" title="Building from source">Building from source</a> 문서를 <span class="plainlinks"><a rel="nofollow" class="external text" href="https://github.com/chaotic-ground/wikven/edit/main/docs/Building%20from%20source/ko.wikitext">번역한 것</a></span>이며 번역은 100% 완료했습니다.</div><div class="mw-content-ltr mw-parser-output" lang="ko" dir="ltr" data-mw-parsoid-version="0.24.2.0" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><meta property="mw:PageProp/toc" id="mwAg"/>
-
-<div class="mw-pt-languages noprint navigation-not-searchable" lang="ko" dir="ltr" typeof="mw:Extension/languages" about="#mwt1" id="mwAw" data-mw='{"name":"languages","attrs":{}}'><div class="mw-pt-languages-label">다른 언어:</div><ul class="mw-pt-languages-list"><li><a href="https://chaotic-ground.github.io/index.php/Building_from_source.html" class="mw-pt-progress mw-pt-progress--complete" title="Building from source (100% 번역함)" lang="en" dir="ltr">English</a></li>
+					<div id="mw-content-text" class="mw-body-content"><div class="mw-pt-translate-header noprint" dir="ltr" lang="ko">이 문서는 <a href="../Building_from_source.html" title="Building from source">Building from source</a> 문서를 <span class="plainlinks"><a rel="nofollow" class="external text" href="https://github.com/chaotic-ground/wikven/edit/main/docs/Building%20from%20source/ko.wikitext">번역한 것</a></span>이며 번역은 100% 완료했습니다.</div><div class="mw-content-ltr mw-parser-output" lang="ko" dir="ltr"><meta property="mw:PageProp/toc" />
+<div class="mw-pt-languages noprint navigation-not-searchable" lang="ko" dir="ltr"><div class="mw-pt-languages-label">다른 언어:</div><ul class="mw-pt-languages-list"><li><a href="../Building_from_source.html" class="mw-pt-progress mw-pt-progress--complete" title="Building from source (100% 번역함)" lang="en" dir="ltr">English</a></li>
 <li><span class="mw-pt-languages-ui mw-pt-languages-selected mw-pt-progress mw-pt-progress--complete" lang="ko" dir="ltr">한국어</span></li></ul></div>
-<p id="mwBA">이 문서가 필요한 경우는 드뭅니다. <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Installation" title="Special:MyLanguage/Installation" id="mwBQ">설치</a>는 미리 빌드된 바이너리와 이미지를 제공하며, 완성된 사이트에 이르는 길로는 어느 쪽이든 이쪽보다 짧습니다. 직접 고친 내용을 실행하거나, 아직 어떤 릴리스에도 담기지 않은 커밋을 실행할 때 소스에서 빌드하십시오.</p>
-
-<p id="mwBg">아무것도 빌드하지 않고 배포 전 커밋을 실행하려면 나이틀리 빌드가 있습니다. 날짜가 붙은 <code id="mwBw">nightly-YYYY-MM-DD</code> 이미지 태그와, <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwCA">바이너리</a>의 나이틀리 릴리스입니다.</p>
-
-<p id="mwCQ">두 산출물 모두 Docker가 빌드합니다. 바이너리도 마찬가지여서 -- 그 안에 내장되는 정적 PHP는 컨테이너 안에서 컴파일됩니다 -- 호스트에 필요한 것은 <a rel="mw:ExtLink nofollow" href="https://git-scm.com/" class="external text" id="mwCg">git</a>과 <a rel="mw:ExtLink nofollow" href="https://www.docker.com/" class="external text" id="mwCw">Docker</a>뿐입니다.</p>
-
-<p id="mwDA"><span id="the-image"></span></p>
-</section><section data-mw-section-id="1" id="mwDQ" aria-labelledby="이미지"><div class="mw-heading mw-heading2"><h2 id="이미지"><span id=".EC.9D.B4.EB.AF.B8.EC.A7.80" typeof="mw:FallbackId"></span>이미지</h2></div>
-
-<p id="mwDg">저장소를 복제하고 빌드하십시오:</p>
-
-<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt2" id="mwDw" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\ngit clone https://github.com/chaotic-ground/wikven.git\ncd wikven\ndocker build -t wikven .\n"}}'><pre id="mwEA"><span id="mwEQ"></span>git<span class="w" id="mwEg"> </span>clone<span class="w" id="mwEw"> </span>https://github.com/chaotic-ground/wikven.git
-<span class="nb" id="mwFA">cd</span><span class="w" id="mwFQ"> </span>wikven
-docker<span class="w" id="mwFg"> </span>build<span class="w" id="mwFw"> </span>-t<span class="w" id="mwGA"> </span>wikven<span class="w" id="mwGQ"> </span>.
+<p>이 문서가 필요한 경우는 드뭅니다. <a href="../Installation/ko.html" title="Special:MyLanguage/Installation">설치</a>는 미리 빌드된 바이너리와 이미지를 제공하며, 완성된 사이트에 이르는 길로는 어느 쪽이든 이쪽보다 짧습니다. 직접 고친 내용을 실행하거나, 아직 어떤 릴리스에도 담기지 않은 커밋을 실행할 때 소스에서 빌드하십시오.
+</p><p>아무것도 빌드하지 않고 배포 전 커밋을 실행하려면 나이틀리 빌드가 있습니다. 날짜가 붙은 <code>nightly-YYYY-MM-DD</code> 이미지 태그와, <a href="../Standalone_binary/ko.html" title="Special:MyLanguage/Standalone binary">바이너리</a>의 나이틀리 릴리스입니다.
+</p><p>두 산출물 모두 Docker가 빌드합니다. 바이너리도 마찬가지여서 -- 그 안에 내장되는 정적 PHP는 컨테이너 안에서 컴파일됩니다 -- 호스트에 필요한 것은 <a rel="nofollow" class="external text" href="https://git-scm.com/">git</a>과 <a rel="nofollow" class="external text" href="https://www.docker.com/">Docker</a>뿐입니다.
+</p><p><span id="the-image"></span>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="이미지"><span id=".EC.9D.B4.EB.AF.B8.EC.A7.80"></span>이미지</h2></div>
+<p>저장소를 복제하고 빌드하십시오:
+</p>
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>https://github.com/chaotic-ground/wikven.git
+<span class="nb">cd</span><span class="w"> </span>wikven
+docker<span class="w"> </span>build<span class="w"> </span>-t<span class="w"> </span>wikven<span class="w"> </span>.
 </pre></div>
-
-<p id="mwGg">이렇게 하면 로컬 <code id="mwGw">wikven</code> 이미지가 남고, <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Getting_Started" title="Special:MyLanguage/Getting Started" id="mwHA">시작하기</a>가 게시된 이미지를 실행하는 방식 그대로 실행하면 됩니다. 다른 것은 이름뿐입니다.</p>
-
-<p id="mwHQ"><span id="the-binary"></span></p>
-</section><section data-mw-section-id="2" id="mwHg" aria-labelledby="바이너리"><div class="mw-heading mw-heading2"><h2 id="바이너리"><span id=".EB.B0.94.EC.9D.B4.EB.84.88.EB.A6.AC" typeof="mw:FallbackId"></span>바이너리</h2></div>
-
-<p id="mwHw"><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwIA">단독 실행 바이너리</a>는 이미지의 트리를 그대로 내장하므로, 같은 체크아웃에서 이미지를 먼저 빌드하십시오. 그런 다음:</p>
-
-<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt3" id="mwIQ" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\ndocker build -f binary.Dockerfile --target export -o type=local,dest=out .\n"}}'><pre id="mwIg"><span id="mwIw"></span>docker<span class="w" id="mwJA"> </span>build<span class="w" id="mwJQ"> </span>-f<span class="w" id="mwJg"> </span>binary.Dockerfile<span class="w" id="mwJw"> </span>--target<span class="w" id="mwKA"> </span><span class="nb" id="mwKQ">export</span><span class="w" id="mwKg"> </span>-o<span class="w" id="mwKw"> </span><span class="nv" id="mwLA">type</span><span class="o" id="mwLQ">=</span>local,dest<span class="o" id="mwLg">=</span>out<span class="w" id="mwLw"> </span>.
+<p>이렇게 하면 로컬 <code>wikven</code> 이미지가 남고, <a href="../Getting_Started/ko.html" title="Special:MyLanguage/Getting Started">시작하기</a>가 게시된 이미지를 실행하는 방식 그대로 실행하면 됩니다. 다른 것은 이름뿐입니다.
+</p><p><span id="the-binary"></span>
+</p>
+<div class="mw-heading mw-heading2"><h2 id="바이너리"><span id=".EB.B0.94.EC.9D.B4.EB.84.88.EB.A6.AC"></span>바이너리</h2></div>
+<p><a href="../Standalone_binary/ko.html" title="Special:MyLanguage/Standalone binary">단독 실행 바이너리</a>는 이미지의 트리를 그대로 내장하므로, 같은 체크아웃에서 이미지를 먼저 빌드하십시오. 그런 다음:
+</p>
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span>docker<span class="w"> </span>build<span class="w"> </span>-f<span class="w"> </span>binary.Dockerfile<span class="w"> </span>--target<span class="w"> </span><span class="nb">export</span><span class="w"> </span>-o<span class="w"> </span><span class="nv">type</span><span class="o">=</span>local,dest<span class="o">=</span>out<span class="w"> </span>.
 </pre></div>
-
-<p id="mwMA"><code id="mwMQ">out/wikven</code>이 실행 파일입니다. <code id="mwMg">--target export</code>는 <code id="mwMw">binary.Dockerfile</code>의 마지막 스테이지에서 멈추는데, 그 스테이지에는 컴파일된 바이너리 말고는 아무것도 없습니다. <code id="mwNA">-o</code>는 그 스테이지를 이미지로 적재하는 대신 디렉터리에 씁니다.</p>
-
-<p id="mwNQ">이미지를 빌드할 때보다 훨씬 오래 걸립니다. 정적 PHP를 소스에서 컴파일하고, 내장된 트리를 감싸 FrankenPHP를 링크하기 때문입니다. 릴리스 바이너리를 만드는 워크플로는 이 단계에 한 시간을 허용합니다.</p>
-
-<p id="mwNg">나오는 결과물은 빌드한 아키텍처용이며, 어디에 두든 그 자리에서 실행됩니다:</p>
-
-<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt4" id="mwNw" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\nWIKVEN_WORKDIR=. ./out/wikven build\n"}}'><pre id="mwOA"><span id="mwOQ"></span><span class="nv" id="mwOg">WIKVEN_WORKDIR</span><span class="o" id="mwOw">=</span>.<span class="w" id="mwPA"> </span>./out/wikven<span class="w" id="mwPQ"> </span>build
+<p><code>out/wikven</code>이 실행 파일입니다. <code>--target export</code>는 <code>binary.Dockerfile</code>의 마지막 스테이지에서 멈추는데, 그 스테이지에는 컴파일된 바이너리 말고는 아무것도 없습니다. <code>-o</code>는 그 스테이지를 이미지로 적재하는 대신 디렉터리에 씁니다.
+</p><p>이미지를 빌드할 때보다 훨씬 오래 걸립니다. 정적 PHP를 소스에서 컴파일하고, 내장된 트리를 감싸 FrankenPHP를 링크하기 때문입니다. 릴리스 바이너리를 만드는 워크플로는 이 단계에 한 시간을 허용합니다.
+</p><p>나오는 결과물은 빌드한 아키텍처용이며, 어디에 두든 그 자리에서 실행됩니다:
+</p>
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span><span class="nv">WIKVEN_WORKDIR</span><span class="o">=</span>.<span class="w"> </span>./out/wikven<span class="w"> </span>build
 </pre></div>
-
-<p id="mwPg"><code id="mwPw">PATH</code>에 설치하는 방법과, 있으면 함께 쓰는 호스트 프로그램은 <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwQA">단독 실행 바이너리</a>에서 다룹니다.</p>
-
-<p id="mwQQ"><span id="a-github-rate-limit"></span></p>
-<section data-mw-section-id="3" id="mwQg" aria-labelledby="GitHub_요청_제한"><div class="mw-heading mw-heading3"><h3 id="GitHub_요청_제한"><span id="GitHub_.EC.9A.94.EC.B2.AD_.EC.A0.9C.ED.95.9C" typeof="mw:FallbackId"></span>GitHub 요청 제한</h3></div>
-
-<p id="mwQw">정적 PHP 빌드는 컴파일할 라이브러리를 <code id="mwRA">api.github.com</code>을 통해 찾는데, 토큰을 보내지 않는 주소에는 시간당 60번만 응답합니다. 회사 네트워크라면 그 뒤에 있는 모두가 그 몫을 나눠 씁니다. 여기서 멈춘 빌드에는 토큰이 필요하고, 이미 로그인해 둔 계정의 토큰은 <a rel="mw:ExtLink nofollow" href="https://cli.github.com/" class="external text" id="mwRQ">GitHub CLI</a>가 출력해 줍니다:</p>
-
-<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt5" id="mwRg" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\nGITHUB_TOKEN=$(gh auth token) docker build -f binary.Dockerfile --target export \\\n  --secret id=github-token,env=GITHUB_TOKEN -o type=local,dest=out .\n"}}'><pre id="mwRw"><span id="mwSA"></span><span class="nv" id="mwSQ">GITHUB_TOKEN</span><span class="o" id="mwSg">=</span><span class="k" id="mwSw">$(</span>gh<span class="w" id="mwTA"> </span>auth<span class="w" id="mwTQ"> </span>token<span class="k" id="mwTg">)</span><span class="w" id="mwTw"> </span>docker<span class="w" id="mwUA"> </span>build<span class="w" id="mwUQ"> </span>-f<span class="w" id="mwUg"> </span>binary.Dockerfile<span class="w" id="mwUw"> </span>--target<span class="w" id="mwVA"> </span><span class="nb" id="mwVQ">export</span><span class="w" id="mwVg"> </span><span class="se" id="mwVw">\</span>
-<span class="w" id="mwWA">  </span>--secret<span class="w" id="mwWQ"> </span><span class="nv" id="mwWg">id</span><span class="o" id="mwWw">=</span>github-token,env<span class="o" id="mwXA">=</span>GITHUB_TOKEN<span class="w" id="mwXQ"> </span>-o<span class="w" id="mwXg"> </span><span class="nv" id="mwXw">type</span><span class="o" id="mwYA">=</span>local,dest<span class="o" id="mwYQ">=</span>out<span class="w" id="mwYg"> </span>.
+<p><code>PATH</code>에 설치하는 방법과, 있으면 함께 쓰는 호스트 프로그램은 <a href="../Standalone_binary/ko.html" title="Special:MyLanguage/Standalone binary">단독 실행 바이너리</a>에서 다룹니다.
+</p><p><span id="a-github-rate-limit"></span>
+</p>
+<div class="mw-heading mw-heading3"><h3 id="GitHub_요청_제한"><span id="GitHub_.EC.9A.94.EC.B2.AD_.EC.A0.9C.ED.95.9C"></span>GitHub 요청 제한</h3></div>
+<p>정적 PHP 빌드는 컴파일할 라이브러리를 <code>api.github.com</code>을 통해 찾는데, 토큰을 보내지 않는 주소에는 시간당 60번만 응답합니다. 회사 네트워크라면 그 뒤에 있는 모두가 그 몫을 나눠 씁니다. 여기서 멈춘 빌드에는 토큰이 필요하고, 이미 로그인해 둔 계정의 토큰은 <a rel="nofollow" class="external text" href="https://cli.github.com/">GitHub CLI</a>가 출력해 줍니다:
+</p>
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span><span class="nv">GITHUB_TOKEN</span><span class="o">=</span><span class="k">$(</span>gh<span class="w"> </span>auth<span class="w"> </span>token<span class="k">)</span><span class="w"> </span>docker<span class="w"> </span>build<span class="w"> </span>-f<span class="w"> </span>binary.Dockerfile<span class="w"> </span>--target<span class="w"> </span><span class="nb">export</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>--secret<span class="w"> </span><span class="nv">id</span><span class="o">=</span>github-token,env<span class="o">=</span>GITHUB_TOKEN<span class="w"> </span>-o<span class="w"> </span><span class="nv">type</span><span class="o">=</span>local,dest<span class="o">=</span>out<span class="w"> </span>.
 </pre></div>
+<p>빌드 시크릿으로 전달되므로 이미지의 어떤 레이어에도 기록되지 않습니다.
+</p>
+<hr />
+<p>Wikven을 빌드하는 데 그치지 않고 직접 손보려면, <a href="../Development/ko.html" title="Special:MyLanguage/Development">개발</a>이 구성 요소가 무엇이고 빌드가 그것들로 무엇을 하는지 설명합니다.
+</p>
+<style data-mw-deduplicate="TemplateStyles:r128">.mw-parser-output .wikven-prevnext{clear:both;overflow:hidden}.mw-parser-output .wikven-prevnext-prev{float:left}.mw-parser-output .wikven-prevnext-next{float:right}</style><div class="wikven-prevnext"><div class="wikven-prevnext-prev">&#8592;&#160;<a href="../Writing_an_extension/ko.html" title="Special:MyLanguage/Writing an extension">확장 기능 만들기</a></div><div class="wikven-prevnext-next"><a href="../Development/ko.html" title="Special:MyLanguage/Development">개발</a>&#160;&#8594;</div></div>
 
-<p id="mwYw">빌드 시크릿으로 전달되므로 이미지의 어떤 레이어에도 기록되지 않습니다.</p>
-
-<hr id="mwZA"/>
-
-<p id="mwZQ"><span about="#mwt6" typeof="mw:Transclusion" id="mwZg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span>을 빌드하는 데 그치지 않고 직접 손보려면, <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Development" title="Special:MyLanguage/Development" id="mwZw">개발</a>이 구성 요소가 무엇이고 빌드가 그것들로 무엇을 하는지 설명합니다.</p>
-
-<span class="mw-empty-elt" about="#mwt7" typeof="mw:Transclusion" id="mwaA" data-mw='{"parts":[{"template":{"target":{"wt":"prevnext","href":"./Template:prevnext"},"params":{},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r128" typeof="mw:Extension/templatestyles" about="#mwt8" data-mw='{"name":"templatestyles","attrs":{"src":"prevnext/styles.css"}}'>.mw-parser-output .wikven-prevnext{clear:both;overflow:hidden}.mw-parser-output .wikven-prevnext-prev{float:left}.mw-parser-output .wikven-prevnext-next{float:right}</style></span><div class="wikven-prevnext" about="#mwt7" id="mwaQ"><div class="wikven-prevnext-prev"><span typeof="mw:Entity">←</span><span typeof="mw:Entity"> </span><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Writing_an_extension" title="Special:MyLanguage/Writing an extension">확장 기능 만들기</a></div><div class="wikven-prevnext-next"><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Development" title="Special:MyLanguage/Development">개발</a><span typeof="mw:Entity"> </span><span typeof="mw:Entity">→</span></div></div></section></section>
-
-<!-- Parsoid 0.24.2.0 -->
-</div><!--
-Post‐processing cache key my_wiki:postproc‐pcache:1415:|#|:idhash:injectTOC=0!postproc=1!skin=vector‐2022!useParsoid=1!userlang=ko, generated at 20261205103402
--->
+</div>
 <div class="printfooter" data-nosnippet="" lang="ko" dir="ltr">원본 주소 "<a dir="ltr" href="https://chaotic-ground.github.io/wikven/Building_from_source/ko.html">https://chaotic-ground.github.io/wikven/Building_from_source/ko.html</a>"</div></div>
 					<div id="catlinks" class="catlinks catlinks-allhidden" data-mw-interface=""></div>
 				</div>
@@ -649,7 +633,6 @@ Post‐processing cache key my_wiki:postproc‐pcache:1415:|#|:idhash:injectTOC=
 			<footer id="footer" class="mw-footer"  lang="ko" dir="ltr">
 				<ul id="footer-info" class="mw-portlet mw-portlet-footer-info">
 	<li id="footer-info-lastmod"> 이 문서는 2026년 9월 9일 (수) 16:11에 마지막으로 편집되었습니다.</li>
-	<li id="footer-info-renderedwith">이 문서는 <a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid" class="extiw" title="mw:Special:MyLanguage/Parsoid">Parsoid</a>로 렌더링되었습니다.</li>
 </ul>
 
 				<ul id="footer-places" class="mw-portlet mw-portlet-footer-places">
@@ -768,6 +751,6 @@ Post‐processing cache key my_wiki:postproc‐pcache:1415:|#|:idhash:injectTOC=
 		
 	</ul>
 </div>
-<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"4371a228f4f6","wgBackendResponseTime":0});});</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"e9819d8528ce","wgBackendResponseTime":0});});</script>
 </body>
 </html>

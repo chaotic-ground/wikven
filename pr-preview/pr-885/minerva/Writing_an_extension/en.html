@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <title>Writing an extension - Wikven</title>
-<script>(function(){var className="client-js minerva-badge-clientpref-0 skin-theme-clientpref-day mf-font-size-clientpref-regular skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )my_wikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Writing_an_extension/en","wgTitle":"Writing an extension/en","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Writing_an_extension/en","wgRelevantArticleId":0,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSAcceptLanguageList":[],"wgParsoidHtmlVersion":"2.8.0","wgTranslatePageTranslation":"translation","wgTranslatePageTranslationGroup":"page-Writing an extension/en","wgTranslatePriorityLanguages":[],"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true,"wgMinervaPermissions":{"watchable":true,"watch":false},"wgMinervaFeatures":{"donateBanner":false,"donate":true,"mobileOptionsLink":false,"categories":false,"pageIssues":false,"talkAtTop":true,"historyInPageActions":true,"overflowSubmenu":true,"tabsOnSpecials":true,"mainMenuExpanded":true,"minimal":false},"wgMinervaDownloadNamespaces":[0]};
+<script>(function(){var className="client-js minerva-badge-clientpref-0 skin-theme-clientpref-day mf-font-size-clientpref-regular skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )my_wikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Writing_an_extension/en","wgTitle":"Writing an extension/en","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Writing_an_extension/en","wgRelevantArticleId":0,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSAcceptLanguageList":[],"wgTranslatePageTranslation":"translation","wgTranslatePageTranslationGroup":"page-Writing an extension/en","wgTranslatePriorityLanguages":[],"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true,"wgMinervaPermissions":{"watchable":true,"watch":false},"wgMinervaFeatures":{"donateBanner":false,"donate":true,"mobileOptionsLink":false,"categories":false,"pageIssues":false,"talkAtTop":true,"historyInPageActions":true,"overflowSubmenu":true,"tabsOnSpecials":true,"mainMenuExpanded":true,"minimal":false},"wgMinervaDownloadNamespaces":[0]};
 RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.options":"loading","ext.translate.tag.languages":"ready","ext.pygments":"ready","skins.minerva.styles":"ready","skins.minerva.content.styles.images":"ready","mediawiki.hlist":"ready","skins.minerva.codex.styles":"ready","skins.minerva.icons":"ready","skins.minerva.mainMenu.advanced.icons":"ready","ext.translate":"ready","ext.Wikven.minervaStyles":"ready","ext.Wikven.styles":"ready","mobile.init.styles":"ready"};RLPAGEMODULES=[];</script>
 <script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
 }];});});</script>
@@ -209,120 +209,103 @@ Wikven
 				
 			</div>
 			<div id="bodyContent" class="content">
-				<div id="mw-content-text" class="mw-body-content"><div class="mw-pt-translate-header noprint" dir="ltr" lang="en"><a href="https://github.com/chaotic-ground/wikven/edit/main/docs/Writing%20an%20extension/en.wikitext" title="Special:Translate">Translate this page</a></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.2.0" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none"/><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div><ul><li class="toclevel-1 tocsection-1"><a href="#What_a_build_is"><span class="tocnumber">1</span> <span class="toctext">What a build is</span></a></li><li class="toclevel-1 tocsection-2"><a href="#Getting_your_extension_into_a_build"><span class="tocnumber">2</span> <span class="toctext">Getting your extension into a build</span></a></li><li class="toclevel-1 tocsection-3"><a href="#Local_URLs:_the_one_contract_to_read"><span class="tocnumber">3</span> <span class="toctext">Local URLs: the one contract to read</span></a></li><li class="toclevel-1 tocsection-4"><a href="#Your_code_runs_once_per_skin,_in_parallel"><span class="tocnumber">4</span> <span class="toctext">Your code runs once per skin, in parallel</span></a></li><li class="toclevel-1 tocsection-5"><a href="#Reproducibility"><span class="tocnumber">5</span> <span class="toctext">Reproducibility</span></a></li><li class="toclevel-1 tocsection-6"><a href="#Jobs"><span class="tocnumber">6</span> <span class="toctext">Jobs</span></a></li><li class="toclevel-1 tocsection-7"><a href="#What_Wikven_already_removes"><span class="tocnumber">7</span> <span class="toctext">What <span>Wikven</span> already removes</span></a></li><li class="toclevel-1 tocsection-8"><a href="#Checking_your_work"><span class="tocnumber">8</span> <span class="toctext">Checking your work</span></a></li><li class="toclevel-1 tocsection-9"><a href="#See_also"><span class="tocnumber">9</span> <span class="toctext">See also</span></a></li></ul></div>
+				<div id="mw-content-text" class="mw-body-content"><div class="mw-pt-translate-header noprint" dir="ltr" lang="en"><a href="https://github.com/chaotic-ground/wikven/edit/main/docs/Writing%20an%20extension/en.wikitext" title="Special:Translate">Translate this page</a></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr"><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none" /><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div>
+<ul>
+<li class="toclevel-1 tocsection-1"><a href="#What_a_build_is"><span class="tocnumber">1</span> <span class="toctext">What a build is</span></a></li>
+<li class="toclevel-1 tocsection-2"><a href="#Getting_your_extension_into_a_build"><span class="tocnumber">2</span> <span class="toctext">Getting your extension into a build</span></a></li>
+<li class="toclevel-1 tocsection-3"><a href="#Local_URLs:_the_one_contract_to_read"><span class="tocnumber">3</span> <span class="toctext">Local URLs: the one contract to read</span></a></li>
+<li class="toclevel-1 tocsection-4"><a href="#Your_code_runs_once_per_skin,_in_parallel"><span class="tocnumber">4</span> <span class="toctext">Your code runs once per skin, in parallel</span></a></li>
+<li class="toclevel-1 tocsection-5"><a href="#Reproducibility"><span class="tocnumber">5</span> <span class="toctext">Reproducibility</span></a></li>
+<li class="toclevel-1 tocsection-6"><a href="#Jobs"><span class="tocnumber">6</span> <span class="toctext">Jobs</span></a></li>
+<li class="toclevel-1 tocsection-7"><a href="#What_Wikven_already_removes"><span class="tocnumber">7</span> <span class="toctext">What Wikven already removes</span></a></li>
+<li class="toclevel-1 tocsection-8"><a href="#Checking_your_work"><span class="tocnumber">8</span> <span class="toctext">Checking your work</span></a></li>
+<li class="toclevel-1 tocsection-9"><a href="#See_also"><span class="tocnumber">9</span> <span class="toctext">See also</span></a></li>
+</ul>
+</div>
 
-<div class="mw-pt-languages noprint navigation-not-searchable" lang="en" dir="ltr" typeof="mw:Extension/languages" about="#mwt1" id="mwAw" data-mw='{"name":"languages","attrs":{}}'><div class="mw-pt-languages-label">Other languages:</div><ul class="mw-pt-languages-list"><li><a href="https://chaotic-ground.github.io/index.php/Writing_an_extension.html" class="mw-pt-languages-ui mw-pt-progress mw-pt-progress--complete" title="Writing an extension (100% translated)" lang="en" dir="ltr">English</a></li>
-<li><a href="https://chaotic-ground.github.io/index.php/Writing_an_extension/ko.html" class="mw-pt-progress mw-pt-progress--complete" title="확장 기능 만들기 (100% translated)" lang="ko" dir="ltr">한국어</a></li></ul></div>
-<p id="mwBA">This page is for people writing a MediaWiki extension or skin that has to work inside a <span about="#mwt2" typeof="mw:Transclusion" id="mwBQ" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> build. It assumes you know how to write one for a live wiki; what follows is only what a static export changes. <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Development" title="Special:MyLanguage/Development" id="mwBg">Development</a> describes how <span about="#mwt3" typeof="mw:Transclusion" id="mwBw" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> itself is built, which is a different question.</p>
-
-</section><section data-mw-section-id="1" id="mwCA" aria-labelledby="What_a_build_is"><div class="mw-heading mw-heading2"><h2 id="What_a_build_is">What a build is</h2></div>
-
-<p id="mwCQ">A <span about="#mwt4" typeof="mw:Transclusion" id="mwCg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> build boots MediaWiki once, on the command line, renders every page to a file, and exits. The reader is then served plain files by a host that runs no PHP.</p>
-
-<p id="mwCw">That MediaWiki is <b id="mwDA"><span about="#mwt5" typeof="mw:Transclusion" id="mwDQ" data-mw='{"parts":[{"template":{"target":{"wt":"CURRENTVERSION","function":"currentversion"},"params":{},"i":0}}]}'>1.47.0</span></b>, the release the image and the binary are built on, so it is the one your extension has to work with. <span about="#mwt6" typeof="mw:Transclusion" id="mwDg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> itself supports the release <a rel="mw:ExtLink nofollow" href="https://github.com/chaotic-ground/wikven/blob/main/extension.json" class="external text" id="mwDw"><code id="mwEA">extension.json</code></a> names, and later; if you write against a newer one, a site running the released image will not have it.</p>
-
-<p id="mwEQ">Two consequences run through everything below:</p>
-
-<ul id="mwEg"><li id="mwEw"><b id="mwFA">Your code runs at build time, not at view time.</b> There is no <code id="mwFQ">load.php</code>, no action API and no database once the site is deployed. Anything your extension would normally do in response to a request has to happen during the build, or ship as static JavaScript that needs no server.</li>
-<li id="mwFg"><b id="mwFw">The build is not a request.</b> <code id="mwGA">MW_ENTRY_POINT</code> is <code id="mwGQ">cli</code>, there is no <code id="mwGg">WebRequest</code> worth reading, and a hook of yours that assumes a user, a session or a title from the URL will not find one. <span about="#mwt7" typeof="mw:Transclusion" id="mwGw" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span>'s own hooks guard on <code id="mwHA">MW_ENTRY_POINT === 'cli'</code> for this reason.</li></ul>
-
-</section><section data-mw-section-id="2" id="mwHQ" aria-labelledby="Getting_your_extension_into_a_build"><div class="mw-heading mw-heading2"><h2 id="Getting_your_extension_into_a_build">Getting your extension into a build</h2></div>
-
-<p id="mwHg">A site lists what it wants in its <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration" title="Special:MyLanguage/Configuration" id="mwHw"><code id="mwIA">.wikven.yaml</code> file</a>. Extensions bundled with the image are named and nothing else is needed; anything else is fetched at build time from a source declared under <code id="mwIQ">WikvenRepositories</code> — a tarball, a Git repository, or a Composer package.</p>
-
-<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt8" id="mwIg" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nextensions:\n  - MyExtension\nconfig:\n  MyExtensionGreeting: Hello\nWikvenRepositories:\n  MyExtension:\n    repository: https://github.com/example/mediawiki-extensions-MyExtension.git\n    reference: v1.2.3\n"}}'><pre id="mwIw"><span id="mwJA"></span><span class="nt" id="mwJQ">extensions</span><span class="p" id="mwJg">:</span>
-<span class="w" id="mwJw">  </span><span class="p p-Indicator" id="mwKA">-</span><span class="w" id="mwKQ"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwKg">MyExtension</span>
-<span class="nt" id="mwKw">config</span><span class="p" id="mwLA">:</span>
-<span class="w" id="mwLQ">  </span><span class="nt" id="mwLg">MyExtensionGreeting</span><span class="p" id="mwLw">:</span><span class="w" id="mwMA"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwMQ">Hello</span>
-<span class="nt" id="mwMg">WikvenRepositories</span><span class="p" id="mwMw">:</span>
-<span class="w" id="mwNA">  </span><span class="nt" id="mwNQ">MyExtension</span><span class="p" id="mwNg">:</span>
-<span class="w" id="mwNw">    </span><span class="nt" id="mwOA">repository</span><span class="p" id="mwOQ">:</span><span class="w" id="mwOg"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwOw">https://github.com/example/mediawiki-extensions-MyExtension.git</span>
-<span class="w" id="mwPA">    </span><span class="nt" id="mwPQ">reference</span><span class="p" id="mwPg">:</span><span class="w" id="mwPw"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwQA">v1.2.3</span>
+<div class="mw-pt-languages noprint navigation-not-searchable" lang="en" dir="ltr"><div class="mw-pt-languages-label">Other languages:</div><ul class="mw-pt-languages-list"><li><a href="../Writing_an_extension.html" class="mw-pt-languages-ui mw-pt-progress mw-pt-progress--complete" title="Writing an extension (100% translated)" lang="en" dir="ltr">English</a></li>
+<li><a href="../Writing_an_extension/ko.html" class="mw-pt-progress mw-pt-progress--complete" title="확장 기능 만들기 (100% translated)" lang="ko" dir="ltr">한국어</a></li></ul></div>
+<p>This page is for people writing a MediaWiki extension or skin that has to work inside a Wikven build. It assumes you know how to write one for a live wiki; what follows is only what a static export changes. <a href="../Development/en.html" title="Special:MyLanguage/Development">Development</a> describes how Wikven itself is built, which is a different question.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="What_a_build_is">What a build is</h2></div>
+<p>A Wikven build boots MediaWiki once, on the command line, renders every page to a file, and exits. The reader is then served plain files by a host that runs no PHP.
+</p><p>That MediaWiki is <b>1.47.0</b>, the release the image and the binary are built on, so it is the one your extension has to work with. Wikven itself supports the release <a rel="nofollow" class="external text" href="https://github.com/chaotic-ground/wikven/blob/main/extension.json"><code>extension.json</code></a> names, and later; if you write against a newer one, a site running the released image will not have it.
+</p><p>Two consequences run through everything below:
+</p>
+<ul><li><b>Your code runs at build time, not at view time.</b> There is no <code>load.php</code>, no action API and no database once the site is deployed. Anything your extension would normally do in response to a request has to happen during the build, or ship as static JavaScript that needs no server.</li>
+<li><b>The build is not a request.</b> <code>MW_ENTRY_POINT</code> is <code>cli</code>, there is no <code>WebRequest</code> worth reading, and a hook of yours that assumes a user, a session or a title from the URL will not find one. Wikven's own hooks guard on <code>MW_ENTRY_POINT === 'cli'</code> for this reason.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Getting_your_extension_into_a_build">Getting your extension into a build</h2></div>
+<p>A site lists what it wants in its <a href="../Configuration/en.html" title="Special:MyLanguage/Configuration"><code>.wikven.yaml</code> file</a>. Extensions bundled with the image are named and nothing else is needed; anything else is fetched at build time from a source declared under <code>WikvenRepositories</code> — a tarball, a Git repository, or a Composer package.
+</p>
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span><span class="nt">extensions</span><span class="p">:</span>
+<span class="w">  </span><span class="p p-Indicator">-</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">MyExtension</span>
+<span class="nt">config</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">MyExtensionGreeting</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">Hello</span>
+<span class="nt">WikvenRepositories</span><span class="p">:</span>
+<span class="w">  </span><span class="nt">MyExtension</span><span class="p">:</span>
+<span class="w">    </span><span class="nt">repository</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">https://github.com/example/mediawiki-extensions-MyExtension.git</span>
+<span class="w">    </span><span class="nt">reference</span><span class="p">:</span><span class="w"> </span><span class="l l-Scalar l-Scalar-Plain">v1.2.3</span>
 </pre></div>
-
-<p id="mwQQ">Your settings need no support from <span about="#mwt9" typeof="mw:Transclusion" id="mwQg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span>. The site's <code id="mwQw">config</code> map is applied through MediaWiki's own settings loader, so any key your <code id="mwRA">extension.json</code> declares under <code id="mwRQ">config</code> can be set there, and reaches you as the global you already read.</p>
-
-<p id="mwRg">Pin a reference rather than tracking a branch. A build of a given revision of a site should fetch the code that revision was tested against, and the docs site pins every fetched component for that reason.</p>
-
-</section><section data-mw-section-id="3" id="mwRw" aria-labelledby="Local_URLs:_the_one_contract_to_read"><div class="mw-heading mw-heading2"><h2 id="Local_URLs:_the_one_contract_to_read">Local URLs: the one contract to read</h2></div>
-
-<p id="mwSA">Read this section before you write anything that emits a URL. It is the one place where code that is correct on a live wiki is wrong, and being correct elsewhere is what makes it easy to miss here.</p>
-
-<p id="mwSQ"><span about="#mwt10" typeof="mw:Transclusion" id="mwSg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> makes page URLs <b id="mwSw">document-relative</b>. <code id="mwTA">Title::getLocalURL()</code> answers <code id="mwTQ">./Page.html</code>, and because a page whose title has a slash is exported into a real directory, a page one level down needs <code id="mwTg">../Page.html</code> to mean the same thing. <code id="mwTw">maintenance/rename.php</code> applies that correction per page, by the page's own depth.</p>
-
-<p id="mwUA">It corrects two places:</p>
-
-<ul id="mwUQ"><li id="mwUg">the page's markup — <code id="mwUw">href</code>, <code id="mwVA">src</code>, <code id="mwVQ">srcset</code> and CSS <code id="mwVg">url()</code>;</li>
-<li id="mwVw">the page's own JavaScript config, the <code id="mwWA">RLCONF</code> object, so a local URL you export as a config var is corrected the way an <code id="mwWQ">href</code> is.</li></ul>
-
-<p id="mwWg">It cannot correct a third: <b id="mwWw">a local URL you bake into a ResourceLoader module's bundle.</b> One bundle file serves every page at every depth, so there is no depth to correct it by, and nothing will fix it for you. If your module ships a URL, anchor it yourself against a value that is site-root-anchored by construction rather than against the document.</p>
-
-<p id="mwXA">The instance this was found through: SifterSearch baked the search results page's URL into its module config, which meant a reader who searched from a page one directory down was sent to a page that does not exist. It was fixed on the extension's side, by resolving that URL against the bundle path the site already declares.</p>
-
-</section><section data-mw-section-id="4" id="mwXQ" aria-labelledby="Your_code_runs_once_per_skin,_in_parallel"><div class="mw-heading mw-heading2"><h2 id="Your_code_runs_once_per_skin,_in_parallel"><span id="Your_code_runs_once_per_skin.2C_in_parallel" typeof="mw:FallbackId"></span>Your code runs once per skin, in parallel</h2></div>
-
-<p id="mwXg">A site with three skins renders three times. Each pass is a <b id="mwXw">separate process</b> with its own MediaWiki boot, its own copy of the database, and its own output directory, and passes run beside each other. Three rules follow:</p>
-
-<ul id="mwYA"><li id="mwYQ"><b id="mwYg">Be a reader of the database, not a writer.</b> The content is final before the passes start. A pass that writes contends with the others for the same file, and writes something the next pass would have written identically anyway.</li>
-<li id="mwYw"><b id="mwZA">Write only inside your pass's own output directory</b> (<code id="mwZQ">$wgWikvenHtmlDirectory</code>). Note the trap: the main skin renders into the export root, which is the <b id="mwZg">parent</b> of every other skin's directory, so "everything below my output directory" is not the same set as "my pages" for that pass.</li>
-<li id="mwZw"><b id="mwaA">Do not assume you are alone.</b> Anything you create outside your own directory can be raced by another pass.</li></ul>
-
-</section><section data-mw-section-id="5" id="mwaQ" aria-labelledby="Reproducibility"><div class="mw-heading mw-heading2"><h2 id="Reproducibility">Reproducibility</h2></div>
-
-<p id="mwag">Two builds of the same source must produce <b id="mwaw">byte-identical</b> output. That is what makes a rebuild safe to publish: a page that differs between two exports differs because the source did. The build already freezes the clock, pins <code id="mwbA">page_touched</code>, strips the request and render ids MediaWiki stamps into each page, and runs the job queue in a fixed order to get there, and one value of yours read from the clock undoes all of it.</p>
-
-<p id="mwbQ">So do not put into rendered output:</p>
-
-<ul id="mwbg"><li id="mwbw">a timestamp, a duration, or anything else read from the clock;</li>
-<li id="mwcA">a random value, a request id, a hostname, a process id, or an absolute path from the build machine;</li>
-<li id="mwcQ">anything ordered by the filesystem — sort a directory listing before you write from it.</li></ul>
-
-<p id="mwcg">If your extension has a cache keyed on any of the above, key it on content instead.</p>
-
-</section><section data-mw-section-id="6" id="mwcw" aria-labelledby="Jobs"><div class="mw-heading mw-heading2"><h2 id="Jobs">Jobs</h2></div>
-
-<p id="mwdA">Enqueue jobs as you normally would. The build drains the queue before any skin renders, one job type at a time in name order, so a job of yours has run by the time pages are rendered.</p>
-
-<p id="mwdQ">One thing to know if your job is expensive and gets enqueued per revision: the build holds the search index job back to the very end of the queue, because it was otherwise re-running on every pass of the queue and throwing away all but the last result. A job of the same shape wants the same treatment.</p>
-
-</section><section data-mw-section-id="7" id="mwdg" aria-labelledby="What_Wikven_already_removes"><div class="mw-heading mw-heading2"><h2 id="What_Wikven_already_removes">What <span about="#mwt11" typeof="mw:Transclusion" id="mwdw" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> already removes</h2></div>
-
-<p id="mweA">Do not re-add UI that needs a live wiki — <span about="#mwt12" typeof="mw:Transclusion" id="mweQ" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> has taken it out on purpose:</p>
-
-<ul id="mweg"><li id="mwew">the edit and history UI, and the sidebar's wiki-only links;</li>
-<li id="mwfA">the search box, unless a <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Searching" title="Special:MyLanguage/Searching" id="mwfQ">static search index</a> is providing results;</li>
-<li id="mwfg">the history action, which renders nothing.</li></ul>
-
-<p id="mwfw">Footer links to edit, history and source are pointed at the URLs the site configures (<code id="mwgA">WikvenEditUrl</code> and friends), so if your extension adds a link of that kind, take the same route rather than linking a <code id="mwgQ">Special:</code> page the export does not contain.</p>
-
-</section><section data-mw-section-id="8" id="mwgg" aria-labelledby="Checking_your_work"><div class="mw-heading mw-heading2"><h2 id="Checking_your_work">Checking your work</h2></div>
-
-<p id="mwgw">Build a site that uses your extension and look at the output, rather than trusting a live wiki to agree:</p>
-
-<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt13" id="mwhA" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\ndocker run --rm \\\n  -v \"$(pwd)/docs:/workspace/src\" \\\n  -v \"$(pwd)/dist:/workspace/dist\" \\\n  wikven\n"}}'><pre id="mwhQ"><span id="mwhg"></span>docker<span class="w" id="mwhw"> </span>run<span class="w" id="mwiA"> </span>--rm<span class="w" id="mwiQ"> </span><span class="se" id="mwig">\</span>
-<span class="w" id="mwiw">  </span>-v<span class="w" id="mwjA"> </span><span class="s2" id="mwjQ">"</span><span class="k" id="mwjg">$(</span><span class="nb" id="mwjw">pwd</span><span class="k" id="mwkA">)</span><span class="s2" id="mwkQ">/docs:/workspace/src"</span><span class="w" id="mwkg"> </span><span class="se" id="mwkw">\</span>
-<span class="w" id="mwlA">  </span>-v<span class="w" id="mwlQ"> </span><span class="s2" id="mwlg">"</span><span class="k" id="mwlw">$(</span><span class="nb" id="mwmA">pwd</span><span class="k" id="mwmQ">)</span><span class="s2" id="mwmg">/dist:/workspace/dist"</span><span class="w" id="mwmw"> </span><span class="se" id="mwnA">\</span>
-<span class="w" id="mwnQ">  </span>wikven
+<p>Your settings need no support from Wikven. The site's <code>config</code> map is applied through MediaWiki's own settings loader, so any key your <code>extension.json</code> declares under <code>config</code> can be set there, and reaches you as the global you already read.
+</p><p>Pin a reference rather than tracking a branch. A build of a given revision of a site should fetch the code that revision was tested against, and the docs site pins every fetched component for that reason.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Local_URLs:_the_one_contract_to_read">Local URLs: the one contract to read</h2></div>
+<p>Read this section before you write anything that emits a URL. It is the one place where code that is correct on a live wiki is wrong, and being correct elsewhere is what makes it easy to miss here.
+</p><p>Wikven makes page URLs <b>document-relative</b>. <code>Title::getLocalURL()</code> answers <code>./Page.html</code>, and because a page whose title has a slash is exported into a real directory, a page one level down needs <code>../Page.html</code> to mean the same thing. <code>maintenance/rename.php</code> applies that correction per page, by the page's own depth.
+</p><p>It corrects two places:
+</p>
+<ul><li>the page's markup — <code>href</code>, <code>src</code>, <code>srcset</code> and CSS <code>url()</code>;</li>
+<li>the page's own JavaScript config, the <code>RLCONF</code> object, so a local URL you export as a config var is corrected the way an <code>href</code> is.</li></ul>
+<p>It cannot correct a third: <b>a local URL you bake into a ResourceLoader module's bundle.</b> One bundle file serves every page at every depth, so there is no depth to correct it by, and nothing will fix it for you. If your module ships a URL, anchor it yourself against a value that is site-root-anchored by construction rather than against the document.
+</p><p>The instance this was found through: SifterSearch baked the search results page's URL into its module config, which meant a reader who searched from a page one directory down was sent to a page that does not exist. It was fixed on the extension's side, by resolving that URL against the bundle path the site already declares.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Your_code_runs_once_per_skin,_in_parallel"><span id="Your_code_runs_once_per_skin.2C_in_parallel"></span>Your code runs once per skin, in parallel</h2></div>
+<p>A site with three skins renders three times. Each pass is a <b>separate process</b> with its own MediaWiki boot, its own copy of the database, and its own output directory, and passes run beside each other. Three rules follow:
+</p>
+<ul><li><b>Be a reader of the database, not a writer.</b> The content is final before the passes start. A pass that writes contends with the others for the same file, and writes something the next pass would have written identically anyway.</li>
+<li><b>Write only inside your pass's own output directory</b> (<code>$wgWikvenHtmlDirectory</code>). Note the trap: the main skin renders into the export root, which is the <b>parent</b> of every other skin's directory, so "everything below my output directory" is not the same set as "my pages" for that pass.</li>
+<li><b>Do not assume you are alone.</b> Anything you create outside your own directory can be raced by another pass.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="Reproducibility">Reproducibility</h2></div>
+<p>Two builds of the same source must produce <b>byte-identical</b> output. That is what makes a rebuild safe to publish: a page that differs between two exports differs because the source did. The build already freezes the clock, pins <code>page_touched</code>, strips the request and render ids MediaWiki stamps into each page, and runs the job queue in a fixed order to get there, and one value of yours read from the clock undoes all of it.
+</p><p>So do not put into rendered output:
+</p>
+<ul><li>a timestamp, a duration, or anything else read from the clock;</li>
+<li>a random value, a request id, a hostname, a process id, or an absolute path from the build machine;</li>
+<li>anything ordered by the filesystem — sort a directory listing before you write from it.</li></ul>
+<p>If your extension has a cache keyed on any of the above, key it on content instead.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Jobs">Jobs</h2></div>
+<p>Enqueue jobs as you normally would. The build drains the queue before any skin renders, one job type at a time in name order, so a job of yours has run by the time pages are rendered.
+</p><p>One thing to know if your job is expensive and gets enqueued per revision: the build holds the search index job back to the very end of the queue, because it was otherwise re-running on every pass of the queue and throwing away all but the last result. A job of the same shape wants the same treatment.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="What_Wikven_already_removes">What Wikven already removes</h2></div>
+<p>Do not re-add UI that needs a live wiki — Wikven has taken it out on purpose:
+</p>
+<ul><li>the edit and history UI, and the sidebar's wiki-only links;</li>
+<li>the search box, unless a <a href="../Searching/en.html" title="Special:MyLanguage/Searching">static search index</a> is providing results;</li>
+<li>the history action, which renders nothing.</li></ul>
+<p>Footer links to edit, history and source are pointed at the URLs the site configures (<code>WikvenEditUrl</code> and friends), so if your extension adds a link of that kind, take the same route rather than linking a <code>Special:</code> page the export does not contain.
+</p>
+<div class="mw-heading mw-heading2"><h2 id="Checking_your_work">Checking your work</h2></div>
+<p>Build a site that uses your extension and look at the output, rather than trusting a live wiki to agree:
+</p>
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span>docker<span class="w"> </span>run<span class="w"> </span>--rm<span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-v<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/docs:/workspace/src"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>-v<span class="w"> </span><span class="s2">"</span><span class="k">$(</span><span class="nb">pwd</span><span class="k">)</span><span class="s2">/dist:/workspace/dist"</span><span class="w"> </span><span class="se">\</span>
+<span class="w">  </span>wikven
 </pre></div>
+<p>Worth checking specifically:
+</p>
+<ul><li>open a page <b>at depth</b> — one whose title contains a slash — and follow the links your extension renders, since a URL bug shows up nowhere else;</li>
+<li>build twice into different directories and <code>diff -r</code> them, which is how an unstable value in your output shows itself;</li>
+<li>build with more than one skin configured, so a pass that reaches outside its own output is caught.</li></ul>
+<div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
+<ul><li><a href="../Configuration/en.html" title="Special:MyLanguage/Configuration">Configuration</a> — every setting a site can name, including <code>WikvenRepositories</code>.</li>
+<li><a href="../Development/en.html" title="Special:MyLanguage/Development">Development</a> — the build pipeline, step by step.</li>
+<li><a href="../JavaScript/en.html" title="Special:MyLanguage/JavaScript">JavaScript</a> — how scripts and gadgets are bundled for a static host.</li></ul>
+<style data-mw-deduplicate="TemplateStyles:r128">.mw-parser-output .wikven-prevnext{clear:both;overflow:hidden}.mw-parser-output .wikven-prevnext-prev{float:left}.mw-parser-output .wikven-prevnext-next{float:right}</style><div class="wikven-prevnext"><div class="wikven-prevnext-prev">&#8592;&#160;<a href="../Commands/en.html" title="Special:MyLanguage/Commands">Commands</a></div><div class="wikven-prevnext-next"><a href="../Building_from_source/en.html" title="Special:MyLanguage/Building from source">Building from source</a>&#160;&#8594;</div></div>
 
-<p id="mwng">Worth checking specifically:</p>
-
-<ul id="mwnw"><li id="mwoA">open a page <b id="mwoQ">at depth</b> — one whose title contains a slash — and follow the links your extension renders, since a URL bug shows up nowhere else;</li>
-<li id="mwog">build twice into different directories and <code id="mwow">diff -r</code> them, which is how an unstable value in your output shows itself;</li>
-<li id="mwpA">build with more than one skin configured, so a pass that reaches outside its own output is caught.</li></ul>
-
-</section><section data-mw-section-id="9" id="mwpQ" aria-labelledby="See_also"><div class="mw-heading mw-heading2"><h2 id="See_also">See also</h2></div>
-
-<ul id="mwpg"><li id="mwpw"><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration" title="Special:MyLanguage/Configuration" id="mwqA">Configuration</a> — every setting a site can name, including <code id="mwqQ">WikvenRepositories</code>.</li>
-<li id="mwqg"><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Development" title="Special:MyLanguage/Development" id="mwqw">Development</a> — the build pipeline, step by step.</li>
-<li id="mwrA"><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/JavaScript" title="Special:MyLanguage/JavaScript" id="mwrQ">JavaScript</a> — how scripts and gadgets are bundled for a static host.</li></ul>
-
-<span class="mw-empty-elt" about="#mwt14" typeof="mw:Transclusion" id="mwrg" data-mw='{"parts":[{"template":{"target":{"wt":"prevnext","href":"./Template:prevnext"},"params":{},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r128" typeof="mw:Extension/templatestyles" about="#mwt15" data-mw='{"name":"templatestyles","attrs":{"src":"prevnext/styles.css"}}'>.mw-parser-output .wikven-prevnext{clear:both;overflow:hidden}.mw-parser-output .wikven-prevnext-prev{float:left}.mw-parser-output .wikven-prevnext-next{float:right}</style></span><div class="wikven-prevnext" about="#mwt14" id="mwrw"><div class="wikven-prevnext-prev"><span typeof="mw:Entity">←</span><span typeof="mw:Entity"> </span><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Commands" title="Special:MyLanguage/Commands">Commands</a></div><div class="wikven-prevnext-next"><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Building_from_source" title="Special:MyLanguage/Building from source">Building from source</a><span typeof="mw:Entity"> </span><span typeof="mw:Entity">→</span></div></div></section>
-
-<!-- Parsoid 0.24.2.0 -->
-</div><!--
-Post‐processing cache key my_wiki:postproc‐pcache:1465:|#|:idhash:postproc=1!skin=minerva!useParsoid=1, generated at 20261205103402
--->
+</div>
 <div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://chaotic-ground.github.io/wikven/Writing_an_extension/en.html">https://chaotic-ground.github.io/wikven/Writing_an_extension/en.html</a>"</div></div>
 				
 			</div>
@@ -362,7 +345,6 @@ Wikven
 		</ul>	</div>
 			<ul id="footer-info" class="footer-info hlist hlist-separated">
 		<li id="footer-info-lastmod"> This page was last edited on 8 September 2026, at 13:01.</li>
-		<li id="footer-info-renderedwith">Page was rendered with <a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid" class="extiw" title="mw:Special:MyLanguage/Parsoid">Parsoid</a>.</li>
 	</ul>
 	<ul id="footer-places" class="footer-places hlist hlist-separated">
 		<li id="footer-places-source"><a href="https://github.com/chaotic-ground/wikven">View project on GitHub</a></li>
@@ -379,6 +361,6 @@ Wikven
         </ul>
 </div>
 <div class="mw-notification-area" data-mw-interface></div>
-<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"4371a228f4f6","wgBackendResponseTime":0});});</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"e9819d8528ce","wgBackendResponseTime":0});});</script>
 </body>
 </html>
