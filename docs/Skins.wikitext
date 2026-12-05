@@ -103,7 +103,7 @@ config:
   WikvenRepositories:
     Example:
       repository: https://github.com/example/Example.git
-      reference: REL1_46
+      reference: REL1_47
 </syntaxhighlight>
 
 <translate>
@@ -143,7 +143,7 @@ config:
   WikvenRepositories:
     MobileFrontend:
       repository: https://github.com/wikimedia/mediawiki-extensions-MobileFrontend.git
-      reference: REL1_46
+      reference: REL1_47
 </syntaxhighlight>
 
 <translate>
