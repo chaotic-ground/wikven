@@ -5,7 +5,7 @@ FROM composer:2.10.3@sha256:af98f42dfff7c68ba8d53c2164fd9fde1087b7d449514baa38c4
 # The alpine variant: nothing here serves over HTTP, so the default variant's Apache never starts.
 # Same extensions, 873MB against 1.5GB. A bump onto a new release branch has to take the bundled
 # extensions with it; their branch is in updatecli/updatecli.d/mediawiki-extensions.yaml.
-FROM mediawiki:1.46.2-fpm-alpine@sha256:92a3873b338c76c8b116930ce6c758c32d8801013fd98c6236d4150340dfd5c4
+FROM mediawiki:1.47.0-fpm-alpine@sha256:3e9101891dc0d550d4f1f47c2e56e0da091fae8990f701f17f11948737facd0f
 
 # composer installs third-party extensions at bake time. rsvg-convert renders SVG thumbnails, and
 # alpine splits ImageMagick's delegates out, so its convert reads only the PNG family without these.
@@ -52,10 +52,10 @@ RUN arch="$TARGETARCH" \
 # its load-time dependency. Both track this image's MediaWiki branch. Translate pulls spyc into its
 # own vendor/, which its load_composer_autoloader loads.
 ENV COMPOSER_ALLOW_SUPERUSER=1
-# Commits, not the branch tip: REL1_46 takes translatewiki updates weekly, so a branch pin would
+# Commits, not the branch tip: REL1_47 takes translatewiki updates weekly, so a branch pin would
 # build a different Translate from the same wikven commit a week later. updatecli moves them.
-ARG TRANSLATE_VERSION=172c03f31398a8e20a9effdf38e2faaff57c4d13
-ARG ULS_VERSION=5a03df994b10acdf3720cbd212542aec122628f8
+ARG TRANSLATE_VERSION=c2374526f3022d3a10affe9cec3e743e42add3b3
+ARG ULS_VERSION=da6d30dcb0d5b1981885999ebf3690c8a616339f
 # Translate asks for both by range, so an unpinned install takes whatever Packagist serves that day.
 # Exact versions, as temporary constraints rather than written into Translate's manifest.
 ARG SPYC_VERSION=0.6.3

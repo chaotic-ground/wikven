@@ -33,10 +33,10 @@ config:
   WikvenRepositories:
     JsonConfig:
       repository: https://github.com/wikimedia/mediawiki-extensions-JsonConfig.git
-      reference: REL1_46
+      reference: REL1_47
     Chart:
       repository: https://github.com/wikimedia/mediawiki-extensions-Chart.git
-      reference: REL1_46
+      reference: REL1_47
   JsonConfigModels:
     Tabular.JsonConfig: JsonConfig\JCTabularContent
     Chart.JsonConfig: MediaWiki\Extension\Chart\JCChartContent

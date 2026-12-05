@@ -2,7 +2,7 @@
 # use-sorting below are wikven's own.
 extends = "vendor/chaotic-ground/mago-mediawiki-style/style.toml"
 
-# MediaWiki 1.46 (base image) needs PHP 8.3+, so lint against 8.3 though the binary runs newer.
+# MediaWiki 1.47 (base image) needs PHP 8.3+, so lint against 8.3 though the binary runs newer.
 php-version = "8.3"
 
 [source]

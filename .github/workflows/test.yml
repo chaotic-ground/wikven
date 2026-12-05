@@ -106,7 +106,8 @@ jobs:
         run: go test ./...
         working-directory: caddy
 
-  # Run the extension's PHPUnit tests against a real MediaWiki: the 1.46 base the build ships on, and master.
+  # Run the extension's PHPUnit tests against a real MediaWiki: the 1.47 base the build ships on, 1.46,
+  # the oldest extension.json still allows, and master.
   phpunit:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -116,7 +117,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mediawiki-version: [REL1_46, master]
+        mediawiki-version: [REL1_46, REL1_47, master]
     steps:
       - name: Check out MediaWiki core
         if: needs.changes.outputs.docs-only != 'true'
@@ -173,7 +174,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        mediawiki-version: [REL1_46, master]
+        mediawiki-version: [REL1_46, REL1_47, master]
     steps:
       - if: needs.changes.outputs.docs-only != 'true'
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
