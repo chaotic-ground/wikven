@@ -32,6 +32,11 @@ config:
   # the ".wikven.yaml" page displaying a leading dot.
   RestrictDisplayTitle: false
 
+  # Render with the legacy parser. MediaWiki 1.47 made Parsoid the default, and
+  # a bake under it loses what extensions such as Scribunto and Score write into
+  # the page. Moving to Parsoid is a change of its own.
+  UseParsoidParser: false
+
   # Embed files from Wikimedia Commons without uploading them. See Images.
   UseInstantCommons: true
 

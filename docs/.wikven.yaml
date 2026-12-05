@@ -116,9 +116,7 @@ config:
   ChartServiceUrl: http://host.docker.internal:6284/v1/chart/render
   # Score sends LilyPond to a Shellbox rather than running it in the bake, which is what its own
   # message asks for. Two services beside the bake means two names, so this one is not
-  # host.docker.internal; see Special:MyLanguage/Scores. Safe mode is a refusal on any LilyPond
-  # since 2.23.12, which is every LilyPond now.
-  ScoreSafeMode: false
+  # host.docker.internal; see Special:MyLanguage/Scores.
   ScoreUseSvg: true
   ShellboxUrls:
     score: http://score-shellbox:8080

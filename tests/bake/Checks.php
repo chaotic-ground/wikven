@@ -659,7 +659,8 @@ class Checks {
 				continue;
 			}
 			$found = [];
-			preg_match_all('~skins\.[a-z0-9-]*~', $site->read($manifest), $found);
+			// Not core's own mediawiki.skins.* modules (mediawiki.skins.legacy, from 1.47).
+			preg_match_all('~(?<![\w.])skins\.[a-z0-9-]*~', $site->read($manifest), $found);
 			$names = array_values(array_unique($found[0]));
 			sort($names, SORT_STRING);
 			if ($names !== $expected) {
