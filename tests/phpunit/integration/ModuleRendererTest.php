@@ -85,10 +85,9 @@ class ModuleRendererTest extends MediaWikiIntegrationTestCase {
 	}
 
 	/**
-	 * The point of the change: respond() sent Content-Type, ETag, Cache-Control and Expires with
-	 * header(), which warned once per call under a maintenance script that had already written to
-	 * stdout. MediaWiki 1.47 sends them through HttpHeader and no longer warns, so respond() can no
-	 * longer stand witness here; render() still must not send them.
+	 * render() must not send Content-Type, ETag, Cache-Control or Expires: header() warns once per
+	 * call under a maintenance script that has written to stdout. 1.47's respond() no longer warns,
+	 * so it cannot stand witness.
 	 */
 	public function testRenderSendsNoHeaders() {
 		$rl = $this->getServiceContainer()->getResourceLoader();
