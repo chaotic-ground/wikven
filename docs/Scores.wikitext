@@ -13,7 +13,7 @@ This page engraves one:
 
 <translate>
 <!--T:3-->
-A rising scale, and in the page it is an <code>&lt;svg&gt;</code> with a PNG beside it for a browser that wants one. Both are files this build wrote; nothing is fetched while you read.
+A rising scale, and in the page it is an <code>&lt;svg&gt;</code> file this build wrote; nothing is fetched while you read.
 
 <!--T:4-->
 == What a site declares ==
