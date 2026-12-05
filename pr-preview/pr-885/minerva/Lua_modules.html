@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html class="client-nojs minerva-badge-clientpref-0 skin-theme-clientpref-day mf-font-size-clientpref-regular skin-thumbsize-clientpref-standard skin-underline-clientpref-browser" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Lua modules - Wikven</title>
+<script>(function(){var className="client-js minerva-badge-clientpref-0 skin-theme-clientpref-day mf-font-size-clientpref-regular skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )my_wikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Lua_modules","wgTitle":"Lua modules","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":["Pages using Tabber parser tag"],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Lua_modules","wgRelevantArticleId":0,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSAcceptLanguageList":[],"wgParsoidHtmlVersion":"2.8.0","wgTranslatePageTranslation":"source","wgTranslatePageTranslationGroup":"page-Lua modules","wgTranslatePriorityLanguages":[],"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true,"wgMinervaPermissions":{"watchable":true,"watch":false},"wgMinervaFeatures":{"donateBanner":false,"donate":true,"mobileOptionsLink":false,"categories":false,"pageIssues":false,"talkAtTop":true,"historyInPageActions":true,"overflowSubmenu":true,"tabsOnSpecials":true,"mainMenuExpanded":true,"minimal":false},"wgMinervaDownloadNamespaces":[0]};
+RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.options":"loading","ext.translate.tag.languages":"ready","ext.pygments":"ready","ext.tabberNeue.init.styles":"ready","skins.minerva.styles":"ready","skins.minerva.content.styles.images":"ready","mediawiki.hlist":"ready","skins.minerva.codex.styles":"ready","skins.minerva.icons":"ready","skins.minerva.mainMenu.advanced.icons":"ready","ext.translate.edit.documentation.styles":"ready","ext.translate":"ready","ext.Wikven.minervaStyles":"ready","ext.Wikven.styles":"ready","mobile.init.styles":"ready"};RLPAGEMODULES=[];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+
+<script src="./assets/startup-static.js"></script><script src="./assets/modules-static.js"></script><script>mw.loader.load(["ext.pygments.view","ext.tabberNeue","site","mediawiki.page.ready","skins.minerva.scripts","ext.translate.pagetranslation.uls","ext.Wikven.pinnableState","ext.Wikven.appearance","ext.sifter.retarget","ext.gadget.PersistTabber","ext.gadget.SidebarCurrentPage","ext.uls.interface"]);</script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+
+<meta name="generator" content="MediaWiki 1.47.0">
+<meta name="robots" content="noindex,follow,max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-site-verification" content="2rzhjoB0M6oJLKFCyvqcW6_SGAkxpf7o4RIWOGfpfPY">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23157f93%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2223%22%20font-family%3D%22sans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EW%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="./assets/ext.translate.tag.languages.css">
+<link rel="stylesheet" href="./assets/ext.pygments.css">
+<link rel="stylesheet" href="./assets/ext.tabberNeue.init.styles.css">
+<link rel="stylesheet" href="./assets/skins.minerva.styles.css">
+<link rel="stylesheet" href="./assets/skins.minerva.content.styles.images.css">
+<link rel="stylesheet" href="./assets/mediawiki.hlist.css">
+<link rel="stylesheet" href="./assets/skins.minerva.codex.styles.css">
+<link rel="stylesheet" href="./assets/skins.minerva.icons.css">
+<link rel="stylesheet" href="./assets/skins.minerva.mainMenu.advanced.icons.css">
+<link rel="stylesheet" href="./assets/ext.translate.edit.documentation.styles.css">
+<link rel="stylesheet" href="./assets/ext.translate.css">
+<link rel="stylesheet" href="./assets/ext.Wikven.minervaStyles.css">
+<link rel="stylesheet" href="./assets/ext.Wikven.styles.css">
+<link rel="stylesheet" href="./assets/mobile.init.styles.css">
+<link rel="canonical" href="https://chaotic-ground.github.io/wikven/Lua_modules.html">
+<link rel="alternate" hreflang="en" href="https://chaotic-ground.github.io/wikven/Lua_modules.html">
+<link rel="alternate" hreflang="ko" href="https://chaotic-ground.github.io/wikven/Lua_modules/ko.html">
+<link rel="alternate" hreflang="x-default" href="https://chaotic-ground.github.io/wikven/Lua_modules.html">
+<meta property="og:title" content="Lua modules">
+<meta property="og:site_name" content="Wikven">
+<meta property="og:url" content="https://chaotic-ground.github.io/wikven/Lua_modules.html">
+<meta property="og:image" content="https://chaotic-ground.github.io/wikven/assets/img-0d4a6695d20b.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:modified_time" content="2026-10-05T13:00:40Z">
+<meta property="article:published_time" content="2026-10-05T13:00:40Z">
+<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"Article","name":"Lua modules - Wikven","headline":"Lua modules - Wikven","mainEntityOfPage":"Lua modules","identifier":"https:\/\/chaotic-ground.github.io\/wikven\/Lua_modules.html","url":"https:\/\/chaotic-ground.github.io\/wikven\/Lua_modules.html","dateModified":"2026-10-05T13:00:40Z","datePublished":"2026-10-05T13:00:40Z","image":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-0d4a6695d20b.png","width":1200,"height":630},"author":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"publisher":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/chaotic-ground.github.io\/wikven\/Search.html?search={search_term}","query-input":"required name=search_term"}}</script>
+<link rel="stylesheet" href="./assets/webfonts.css"><link rel="stylesheet" href="./assets/site.styles.css"></head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Lua_modules rootpage-Lua_modules skin-minerva action-view skin--responsive minerva--history-page-action-enabled">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><div id="mw-mf-viewport">
+	<div id="mw-mf-page-center">
+		<a class="mw-mf-page-center__mask" href="#"></a>
+		<header class="header-container header-chrome">
+			<div class="minerva-header">
+				<nav class="navigation-drawer toggle-list view-border-box">
+					<input type="checkbox" id="main-menu-input"
+						data-event-name="ui.mainmenu"
+						class="toggle-list__checkbox" role="button" aria-haspopup="true" aria-expanded="false" aria-labelledby="mw-mf-main-menu-button">
+					<label for="main-menu-input" id="mw-mf-main-menu-button" aria-hidden="true" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet toggle-list__toggle">
+    <span class="minerva-icon minerva-icon--menu"></span>
+<span></span>
+</label>
+
+					<div id="mw-mf-page-left" class="menu view-border-box">
+	<ul id="p-navigation" class="toggle-list__list">
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--home" href="./index.html" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--home"></span>
+
+					<span class="toggle-list-item__label">Home</span>
+				</a>
+			</li>
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--random" href="./Special:Randompage.html" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--die"></span>
+
+					<span class="toggle-list-item__label">Random</span>
+				</a>
+			</li>
+	</ul><ul id="p-wikven-navigation" class="toggle-list__list"><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Installation.html"><span class="toggle-list-item__label">Installation</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Getting_Started.html"><span class="toggle-list-item__label">Getting Started</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Pages.html"><span class="toggle-list-item__label">Pages</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Images.html"><span class="toggle-list-item__label">Images</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Skins.html"><span class="toggle-list-item__label">Skins</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Searching.html"><span class="toggle-list-item__label">Searching</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./JavaScript.html"><span class="toggle-list-item__label">JavaScript</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Translating.html"><span class="toggle-list-item__label">Translating</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Editing_sidebar.html"><span class="toggle-list-item__label">Editing sidebar</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Deploying.html"><span class="toggle-list-item__label">Deploying</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Search_engines.html"><span class="toggle-list-item__label">Search engines</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Troubleshooting.html"><span class="toggle-list-item__label">Troubleshooting</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Extensions.html"><span class="toggle-list-item__label">Extensions</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Charts.html"><span class="toggle-list-item__label">Charts</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Hieroglyphs.html"><span class="toggle-list-item__label">Hieroglyphs</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Lua_modules.html"><span class="toggle-list-item__label">Lua modules</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Math.html"><span class="toggle-list-item__label">Math</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Scores.html"><span class="toggle-list-item__label">Scores</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Limitations.html"><span class="toggle-list-item__label">Limitations</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Why_wikitext.html"><span class="toggle-list-item__label">Why wikitext</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Configuration.html"><span class="toggle-list-item__label">Configuration</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Standalone_binary.html"><span class="toggle-list-item__label">Standalone binary</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Commands.html"><span class="toggle-list-item__label">Commands</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Writing_an_extension.html"><span class="toggle-list-item__label">Writing an extension</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Building_from_source.html"><span class="toggle-list-item__label">Building from source</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="./Development.html"><span class="toggle-list-item__label">Development</span></a></li></ul><ul id="p-wikven-settings" class="toggle-list__list"><li class="toggle-list-item" id="t-wikven-settings"><a class="toggle-list-item__anchor" href="./Settings.html"><span class="minerva-icon minerva-icon--settings"></span><span class="toggle-list-item__label">Settings</span></a></li></ul>
+	<ul id="p-interaction" class="toggle-list__list">
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--recentchanges" href="./Special:Recentchanges.html" data-event-name="menu.recentchanges" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--recentChanges"></span>
+
+					<span class="toggle-list-item__label">Recent changes</span>
+				</a>
+			</li>
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--specialPages" href="./Special:Specialpages.html" data-event-name="menu.specialPages" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--specialPages"></span>
+
+					<span class="toggle-list-item__label">Special pages</span>
+				</a>
+			</li>
+	</ul>
+	<ul id="pt-preferences" class="toggle-list__list">
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--preferences" href="./Special:Preferences.html" data-event-name="menu.preferences" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--settings"></span>
+
+					<span class="toggle-list-item__label">Preferences</span>
+				</a>
+			</li>
+	</ul>
+	<ul class="hlist">
+	</ul>
+</div>
+
+					<label class="main-menu-mask" for="main-menu-input"></label>
+				</nav>
+				<div class="branding-box">
+					<a href="./index.html">
+						<span>
+Wikven
+</span>
+					</a>
+				</div>
+					<form role="search" action="/index.php" method="get" class="minerva-search-form">
+				<div class="search-box search-box--typeahead">
+					<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+						<div class="cdx-search-input">
+							<div class="cdx-search-input__input-wrapper">
+								<div class="cdx-text-input cdx-text-input--has-start-icon">
+									<input type="hidden" name="title" value="Special:Search"/>
+									<input class="search skin-minerva-search-trigger cdx-text-input__input" id="searchInput"
+									 type="search" name="search" placeholder="Search Wikven" aria-label="Search Wikven" autocapitalize="none" spellcheck="false" title="Search Wikven [f]" accesskey="f" autocomplete="off">
+									<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<button id="searchIcon" class="cdx-button cdx-button--size-large cdx-button--icon-only cdx-button--weight-quiet skin-minerva-search-trigger">
+	    <span class="minerva-icon minerva-icon--search"></span>
+<span>Search</span>
+	</button>
+</form>
+		<div class="minerva-badge-container">
+					<button id="minerva-badge" class="cdx-button cdx-button--size-large cdx-button--icon-only cdx-button--weight-quiet">
+			    <span class="minerva-icon minerva-icon--badge"></span>
+<span></span>
+			</button>
+		</div>
+				<nav class="minerva-user-navigation" aria-label="User navigation">
+					
+				</nav>
+			</div>
+		</header>
+		<main id="content" class="mw-body">
+			<div class="banner-container">
+			<div id="siteNotice"></div>
+			</div>
+			
+			<div class="pre-content heading-holder">
+				<div class="page-heading">
+					<h1 id="firstHeading" class="firstHeading mw-first-heading"><span lang="en" dir="ltr"><span class="mw-page-title-main">Lua modules</span></span></h1>
+					<div class="tagline"></div>
+				</div>
+					<ul id="p-associated-pages" class="minerva__tab-container">
+							<li class="minerva__tab selected mw-list-item">
+								<a class="minerva__tab-text" href="./Lua_modules.html" rel="" data-event-name="tabs.main">Page</a>
+							</li>
+					</ul>
+				<nav class="page-actions-menu">
+	<ul id="p-views" class="page-actions-menu__list minerva-icon-only-menu">
+		<li id="language-selector" class="page-actions-menu__list-item">
+				<a role="button" href="" data-mw="interface" data-event-name="menu.languages" title="Language" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet language-selector disabled">
+				    <span class="minerva-icon minerva-icon--language"></span>
+<span>Language</span>
+				</a>
+		</li>
+		<li id="page-actions-watch" class="page-actions-menu__list-item">
+				<a role="button" id="ca-watch" href="./Special:Userlogin.html" data-event-name="menu.watch" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet menu__item--page-actions-watch">
+				    <span class="minerva-icon minerva-icon--star"></span>
+<span>Watch</span>
+				</a>
+		</li>
+		<li id="page-actions-history" class="page-actions-menu__list-item">
+				<a role="button" id="ca-history" href="https://github.com/chaotic-ground/wikven/commits/main/docs/Lua%20modules.wikitext" data-event-name="menu.history" data-mw-interface="1" title="Past revisions of this page [h]" accesskey="h" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet mw-list-item menu__item--page-actions-history">
+				    <span class="minerva-icon minerva-icon--history"></span>
+<span>View history</span>
+				</a>
+		</li>
+		<li id="page-actions-edit" class="page-actions-menu__list-item">
+				<a role="button" id="ca-edit" href="https://github.com/chaotic-ground/wikven/edit/main/docs/Lua%20modules.wikitext" data-event-name="menu.edit" data-mw-interface="1" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet edit-page menu__item--page-actions-edit">
+				    <span class="minerva-icon minerva-icon--edit"></span>
+<span>Edit</span>
+				</a>
+		</li>
+			<li id="page-actions-overflow" class="page-actions-menu__list-item">
+				<div class="toggle-list ">
+					<input
+						type="checkbox"
+						id="page-actions-overflow-checkbox"
+						class="toggle-list__checkbox"
+						role="button"
+						data-event-name="ui.overflowmenu"
+						aria-labelledby="page-actions-overflow-toggle"
+						aria-expanded="false"
+						aria-haspopup="true">
+					<label id="page-actions-overflow-toggle" for="page-actions-overflow-checkbox" aria-hidden="true" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet toggle-list__toggle">
+    <span class="minerva-icon minerva-icon--ellipsis"></span>
+<span>More</span>
+</label>
+
+					<ul class="toggle-list__list new page-actions-overflow-list toggle-list__list--drop-down" id="p-tb">
+								<li class="toggle-list-item">
+					<a class="toggle-list-item__anchor edit-link menu__item--page-actions-overflow-editfull" href="https://github.com/chaotic-ground/wikven/edit/main/docs/Lua%20modules.wikitext" data-event-name="menu.editfull" data-mw-interface="1">
+						<span class="minerva-icon minerva-icon--edit"></span>
+
+						<span class="toggle-list-item__label">Edit full page</span>
+					</a>
+				</li>
+				</ul>
+				</div>
+			</li>
+	</ul>
+</nav>
+				<div id="mw-content-subtitle"></div>
+				
+			</div>
+			<div id="bodyContent" class="content">
+				<div id="mw-content-text" class="mw-body-content"><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.2.0" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none"/><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div><ul><li class="toclevel-1 tocsection-1"><a href="#Enabling_it"><span class="tocnumber">1</span> <span class="toctext">Enabling it</span></a></li><li class="toclevel-1 tocsection-2"><a href="#Writing_a_module"><span class="tocnumber">2</span> <span class="toctext">Writing a module</span></a></li><li class="toclevel-1 tocsection-3"><a href="#What_reaches_the_published_site"><span class="tocnumber">3</span> <span class="toctext">What reaches the published site</span></a></li><li class="toclevel-1 tocsection-4"><a href="#Which_product_renders_it"><span class="tocnumber">4</span> <span class="toctext">Which product renders it</span></a></li><li class="toclevel-1 tocsection-5"><a href="#When_the_build_and_the_site_disagree"><span class="tocnumber">5</span> <span class="toctext">When the build and the site disagree</span></a></li></ul></div>
+
+<div class="mw-pt-languages noprint navigation-not-searchable" lang="en" dir="ltr" typeof="mw:Extension/languages" about="#mwt1" id="mwAw" data-mw='{"name":"languages","attrs":{}}'><div class="mw-pt-languages-label">Other languages:</div><ul class="mw-pt-languages-list"><li><span class="mw-pt-languages-ui mw-pt-languages-selected mw-pt-progress mw-pt-progress--complete" lang="en" dir="ltr">English</span></li>
+<li><a href="https://chaotic-ground.github.io/index.php/Lua_modules/ko.html" class="mw-pt-progress mw-pt-progress--complete" title="Lua 모듈 (100% translated)" lang="ko" dir="ltr">한국어</a></li></ul></div>
+<meta typeof="mw:Annotation/translate" id="mwBA" data-mw='{"rangeId":"mwa14","extendedRange":false,"wtOffsets":[23,34]}'/>
+<!--T:1-->
+<p id="mwBQ">A great many wikis keep their templates' logic in Lua, and <span about="#mwt2" typeof="mw:Transclusion" id="mwBg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> runs a real MediaWiki at build time, so a module runs the way it always does. The page that invokes it is written out with the module's answer already in it; the module itself never becomes a page of the published site. Lua on a MediaWiki is <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt3" rel="mw:ExtLink" href="https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:Scribunto" class="external text" id="mwCQ" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwBw\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa1\",\"extendedRange\":false,\"wtOffsets\":[361,376]}&apos;/>https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:Scribunto&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwCA\" data-mw=&apos;{\"wtOffsets\":[445,452]}&apos;/>"}]]}'>Scribunto</a>, which MediaWiki bundles.</p>
+
+<!--T:2-->
+<span class="mw-empty-elt" about="#mwt4" typeof="mw:Transclusion" id="mwCg" data-mw='{"parts":[{"template":{"target":{"wt":"note","href":"./Template:note"},"params":{"text":{"wt":"Both products render Lua, but only the Docker image needs nothing from you; the [[&lt;tvar name=\"1\">Special:MyLanguage/Standalone binary&lt;/tvar>|standalone binary]] wants an interpreter installed on arm64. The table below has the three cases. A build that cannot render Lua stops and says so, rather than publishing pages with &lt;code>&lt;nowiki>{{#invoke:}}&lt;/nowiki>&lt;/code> showing in them."}},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r124" typeof="mw:Extension/templatestyles" about="#mwt5" data-mw='{"name":"templatestyles","attrs":{"src":"note/styles.css"}}'>.mw-parser-output .wikven-note{display:flex;align-items:center;column-gap:0.75em;margin:1em 0;padding:0.75em 1em;border:1px solid var(--border-color-subtle,#c8ccd1);border-radius:2px;background-color:var(--background-color-neutral-subtle,#f8f9fa);color:var(--color-base,#202122)}.mw-parser-output .wikven-note-text p{margin:0}.mw-parser-output .wikven-note-warning{border:1px solid var(--border-color-warning,#ab7f2a);background-color:var(--background-color-warning-subtle,#fdf2d5)}</style></span><div class="wikven-note " about="#mwt4" id="mwCw"><div><span typeof="mw:File"><a href="https://chaotic-ground.github.io/index.php/File:Note_icon.svg" class="mw-file-description"><img resource="https://chaotic-ground.github.io/index.php/File:Note_icon.svg" src="./assets/img-62fcb86c2d5a.png" decoding="async" loading="lazy" srcset="./assets/img-40a5b8c47c42.png 2x" data-file-width="512" data-file-height="512" data-file-type="drawing" height="32" width="32" class="mw-file-element"/></a></span></div><div class="wikven-note-text"><p>Both products render Lua, but only the Docker image needs nothing from you; the <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary">standalone binary</a> wants an interpreter installed on arm64. The table below has the three cases. A build that cannot render Lua stops and says so, rather than publishing pages with <code>{{#invoke:}}</code> showing in them.</p></div>
+</div>
+
+</section><section data-mw-section-id="1" id="mwDA" aria-labelledby="Enabling_it"><div class="mw-heading mw-heading2"><h2 id="Enabling_it">Enabling it</h2></div> <!--T:3-->
+
+<!--T:4-->
+<p id="mwDQ">Name it in your <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt6" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration" title="Special:MyLanguage/Configuration" id="mwEA" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwDg\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa4\",\"extendedRange\":false,\"wtOffsets\":[959,974]}&apos;/>Special:MyLanguage/Configuration&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwDw\" data-mw=&apos;{\"wtOffsets\":[1006,1013]}&apos;/>"}]]}'><code id="mwEQ">.wikven.yaml</code> file</a> and that is all. Scribunto is bundled with MediaWiki, so it needs no <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt7" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Configuration#WikvenRepositories" title="Special:MyLanguage/Configuration" id="mwFA" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwEg\" data-mw=&apos;{\"attrs\":{\"name\":\"2\"},\"rangeId\":\"mwa5\",\"extendedRange\":false,\"wtOffsets\":[1118,1133]}&apos;/>Special:MyLanguage/Configuration#WikvenRepositories&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwEw\" data-mw=&apos;{\"wtOffsets\":[1184,1191]}&apos;/>"}]]}'><code id="mwFQ">WikvenRepositories</code> entry</a>, and on most builds the engine needs no configuration either.</p>
+<meta typeof="mw:Annotation/translate/End" id="mwFg" data-mw='{"wtOffsets":[1294,1306]}'/>
+
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt8" id="mwFw" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nextensions:\n  - Scribunto\n"}}'><pre id="mwGA"><span id="mwGQ"></span><span class="nt" id="mwGg">extensions</span><span class="p" id="mwGw">:</span>
+<span class="w" id="mwHA">  </span><span class="p p-Indicator" id="mwHQ">-</span><span class="w" id="mwHg"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwHw">Scribunto</span>
+</pre></div>
+
+<meta typeof="mw:Annotation/translate" id="mwIA" data-mw='{"rangeId":"mwa15","extendedRange":false,"wtOffsets":[1389,1400]}'/>
+</section><section data-mw-section-id="2" id="mwIQ" aria-labelledby="Writing_a_module"><div class="mw-heading mw-heading2"><h2 id="Writing_a_module">Writing a module</h2></div> <!--T:5-->
+
+<!--T:6-->
+<p id="mwIg">A module is content, so it lives in your source tree beside your pages. Its file carries no <code id="mwIw">.wikitext</code> marker, because a <code id="mwJA">Module:</code> page's content model is Lua and not wikitext:</p>
+<meta typeof="mw:Annotation/translate/End" id="mwJQ" data-mw='{"wtOffsets":[1647,1659]}'/>
+
+<div class="mw-highlight mw-highlight-lang-text mw-content-ltr" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt9" id="mwJg" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"text"},"body":{"extsrc":"\nsrc/\n  Module/\n    Example\n  Home.wikitext\n"}}'><pre id="mwJw"><span id="mwKA"></span>src/
+  Module/
+    Example
+  Home.wikitext
+</pre></div>
+
+<meta typeof="mw:Annotation/translate" id="mwKQ" data-mw='{"rangeId":"mwa16","extendedRange":false,"wtOffsets":[1754,1765]}'/>
+<!--T:7-->
+<p id="mwKg">A file named <code id="mwKw">Module/Example.wikitext</code> is imported too, but the bare name is the convention, and it is the one <span about="#mwt10" typeof="mw:Transclusion" id="mwLA" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> maps a page back to when it needs the file that page came from.</p>
+
+<!--T:31-->
+<p id="mwLQ">A name with no extension leaves your editor with nothing to go on, so it will not colour the file or offer you Lua anything. Every editor can be told once, by the name rather than the extension:</p>
+<meta typeof="mw:Annotation/translate/End" id="mwLg" data-mw='{"wtOffsets":[2184,2196]}'/>
+
+<div class="tabber tabber--init" typeof="mw:Extension/tabber" about="#mwt11" id="mwLw" data-mw='{"name":"tabber","attrs":{},"body":{"extsrc":"\n|-|VS Code=\n&lt;translate>\n&lt;!--T:32-->\nIn &lt;code>.vscode/settings.json&lt;/code>, or your user settings:\n&lt;/translate>\n&lt;syntaxhighlight lang=\"json\" copy>\n{\n  \"files.associations\": {\n    \"**/Module/*\": \"lua\"\n  }\n}\n&lt;/syntaxhighlight>\n|-|Helix=\n&lt;translate>\n&lt;!--T:33-->\nIn &lt;code>.helix/languages.toml&lt;/code> beside the source, or &lt;code>~/.config/helix/languages.toml&lt;/code>:\n&lt;/translate>\n&lt;syntaxhighlight lang=\"toml\" copy>\n[[language]]\nname = \"lua\"\nfile-types = [{ glob = \"**/Module/*\" }]\n&lt;/syntaxhighlight>\n|-|Vim=\n&lt;translate>\n&lt;!--T:34-->\nIn &lt;code>~/.vim/filetype.vim&lt;/code>, or anywhere your &lt;code>vimrc&lt;/code> is sourced from:\n&lt;/translate>\n&lt;syntaxhighlight lang=\"vim\" copy>\nautocmd BufRead,BufNewFile */Module/* setfiletype lua\n&lt;/syntaxhighlight>\n"}}'><header class="tabber__header"><button class="tabber__header__prev" tabindex="-1" type="button" aria-hidden="true"></button><nav class="tabber__tabs" role="tablist"><a class="tabber__tab" role="tab" id="tabber-VS_Code-label" href="#tabber-VS_Code" aria-controls="tabber-VS_Code">VS Code</a><a class="tabber__tab" role="tab" id="tabber-Helix-label" href="#tabber-Helix" aria-controls="tabber-Helix">Helix</a><a class="tabber__tab" role="tab" id="tabber-Vim-label" href="#tabber-Vim" aria-controls="tabber-Vim">Vim</a></nav><button class="tabber__header__next" tabindex="-1" type="button" aria-hidden="true"></button></header><div class="tabber__section"><div class="tabber__panel" role="tabpanel" tabindex="0" id="tabber-VS_Code" aria-labelledby="tabber-VS_Code-label"><p class="mw-empty-elt">
+</p><p>In <code>.vscode/settings.json</code>, or your user settings:
+</p>
+<div class="mw-highlight mw-highlight-lang-json mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span><span class="p">{</span>
+<span class="w">  </span><span class="nt">"files.associations"</span><span class="p">:</span><span class="w"> </span><span class="p">{</span>
+<span class="w">    </span><span class="nt">"**/Module/*"</span><span class="p">:</span><span class="w"> </span><span class="s2">"lua"</span>
+<span class="w">  </span><span class="p">}</span>
+<span class="p">}</span>
+</pre></div>
+<p class="mw-empty-elt"></p></div><div class="tabber__panel" role="tabpanel" tabindex="0" id="tabber-Helix" aria-labelledby="tabber-Helix-label"><p class="mw-empty-elt">
+</p><p>In <code>.helix/languages.toml</code> beside the source, or <code>~/.config/helix/languages.toml</code>:
+</p>
+<div class="mw-highlight mw-highlight-lang-toml mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span><span class="k">[[language]]</span>
+<span class="n">name</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="s2">"lua"</span>
+<span class="n">file-types</span><span class="w"> </span><span class="o">=</span><span class="w"> </span><span class="p">[{</span><span class="w"> </span><span class="n">glob</span><span class="w"> </span><span class="p">=</span><span class="w"> </span><span class="s2">"**/Module/*"</span><span class="w"> </span><span class="p">}]</span>
+</pre></div>
+<p class="mw-empty-elt"></p></div><div class="tabber__panel" role="tabpanel" tabindex="0" id="tabber-Vim" aria-labelledby="tabber-Vim-label"><p class="mw-empty-elt">
+</p><p>In <code>~/.vim/filetype.vim</code>, or anywhere your <code>vimrc</code> is sourced from:
+</p>
+<div class="mw-highlight mw-highlight-lang-vim mw-content-ltr mw-highlight-copy" dir="ltr"><pre><span></span>autocmd <span class="nb">BufRead</span><span class="p">,</span><span class="nb">BufNewFile</span> *<span class="sr">/Module/</span>* <span class="k">setfiletype</span> lua
+</pre></div>
+<p class="mw-empty-elt"></p></div></div></div>
+
+<meta typeof="mw:Annotation/translate" id="mwMA" data-mw='{"rangeId":"mwa17","extendedRange":false,"wtOffsets":[2956,2967]}'/>
+<!--T:35-->
+<p id="mwMQ">The other way round works as well: a file named <code id="mwMg">Module/Example.lua</code> is imported, because the marker is only needed where the title would otherwise be wikitext. But the name is kept as it is, so the page becomes <code id="mwMw">Module:Example.lua</code> and every <code id="mwNA"><span typeof="mw:Nowiki" id="mwNQ">{{#invoke:}}</span></code> has to spell it that way.</p>
+
+<!--T:8-->
+<p id="mwNg">The module is ordinary Lua. This one is the module this site really has, in full:</p>
+<meta typeof="mw:Annotation/translate/End" id="mwNw" data-mw='{"wtOffsets":[3408,3420]}'/>
+
+<div class="mw-highlight mw-highlight-lang-lua mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt12" id="mwOA" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"lua","copy":""},"body":{"extsrc":"\nlocal p = {}\n\nfunction p.thisPage( frame )\n\treturn &apos;&lt;code>&apos; .. mw.title.getCurrentTitle().text .. &apos;&lt;/code>&apos;\nend\n\nreturn p\n"}}'><pre id="mwOQ"><span id="mwOg"></span><span class="kd" id="mwOw">local</span><span class="w" id="mwPA"> </span><span class="nv" id="mwPQ">p</span><span class="w" id="mwPg"> </span><span class="o" id="mwPw">=</span><span class="w" id="mwQA"> </span><span class="p" id="mwQQ">{}</span>
+
+<span class="kr" id="mwQg">function</span><span class="w" id="mwQw"> </span><span class="nc" id="mwRA">p</span><span class="p" id="mwRQ">.</span><span class="nf" id="mwRg">thisPage</span><span class="p" id="mwRw">(</span><span class="w" id="mwSA"> </span><span class="nv" id="mwSQ">frame</span><span class="w" id="mwSg"> </span><span class="p" id="mwSw">)</span>
+<span class="w" id="mwTA">	</span><span class="kr" id="mwTQ">return</span><span class="w" id="mwTg"> </span><span class="s1" id="mwTw">'&lt;code>'</span><span class="w" id="mwUA"> </span><span class="o" id="mwUQ">..</span><span class="w" id="mwUg"> </span><span class="nv" id="mwUw">mw</span><span class="p" id="mwVA">.</span><span class="py" id="mwVQ">title</span><span class="p" id="mwVg">.</span><span class="nf" id="mwVw">getCurrentTitle</span><span class="p" id="mwWA">().</span><span class="nv" id="mwWQ">text</span><span class="w" id="mwWg"> </span><span class="o" id="mwWw">..</span><span class="w" id="mwXA"> </span><span class="s1" id="mwXQ">'&lt;/code>'</span>
+<span class="kr" id="mwXg">end</span>
+
+<span class="kr" id="mwXw">return</span><span class="w" id="mwYA"> </span><span class="nv" id="mwYQ">p</span>
+</pre></div>
+
+<meta typeof="mw:Annotation/translate" id="mwYg" data-mw='{"rangeId":"mwa18","extendedRange":false,"wtOffsets":[3598,3609]}'/>
+<!--T:9-->
+<p id="mwYw">and the page invokes it the ordinary way:</p>
+<meta typeof="mw:Annotation/translate/End" id="mwZA" data-mw='{"wtOffsets":[3663,3675]}'/>
+
+<div class="mw-highlight mw-highlight-lang-wikitext mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt13" id="mwZQ" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"wikitext","copy":""},"body":{"extsrc":"\n{{#invoke:Example|thisPage}}\n"}}'><pre id="mwZg"><span id="mwZw"></span><span class="p" id="mwaA">{{</span><span class="nf" id="mwaQ">#invoke</span><span class="p" id="mwag">:</span>Example<span class="p" id="mwaw">|</span>thisPage<span class="p" id="mwbA">}}</span>
+</pre></div>
+
+<meta typeof="mw:Annotation/translate" id="mwbQ" data-mw='{"rangeId":"mwa19","extendedRange":false,"wtOffsets":[3765,3776]}'/>
+<!--T:10-->
+<p id="mwbg">Which, run on this page as you read it, answered:</p>
+<meta typeof="mw:Annotation/translate/End" id="mwbw" data-mw='{"wtOffsets":[3839,3851]}'/>
+
+<p id="mwcA"><code about="#mwt14" typeof="mw:Transclusion" id="mwcQ" data-mw='{"parts":[{"template":{"target":{"wt":"#invoke:Example","function":"invoke"},"params":{"1":{"wt":"thisPage"}},"i":0}}]}'>Lua modules</code></p>
+
+<meta typeof="mw:Annotation/translate" id="mwcg" data-mw='{"rangeId":"mwa20","extendedRange":false,"wtOffsets":[3883,3894]}'/>
+<!--T:11-->
+<p id="mwcw">The invocation sits outside the <code id="mwdA"><span typeof="mw:Nowiki" id="mwdQ">&lt;translate></span></code> tags, because a module's return value is not a translation unit. It reaches a reader of any language exactly as the module wrote it, so the words belong in the sentence around it and not in the module.</p>
+
+</section><section data-mw-section-id="3" id="mwdg" aria-labelledby="What_reaches_the_published_site"><div class="mw-heading mw-heading2"><h2 id="What_reaches_the_published_site">What reaches the published site</h2></div> <!--T:12-->
+
+<!--T:13-->
+<p id="mwdw">The module's output, and nothing else. <code id="mweA">Module:</code> is not a content namespace, so the module is never exported as a page and its Lua source is not published; what a reader downloads is the page with that answer already in it. Nothing runs in the reader's browser, because nothing is left to run: the module ran once, at build time.</p>
+
+<!--T:14-->
+<p id="mweQ">That is worth knowing when you decide what to put in a module. Anything a module computes from the wiki's own content — a table assembled from other pages, a sorted list, a page's own order in a series — is computed once and frozen. Anything a module would need at read time, like the reader's clock or a query, has nowhere to run.</p>
+
+</section><section data-mw-section-id="4" id="mweg" aria-labelledby="Which_product_renders_it"><div class="mw-heading mw-heading2"><h2 id="Which_product_renders_it">Which product renders it</h2></div> <!--T:15-->
+
+<!--T:26-->
+<p id="mwew">Scribunto has two engines and picks between them itself. The first is <code id="mwfA">luasandbox</code>, a PHP extension; the second runs an external <code id="mwfQ">lua</code> program, and falls back to an interpreter Scribunto carries in its own source tree. Which one you get depends on the product, and only one of the three arrangements asks anything of you.</p>
+
+<!--T:27-->
+<table class="wikitable" id="mwfg">
+<tbody id="mwfw"><tr id="mwgA"><th id="mwgQ">Product</th><th id="mwgg">Engine</th><th id="mwgw">What you configure</th></tr>
+<tr id="mwhA">
+<td id="mwhQ"><a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt15" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Installation" title="Special:MyLanguage/Installation" id="mwiA" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwhg\" data-mw=&apos;{\"attrs\":{\"name\":\"1\"},\"rangeId\":\"mwa7\",\"extendedRange\":false,\"wtOffsets\":[5421,5436]}&apos;/>Special:MyLanguage/Installation&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwhw\" data-mw=&apos;{\"wtOffsets\":[5467,5474]}&apos;/>"}]]}'>Docker image</a></td><td id="mwiQ"><code id="mwig">luasandbox</code>, compiled into its PHP</td><td id="mwiw">nothing</td></tr>
+<tr id="mwjA">
+<td id="mwjQ"><a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt16" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwkA" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwjg\" data-mw=&apos;{\"attrs\":{\"name\":\"2\"},\"rangeId\":\"mwa9\",\"extendedRange\":false,\"wtOffsets\":[5558,5573]}&apos;/>Special:MyLanguage/Standalone binary&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwjw\" data-mw=&apos;{\"wtOffsets\":[5609,5616]}&apos;/>"}]]}'>Standalone binary</a>, x86-64</td><td id="mwkQ">the interpreter Scribunto ships</td><td id="mwkg">nothing</td></tr>
+<tr id="mwkw">
+<td id="mwlA"><a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt17" rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwlw" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwlQ\" data-mw=&apos;{\"attrs\":{\"name\":\"3\"},\"rangeId\":\"mwa11\",\"extendedRange\":false,\"wtOffsets\":[5698,5713]}&apos;/>Special:MyLanguage/Standalone binary&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwlg\" data-mw=&apos;{\"wtOffsets\":[5749,5756]}&apos;/>"}]]}'>Standalone binary</a>, arm64</td><td id="mwmA">an interpreter you install</td><td id="mwmQ"><code id="mwmg">luaPath</code>, below</td></tr>
+</tbody></table>
+
+<!--T:28-->
+<p id="mwmw">The arm64 row is not a wikven limitation. Scribunto has no arm64 interpreter to offer. The five it bundles are all Intel — Linux and Windows in 32- and 64-bit, macOS in 64 — and it picks among them by operating system and integer size, so on arm64 it takes the x86-64 Linux one, which will not start. Install Lua 5.1 — <code id="mwnA">apt install lua5.1</code> on Debian and Ubuntu; <a typeof="mw:ExpandedAttrs mw:Annotation/tvar" about="#mwt18" rel="mw:ExtLink nofollow" href="https://luajit.org/" class="external text" id="mwnw" data-mw='{"attribs":[[{"txt":"href"},{"html":"&lt;meta typeof=\"mw:Annotation/tvar\" id=\"mwnQ\" data-mw=&apos;{\"attrs\":{\"name\":\"4\"},\"rangeId\":\"mwa13\",\"extendedRange\":false,\"wtOffsets\":[6241,6256]}&apos;/>https://luajit.org/&lt;meta typeof=\"mw:Annotation/tvar/End\" id=\"mwng\" data-mw=&apos;{\"wtOffsets\":[6275,6282]}&apos;/>"}]]}'>LuaJIT</a> serves too, being Lua 5.1 — and name it:</p>
+<meta typeof="mw:Annotation/translate/End" id="mwoA" data-mw='{"wtOffsets":[6334,6346]}'/>
+
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt19" id="mwoQ" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nextensions:\n  - Scribunto\nconfig:\n  ScribuntoEngineConf:\n    luastandalone:\n      luaPath: /usr/bin/lua5.1\n"}}'><pre id="mwog"><span id="mwow"></span><span class="nt" id="mwpA">extensions</span><span class="p" id="mwpQ">:</span>
+<span class="w" id="mwpg">  </span><span class="p p-Indicator" id="mwpw">-</span><span class="w" id="mwqA"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwqQ">Scribunto</span>
+<span class="nt" id="mwqg">config</span><span class="p" id="mwqw">:</span>
+<span class="w" id="mwrA">  </span><span class="nt" id="mwrQ">ScribuntoEngineConf</span><span class="p" id="mwrg">:</span>
+<span class="w" id="mwrw">    </span><span class="nt" id="mwsA">luastandalone</span><span class="p" id="mwsQ">:</span>
+<span class="w" id="mwsg">      </span><span class="nt" id="mwsw">luaPath</span><span class="p" id="mwtA">:</span><span class="w" id="mwtQ"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwtg">/usr/bin/lua5.1</span>
+</pre></div>
+
+<meta typeof="mw:Annotation/translate" id="mwtw" data-mw='{"rangeId":"mwa21","extendedRange":false,"wtOffsets":[6510,6521]}'/>
+<!--T:29-->
+<p id="mwuA">That setting is read on every product, so a source tree carrying it builds the same everywhere.</p>
+
+</section><section data-mw-section-id="5" id="mwuQ" aria-labelledby="When_the_build_and_the_site_disagree"><div class="mw-heading mw-heading2"><h2 id="When_the_build_and_the_site_disagree">When the build and the site disagree</h2></div> <!--T:16-->
+
+<!--T:30-->
+<p id="mwug">Two things can be out of step here, and what the site asked for decides which is which: Lua the site asked for and this build cannot give ends the build, and Lua the site never asked for is only reported, with the bake going on.</p>
+
+<!--T:17-->
+<p id="mwuw"><b id="mwvA">Modules with no Scribunto.</b> A source tree with <code id="mwvQ">Module:</code> files and no <code id="mwvg">Scribunto</code> in <code id="mwvw">extensions</code> is built, and told what those files come to: a <code id="mwwA"><span typeof="mw:Nowiki" id="mwwQ">{{#invoke:}}</span></code> is left in the page as its own source text, and a module named with the <code id="mwwg">.wikitext</code> marker is published as a page — your Lua, exported for the world to read. The build says what it sees rather than deciding for you, because a <code id="mwww">Module:</code> file is a guess read off a name and may be on its way in, on its way out, or kept for something else.</p>
+<meta typeof="mw:Annotation/translate/End" id="mwxA" data-mw='{"wtOffsets":[7529,7541]}'/>
+
+<div class="mw-highlight mw-highlight-lang-console mw-content-ltr" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt20" id="mwxQ" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"console"},"body":{"extsrc":"\nWikven: the source has 1 Lua module file(s) (Module:Example) and Scribunto is not in\nextensions, so a {{#invoke:}} is left in the page as its own source text, and a module\nnamed with the .wikitext marker is exported as a page. Add Scribunto to extensions if\nthose modules are meant to run.\n"}}'><pre id="mwxg"><span id="mwxw"></span><span class="go" id="mwyA">Wikven: the source has 1 Lua module file(s) (Module:Example) and Scribunto is not in</span>
+<span class="go" id="mwyQ">extensions, so a {{#invoke:}} is left in the page as its own source text, and a module</span>
+<span class="go" id="mwyg">named with the .wikitext marker is exported as a page. Add Scribunto to extensions if</span>
+<span class="go" id="mwyw">those modules are meant to run.</span>
+</pre></div>
+
+<meta typeof="mw:Annotation/translate" id="mwzA" data-mw='{"rangeId":"mwa22","extendedRange":false,"wtOffsets":[7886,7897]}'/>
+<!--T:18-->
+<p id="mwzQ"><b id="mwzg">Scribunto with no engine.</b> A site that lists Scribunto is refused wherever nothing can run it — in practice, the binary on arm64 with no <code id="mwzw">luaPath</code> set. This one is refused rather than reported: the site asked for Lua in so many words, and this build cannot give it. The engine is not merely looked for but run, because the interpreter Scribunto would have chosen on arm64 exists and is marked executable and still cannot start; nothing short of running it tells the difference.</p>
+<meta typeof="mw:Annotation/translate/End" id="mw0A" data-mw='{"wtOffsets":[8406,8418]}'/>
+
+<div class="mw-highlight mw-highlight-lang-console mw-content-ltr" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt21" id="mw0Q" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"console"},"body":{"extsrc":"\nWikven: this site lists Scribunto and no Lua engine is available here. The Docker image\ncompiles luasandbox into its PHP. The standalone binary carries no engine of its own and\nfalls back to the lua interpreter Scribunto ships, which is built for 64-bit x86 Linux and\ndid not run here. Install a Lua 5.1 interpreter and name it under\nScribuntoEngineConf.luastandalone.luaPath, bake this site with the Docker image, or drop\nScribunto from extensions and the Module: pages with it.\n"}}'><pre id="mw0g"><span id="mw0w"></span><span class="go" id="mw1A">Wikven: this site lists Scribunto and no Lua engine is available here. The Docker image</span>
+<span class="go" id="mw1Q">compiles luasandbox into its PHP. The standalone binary carries no engine of its own and</span>
+<span class="go" id="mw1g">falls back to the lua interpreter Scribunto ships, which is built for 64-bit x86 Linux and</span>
+<span class="go" id="mw1w">did not run here. Install a Lua 5.1 interpreter and name it under</span>
+<span class="go" id="mw2A">ScribuntoEngineConf.luastandalone.luaPath, bake this site with the Docker image, or drop</span>
+<span class="go" id="mw2Q">Scribunto from extensions and the Module: pages with it.</span>
+</pre></div>
+
+<meta typeof="mw:Annotation/translate" id="mw2g" data-mw='{"rangeId":"mwa23","extendedRange":false,"wtOffsets":[8953,8964]}'/>
+<!--T:19-->
+<p id="mw2w">That refusal is in the exit status as well as in words, so a script that bakes and then deploys stops rather than shipping nothing. The report above stays a report: a bake that prints it exits zero like any other, and writes the site it described.</p>
+
+<!--T:20-->
+<p id="mw3A">This documentation site uses a module itself, and the page you are reading is baked with the image on every change, with the module's answer asserted to be in it. The binary is held to the same rule on a source tree of its own, x86-64 on every change and arm64 on every nightly, so each row of the table above is something a machine checks rather than something this page claims.</p>
+<meta typeof="mw:Annotation/translate/End" id="mw3Q" data-mw='{"wtOffsets":[9618,9630]}'/>
+
+<span class="mw-empty-elt" about="#mwt22" typeof="mw:Transclusion" id="mw3g" data-mw='{"parts":[{"template":{"target":{"wt":"prevnext","href":"./Template:prevnext"},"params":{},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r128" typeof="mw:Extension/templatestyles" about="#mwt23" data-mw='{"name":"templatestyles","attrs":{"src":"prevnext/styles.css"}}'>.mw-parser-output .wikven-prevnext{clear:both;overflow:hidden}.mw-parser-output .wikven-prevnext-prev{float:left}.mw-parser-output .wikven-prevnext-next{float:right}</style></span><div class="wikven-prevnext" about="#mwt22" id="mw3w"><div class="wikven-prevnext-prev"><span typeof="mw:Entity">←</span><span typeof="mw:Entity"> </span><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Hieroglyphs" title="Special:MyLanguage/Hieroglyphs">Hieroglyphs</a></div><div class="wikven-prevnext-next"><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Math" title="Special:MyLanguage/Math">Math</a><span typeof="mw:Entity"> </span><span typeof="mw:Entity">→</span></div></div></section>
+
+<!-- Parsoid 0.24.2.0 -->
+</div><!--
+Post‐processing cache key my_wiki:postproc‐pcache:31:|#|:idhash:postproc=1!skin=minerva!useParsoid=1, generated at 20261205103402
+-->
+<div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://chaotic-ground.github.io/wikven/Lua_modules.html">https://chaotic-ground.github.io/wikven/Lua_modules.html</a>"</div></div>
+				
+			</div>
+			<div class="post-content" id="page-secondary-actions">
+			</div>
+		</main>
+		<footer id="footer" class="mw-footer minerva-footer" role="contentinfo">
+		  <a class="last-modified-bar" href="https://github.com/chaotic-ground/wikven/commits/main/docs/Lua%20modules.wikitext">
+  	<div class="post-content last-modified-bar__content">
+  		 <span class="minerva-icon minerva-icon-size-medium minerva-icon--modified-history"></span>
+ 
+  		<span class="last-modified-bar__text modified-enhancement"
+  				data-user-name="Lens0021"
+  				data-user-gender="unknown"
+  				data-timestamp="1791205240">
+  				<span>Last edited on 5 October 2026, at 13:00</span>
+  		</span>
+  		 <span class="minerva-icon minerva-icon-size-small minerva-icon--expand"></span>
+ 
+  	</div>
+  </a>
+	<div class="post-content footer-content">
+			
+			<div id="p-lang">
+	    <h4>Languages</h4>
+	    <section>
+	        <ul id="p-variants" class="minerva-languages"></ul>
+	        <p>This page is not available in other languages.</p>
+	    </section>
+	</div>
+	<div class="minerva-footer-logo">
+				
+Wikven
+
+				<ul id="footer-icons" class="footer-icons">
+			<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="./assets/img-8a482a3be80b.svg" width="88" height="31"><img src="./assets/img-927df56b7f04.svg" alt="Powered by MediaWiki" lang="en" width="25" height="25" loading="lazy"></picture></a><a href="https://chaotic-ground.github.io/wikven/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="./assets/img-47dbe07cd516.svg" width="88" height="31"><img src="./assets/img-9c8019424ff1.svg" width="25" height="25" alt="Built with wikven" lang="en" loading="lazy"></picture></a></li>
+		</ul>	</div>
+			<ul id="footer-info" class="footer-info hlist hlist-separated">
+		<li id="footer-info-lastmod"> This page was last edited on 5 October 2026, at 13:00.</li>
+		<li id="footer-info-renderedwith">Page was rendered with <a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid" class="extiw" title="mw:Special:MyLanguage/Parsoid">Parsoid</a>.</li>
+	</ul>
+	<ul id="footer-places" class="footer-places hlist hlist-separated">
+		<li id="footer-places-source"><a href="https://github.com/chaotic-ground/wikven">View project on GitHub</a></li>
+		<li id="footer-places-wikven-licenses"><a href="./Licenses.html">Licenses</a></li>
+		<li id="footer-places-mobileview"><a href="https://chaotic-ground.github.io/wikven/Lua_modules.html" class="noprint stopMobileRedirectToggle">Mobile view</a></li>
+	</ul>
+	</div>
+		</footer>
+	</div>
+</div>
+<div class="mw-portlet mw-portlet-dock-bottom emptyPortlet" id="p-dock-bottom">
+        <ul>
+                
+        </ul>
+</div>
+<div class="mw-notification-area" data-mw-interface></div>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"4371a228f4f6","wgBackendResponseTime":0});});</script>
+</body>
+</html>

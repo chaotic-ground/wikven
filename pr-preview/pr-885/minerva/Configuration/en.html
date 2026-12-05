@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html class="client-nojs minerva-badge-clientpref-0 skin-theme-clientpref-day mf-font-size-clientpref-regular skin-thumbsize-clientpref-standard skin-underline-clientpref-browser" lang="en" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<title>Configuration - Wikven</title>
+<script>(function(){var className="client-js minerva-badge-clientpref-0 skin-theme-clientpref-day mf-font-size-clientpref-regular skin-thumbsize-clientpref-standard skin-underline-clientpref-browser";var cookie=document.cookie.match(/(?:^|; )my_wikimwclientpreferences=([^;]+)/);if(cookie){cookie[1].split('%2C').forEach(function(pref){className=className.replace(new RegExp('(^| )'+pref.replace(/-clientpref-\w+$|[^\w-]+/g,'')+'-clientpref-\\w+( |$)'),'$1'+pref+'$2');});}document.documentElement.className=className;}());RLCONF={"wgBreakFrames":false,"wgSeparatorTransformTable":["",""],"wgDigitTransformTable":["",""],"wgDefaultDateFormat":"dmy","wgMonthNames":["","January","February","March","April","May","June","July","August","September","October","November","December"],"wgRequestId":"","wgCanonicalNamespace":"","wgCanonicalSpecialPageName":false,"wgNamespaceNumber":0,"wgPageName":"Configuration/en","wgTitle":"Configuration/en","wgCurRevisionId":0,"wgRevisionId":0,"wgArticleId":0,"wgIsArticle":true,"wgIsRedirect":false,"wgAction":"view","wgUserName":null,"wgUserGroups":["*"],"wgCategories":[],"wgPageViewLanguage":"en","wgPageContentLanguage":"en","wgPageContentModel":"wikitext","wgRelevantPageName":"Configuration/en","wgRelevantArticleId":0,"wgIsProbablyEditable":true,"wgRelevantPageIsProbablyEditable":true,"wgRestrictionEdit":[],"wgRestrictionMove":[],"wgULSAcceptLanguageList":[],"wgParsoidHtmlVersion":"2.8.0","wgTranslatePageTranslation":"translation","wgTranslatePageTranslationGroup":"page-Configuration/en","wgTranslatePriorityLanguages":[],"wgULSContentLanguageSelectorEnabled":true,"wgULSLanguageSelectorV2Enabled":true,"wgMinervaPermissions":{"watchable":true,"watch":false},"wgMinervaFeatures":{"donateBanner":false,"donate":true,"mobileOptionsLink":false,"categories":false,"pageIssues":false,"talkAtTop":true,"historyInPageActions":true,"overflowSubmenu":true,"tabsOnSpecials":true,"mainMenuExpanded":true,"minimal":false},"wgMinervaDownloadNamespaces":[0]};
+RLSTATE={"site.styles":"ready","user.styles":"ready","user":"ready","user.options":"loading","ext.translate.tag.languages":"ready","ext.pygments":"ready","skins.minerva.styles":"ready","skins.minerva.content.styles.images":"ready","mediawiki.hlist":"ready","skins.minerva.codex.styles":"ready","skins.minerva.icons":"ready","skins.minerva.mainMenu.advanced.icons":"ready","ext.translate":"ready","ext.Wikven.minervaStyles":"ready","ext.Wikven.styles":"ready","mobile.init.styles":"ready"};RLPAGEMODULES=[];</script>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.loader.impl(function(){return["user.options@12s5i",function($,jQuery,require,module){mw.user.tokens.set({"patrolToken":"+\\","watchToken":"+\\","csrfToken":"+\\"});
+}];});});</script>
+
+<script src="../assets/startup-static.js"></script><script src="../assets/modules-static.js"></script><script>mw.loader.load(["ext.pygments.view","mediawiki.page.media","site","mediawiki.page.ready","skins.minerva.scripts","ext.translate.pagetranslation.uls","ext.Wikven.pinnableState","ext.Wikven.appearance","ext.sifter.retarget","ext.gadget.PersistTabber","ext.gadget.SidebarCurrentPage","ext.uls.interface"]);</script>
+<meta name="ResourceLoaderDynamicStyles" content="">
+
+<meta name="generator" content="MediaWiki 1.47.0">
+<meta name="robots" content="noindex,follow,max-image-preview:standard">
+<meta name="format-detection" content="telephone=no">
+<meta name="google-site-verification" content="2rzhjoB0M6oJLKFCyvqcW6_SGAkxpf7o4RIWOGfpfPY">
+<meta name="description" content="Configuration lives in a .wikven.yaml file in your source directory. It follows the same shape as MediaWiki&#039;s own YAML settings format: a top-level extensions list...">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes, minimum-scale=0.25, maximum-scale=5.0">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23157f93%22%2F%3E%3Ctext%20x%3D%2216%22%20y%3D%2223%22%20font-family%3D%22sans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22700%22%20fill%3D%22%23ffffff%22%20text-anchor%3D%22middle%22%3EW%3C%2Ftext%3E%3C%2Fsvg%3E">
+<link rel="stylesheet" href="../assets/ext.translate.tag.languages.css">
+<link rel="stylesheet" href="../assets/ext.pygments.css">
+<link rel="stylesheet" href="../assets/skins.minerva.styles.css">
+<link rel="stylesheet" href="../assets/skins.minerva.content.styles.images.css">
+<link rel="stylesheet" href="../assets/mediawiki.hlist.css">
+<link rel="stylesheet" href="../assets/skins.minerva.codex.styles.css">
+<link rel="stylesheet" href="../assets/skins.minerva.icons.css">
+<link rel="stylesheet" href="../assets/skins.minerva.mainMenu.advanced.icons.css">
+<link rel="stylesheet" href="../assets/ext.translate.css">
+<link rel="stylesheet" href="../assets/ext.Wikven.minervaStyles.css">
+<link rel="stylesheet" href="../assets/ext.Wikven.styles.css">
+<link rel="stylesheet" href="../assets/mobile.init.styles.css">
+<link rel="canonical" href="https://chaotic-ground.github.io/wikven/Configuration.html">
+<link rel="alternate" hreflang="en" href="https://chaotic-ground.github.io/wikven/Configuration.html">
+<link rel="alternate" hreflang="ko" href="https://chaotic-ground.github.io/wikven/Configuration/ko.html">
+<link rel="alternate" hreflang="x-default" href="https://chaotic-ground.github.io/wikven/Configuration.html">
+<meta property="og:title" content="Configuration/en">
+<meta property="og:site_name" content="Wikven">
+<meta property="og:url" content="https://chaotic-ground.github.io/wikven/Configuration/en.html">
+<meta property="og:description" content="Configuration lives in a .wikven.yaml file in your source directory. It follows the same shape as MediaWiki&#039;s own YAML settings format: a top-level extensions list...">
+<meta property="og:image" content="https://chaotic-ground.github.io/wikven/assets/img-0d4a6695d20b.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="article:modified_time" content="2026-12-05T09:52:54Z">
+<meta property="article:published_time" content="2026-12-05T09:52:54Z">
+<script type="application/ld+json">{"@context":"http:\/\/schema.org","@type":"Article","name":"Configuration - Wikven","headline":"Configuration - Wikven","mainEntityOfPage":"Configuration","identifier":"https:\/\/chaotic-ground.github.io\/wikven\/Configuration\/en.html","url":"https:\/\/chaotic-ground.github.io\/wikven\/Configuration\/en.html","description":"Configuration lives in a .wikven.yaml file in your source directory. It follows the same shape as MediaWiki's own YAML settings format: a top-level extensions list...","dateModified":"2026-12-05T09:52:54Z","datePublished":"2026-12-05T09:52:54Z","image":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-0d4a6695d20b.png","width":1200,"height":630},"author":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"publisher":{"@type":"Organization","name":"Wikven","url":"https:\/\/chaotic-ground.github.io","logo":{"@type":"ImageObject","url":"https:\/\/chaotic-ground.github.io\/wikven\/assets\/img-5d163c4d9d29.png","caption":"Wikven"}},"potentialAction":{"@type":"SearchAction","target":"https:\/\/chaotic-ground.github.io\/wikven\/Search.html?search={search_term}","query-input":"required name=search_term"}}</script>
+<link rel="stylesheet" href="../assets/webfonts.css"><link rel="stylesheet" href="../assets/site.styles.css"></head>
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject mw-editable page-Configuration_en rootpage-Configuration_en skin-minerva action-view skin--responsive minerva--history-page-action-enabled">
+<div id="mw-aria-live-region" class="mw-aria-live-region" aria-live="polite"></div><div id="mw-mf-viewport">
+	<div id="mw-mf-page-center">
+		<a class="mw-mf-page-center__mask" href="#"></a>
+		<header class="header-container header-chrome">
+			<div class="minerva-header">
+				<nav class="navigation-drawer toggle-list view-border-box">
+					<input type="checkbox" id="main-menu-input"
+						data-event-name="ui.mainmenu"
+						class="toggle-list__checkbox" role="button" aria-haspopup="true" aria-expanded="false" aria-labelledby="mw-mf-main-menu-button">
+					<label for="main-menu-input" id="mw-mf-main-menu-button" aria-hidden="true" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet toggle-list__toggle">
+    <span class="minerva-icon minerva-icon--menu"></span>
+<span></span>
+</label>
+
+					<div id="mw-mf-page-left" class="menu view-border-box">
+	<ul id="p-navigation" class="toggle-list__list">
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--home" href="../index/en.html" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--home"></span>
+
+					<span class="toggle-list-item__label">Home</span>
+				</a>
+			</li>
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--random" href="../Special:Randompage.html" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--die"></span>
+
+					<span class="toggle-list-item__label">Random</span>
+				</a>
+			</li>
+	</ul><ul id="p-wikven-navigation" class="toggle-list__list"><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Installation/en.html"><span class="toggle-list-item__label">Installation</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Getting_Started/en.html"><span class="toggle-list-item__label">Getting Started</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Pages/en.html"><span class="toggle-list-item__label">Pages</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Images/en.html"><span class="toggle-list-item__label">Images</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Skins/en.html"><span class="toggle-list-item__label">Skins</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Searching/en.html"><span class="toggle-list-item__label">Searching</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../JavaScript/en.html"><span class="toggle-list-item__label">JavaScript</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Translating/en.html"><span class="toggle-list-item__label">Translating</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Editing_sidebar/en.html"><span class="toggle-list-item__label">Editing sidebar</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Deploying/en.html"><span class="toggle-list-item__label">Deploying</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Search_engines/en.html"><span class="toggle-list-item__label">Search engines</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Troubleshooting/en.html"><span class="toggle-list-item__label">Troubleshooting</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Extensions/en.html"><span class="toggle-list-item__label">Extensions</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Charts/en.html"><span class="toggle-list-item__label">Charts</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Hieroglyphs/en.html"><span class="toggle-list-item__label">Hieroglyphs</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Lua_modules/en.html"><span class="toggle-list-item__label">Lua modules</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Math/en.html"><span class="toggle-list-item__label">Math</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Scores/en.html"><span class="toggle-list-item__label">Scores</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Limitations/en.html"><span class="toggle-list-item__label">Limitations</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Why_wikitext/en.html"><span class="toggle-list-item__label">Why wikitext</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Configuration/en.html"><span class="toggle-list-item__label">Configuration</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Standalone_binary/en.html"><span class="toggle-list-item__label">Standalone binary</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Commands/en.html"><span class="toggle-list-item__label">Commands</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Writing_an_extension/en.html"><span class="toggle-list-item__label">Writing an extension</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Building_from_source/en.html"><span class="toggle-list-item__label">Building from source</span></a></li><li class="toggle-list-item wikven-nav-item"><a class="toggle-list-item__anchor" href="../Development/en.html"><span class="toggle-list-item__label">Development</span></a></li></ul><ul id="p-wikven-settings" class="toggle-list__list"><li class="toggle-list-item" id="t-wikven-settings"><a class="toggle-list-item__anchor" href="../Settings.html"><span class="minerva-icon minerva-icon--settings"></span><span class="toggle-list-item__label">Settings</span></a></li></ul>
+	<ul id="p-interaction" class="toggle-list__list">
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--recentchanges" href="../Special:Recentchanges.html" data-event-name="menu.recentchanges" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--recentChanges"></span>
+
+					<span class="toggle-list-item__label">Recent changes</span>
+				</a>
+			</li>
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--specialPages" href="../Special:Specialpages.html" data-event-name="menu.specialPages" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--specialPages"></span>
+
+					<span class="toggle-list-item__label">Special pages</span>
+				</a>
+			</li>
+	</ul>
+	<ul id="pt-preferences" class="toggle-list__list">
+			<li class="toggle-list-item ">
+				<a class="toggle-list-item__anchor menu__item--preferences" href="../Special:Preferences.html" data-event-name="menu.preferences" data-mw-interface="1">
+					<span class="minerva-icon minerva-icon--settings"></span>
+
+					<span class="toggle-list-item__label">Preferences</span>
+				</a>
+			</li>
+	</ul>
+	<ul class="hlist">
+	</ul>
+</div>
+
+					<label class="main-menu-mask" for="main-menu-input"></label>
+				</nav>
+				<div class="branding-box">
+					<a href="../index/en.html">
+						<span>
+Wikven
+</span>
+					</a>
+				</div>
+					<form role="search" action="/index.php" method="get" class="minerva-search-form">
+				<div class="search-box search-box--typeahead">
+					<div class="cdx-typeahead-search cdx-typeahead-search--show-thumbnail cdx-typeahead-search--auto-expand-width">
+						<div class="cdx-search-input">
+							<div class="cdx-search-input__input-wrapper">
+								<div class="cdx-text-input cdx-text-input--has-start-icon">
+									<input type="hidden" name="title" value="Special:Search"/>
+									<input class="search skin-minerva-search-trigger cdx-text-input__input" id="searchInput"
+									 type="search" name="search" placeholder="Search Wikven" aria-label="Search Wikven" autocapitalize="none" spellcheck="false" title="Search Wikven [f]" accesskey="f" autocomplete="off">
+									<span class="cdx-text-input__icon cdx-text-input__start-icon"></span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+				<button id="searchIcon" class="cdx-button cdx-button--size-large cdx-button--icon-only cdx-button--weight-quiet skin-minerva-search-trigger">
+	    <span class="minerva-icon minerva-icon--search"></span>
+<span>Search</span>
+	</button>
+</form>
+		<div class="minerva-badge-container">
+					<button id="minerva-badge" class="cdx-button cdx-button--size-large cdx-button--icon-only cdx-button--weight-quiet">
+			    <span class="minerva-icon minerva-icon--badge"></span>
+<span></span>
+			</button>
+		</div>
+				<nav class="minerva-user-navigation" aria-label="User navigation">
+					
+				</nav>
+			</div>
+		</header>
+		<main id="content" class="mw-body">
+			<div class="banner-container">
+			<div id="siteNotice"></div>
+			</div>
+			
+			<div class="pre-content heading-holder">
+				<div class="page-heading">
+					<h1 id="firstHeading" class="firstHeading mw-first-heading">Configuration</h1>
+					<div class="tagline"></div>
+				</div>
+					<ul id="p-associated-pages" class="minerva__tab-container">
+							<li class="minerva__tab selected mw-list-item">
+								<a class="minerva__tab-text" href="../Configuration/en.html" rel="" data-event-name="tabs.main">Page</a>
+							</li>
+					</ul>
+				<nav class="page-actions-menu">
+	<ul id="p-views" class="page-actions-menu__list minerva-icon-only-menu">
+		<li id="language-selector" class="page-actions-menu__list-item">
+				<a role="button" href="" data-mw="interface" data-event-name="menu.languages" title="Language" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet language-selector disabled">
+				    <span class="minerva-icon minerva-icon--language"></span>
+<span>Language</span>
+				</a>
+		</li>
+		<li id="page-actions-watch" class="page-actions-menu__list-item">
+				<a role="button" id="ca-watch" href="../Special:Userlogin.html" data-event-name="menu.watch" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet menu__item--page-actions-watch">
+				    <span class="minerva-icon minerva-icon--star"></span>
+<span>Watch</span>
+				</a>
+		</li>
+			<li id="page-actions-overflow" class="page-actions-menu__list-item">
+				<div class="toggle-list ">
+					<input
+						type="checkbox"
+						id="page-actions-overflow-checkbox"
+						class="toggle-list__checkbox"
+						role="button"
+						data-event-name="ui.overflowmenu"
+						aria-labelledby="page-actions-overflow-toggle"
+						aria-expanded="false"
+						aria-haspopup="true">
+					<label id="page-actions-overflow-toggle" for="page-actions-overflow-checkbox" aria-hidden="true" class="cdx-button cdx-button--size-large cdx-button--fake-button cdx-button--fake-button--enabled cdx-button--icon-only cdx-button--weight-quiet toggle-list__toggle">
+    <span class="minerva-icon minerva-icon--ellipsis"></span>
+<span>More</span>
+</label>
+
+					<ul class="toggle-list__list new page-actions-overflow-list toggle-list__list--drop-down" id="p-tb">
+								<li class="toggle-list-item">
+					<a class="toggle-list-item__anchor edit-link menu__item--page-actions-overflow-editfull" href="https://github.com/chaotic-ground/wikven/edit/main/docs/Configuration/en.wikitext" data-event-name="menu.editfull" data-mw-interface="1">
+						<span class="minerva-icon minerva-icon--edit"></span>
+
+						<span class="toggle-list-item__label">Edit full page</span>
+					</a>
+				</li>
+				</ul>
+				</div>
+			</li>
+	</ul>
+</nav>
+				<div id="mw-content-subtitle"></div>
+				
+			</div>
+			<div id="bodyContent" class="content">
+				<div id="mw-content-text" class="mw-body-content"><div class="mw-pt-translate-header noprint" dir="ltr" lang="en"><a href="https://github.com/chaotic-ground/wikven/edit/main/docs/Configuration/en.wikitext" title="Special:Translate">Translate this page</a></div><div class="mw-content-ltr mw-parser-output" lang="en" dir="ltr" data-mw-parsoid-version="0.24.2.0" data-mw-html-version="2.8.0"><section data-mw-section-id="0" id="mwAQ"><div id="toc" class="toc" role="navigation" aria-labelledby="mw-toc-heading"><input type="checkbox" role="button" id="toctogglecheckbox" class="toctogglecheckbox" style="display:none"/><div class="toctitle" lang="en" dir="ltr"><h2 id="mw-toc-heading">Contents</h2><span class="toctogglespan"><label class="toctogglelabel" for="toctogglecheckbox"></label></span></div><ul><li class="toclevel-1 tocsection-1"><a href="#extensions"><span class="tocnumber">1</span> <span class="toctext">extensions</span></a></li><li class="toclevel-1 tocsection-2"><a href="#skins"><span class="tocnumber">2</span> <span class="toctext">skins</span></a></li><li class="toclevel-1 tocsection-3"><a href="#config"><span class="tocnumber">3</span> <span class="toctext">config</span></a><ul><li class="toclevel-2 tocsection-4"><a href="#WikvenLogos"><span class="tocnumber">3.1</span> <span class="toctext">WikvenLogos</span></a></li><li class="toclevel-2 tocsection-5"><a href="#WikvenEditUrl,_WikvenHistoryUrl_and_WikvenViewSourceUrl"><span class="tocnumber">3.2</span> <span class="toctext">WikvenEditUrl, WikvenHistoryUrl and WikvenViewSourceUrl</span></a></li><li class="toclevel-2 tocsection-6"><a href="#WikvenMainPage"><span class="tocnumber">3.3</span> <span class="toctext">WikvenMainPage</span></a></li><li class="toclevel-2 tocsection-7"><a href="#WikvenLicensesPage_2"><span class="tocnumber">3.4</span> <span class="toctext">WikvenLicensesPage</span></a></li><li class="toclevel-2 tocsection-8"><a href="#WikvenFooterBadge"><span class="tocnumber">3.5</span> <span class="toctext">WikvenFooterBadge</span></a></li><li class="toclevel-2 tocsection-9"><a href="#WikvenFooterUrl"><span class="tocnumber">3.6</span> <span class="toctext">WikvenFooterUrl</span></a></li><li class="toclevel-2 tocsection-10"><a href="#WikvenSiteUrl_2"><span class="tocnumber">3.7</span> <span class="toctext">WikvenSiteUrl</span></a></li><li class="toclevel-2 tocsection-11"><a href="#WikvenSettingsPage_2"><span class="tocnumber">3.8</span> <span class="toctext">WikvenSettingsPage</span></a></li><li class="toclevel-2 tocsection-12"><a href="#WikvenBundleWebfonts_2"><span class="tocnumber">3.9</span> <span class="toctext">WikvenBundleWebfonts</span></a></li><li class="toclevel-2 tocsection-13"><a href="#WikvenFailOnCategories"><span class="tocnumber">3.10</span> <span class="toctext">WikvenFailOnCategories</span></a></li><li class="toclevel-2 tocsection-14"><a href="#WikvenFileNames"><span class="tocnumber">3.11</span> <span class="toctext">WikvenFileNames</span></a></li><li class="toclevel-2 tocsection-15"><a href="#WikvenBuildFor"><span class="tocnumber">3.12</span> <span class="toctext">WikvenBuildFor</span></a></li><li class="toclevel-2 tocsection-16"><a href="#WikvenPreviewExtraPages_2"><span class="tocnumber">3.13</span> <span class="toctext">WikvenPreviewExtraPages</span></a></li><li class="toclevel-2 tocsection-17"><a href="#WikvenBuildVector_2"><span class="tocnumber">3.14</span> <span class="toctext">WikvenBuildVector</span></a></li><li class="toclevel-2 tocsection-18"><a href="#WikvenAssetDirectory_2"><span class="tocnumber">3.15</span> <span class="toctext">WikvenAssetDirectory</span></a></li><li class="toclevel-2 tocsection-19"><a href="#WikvenRepositories_2"><span class="tocnumber">3.16</span> <span class="toctext">WikvenRepositories</span></a></li><li class="toclevel-2 tocsection-20"><a href="#ContentNamespaces_2"><span class="tocnumber">3.17</span> <span class="toctext">ContentNamespaces</span></a></li><li class="toclevel-2 tocsection-21"><a href="#RawHtml_2"><span class="tocnumber">3.18</span> <span class="toctext">RawHtml</span></a></li></ul></li><li class="toclevel-1 tocsection-22"><a href="#Defaults"><span class="tocnumber">4</span> <span class="toctext">Defaults</span></a></li></ul></div>
+
+<div class="mw-pt-languages noprint navigation-not-searchable" lang="en" dir="ltr" typeof="mw:Extension/languages" about="#mwt1" id="mwAw" data-mw='{"name":"languages","attrs":{}}'><div class="mw-pt-languages-label">Other languages:</div><ul class="mw-pt-languages-list"><li><a href="https://chaotic-ground.github.io/index.php/Configuration.html" class="mw-pt-languages-ui mw-pt-progress mw-pt-progress--complete" title="Configuration (100% translated)" lang="en" dir="ltr">English</a></li>
+<li><a href="https://chaotic-ground.github.io/index.php/Configuration/ko.html" class="mw-pt-progress mw-pt-progress--high" title="설정 (99% translated)" lang="ko" dir="ltr">한국어</a></li></ul></div>
+<p id="mwBA">Configuration lives in a <code id="mwBQ">.wikven.yaml</code> file in your source directory. It follows the same shape as <a rel="mw:ExtLink" href="https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:YAML_settings_file_format" class="external text" id="mwBg">MediaWiki's own YAML settings format</a>: a top-level <code id="mwBw">extensions</code> list, a <code id="mwCA">skins</code> list, and a <code id="mwCQ">config</code> map.</p>
+
+<p id="mwCg">The file name is flexible. Wikven accepts <code id="mwCw">.wikven.yaml</code>, <code id="mwDA">.wikven.yml</code> or <code id="mwDQ">.wikven.json</code>, and the same three without the leading dot (<code id="mwDg">wikven.yaml</code>, <code id="mwDw">wikven.yml</code>, <code id="mwEA">wikven.json</code>); the <code id="mwEQ">.json</code> forms use the same structure, since YAML is a superset of JSON. If more than one is present the first wins, in that order, and the rest are ignored with a warning, so a dotted name beats a plain one, YAML beats JSON, and <code id="mwEg">.yaml</code> beats <code id="mwEw">.yml</code>.</p>
+
+<p id="mwFA">Wikven ships its own defaults (a sensible MediaWiki configuration for a static wiki) and loads your file on top of them, so anything you set here overrides the default. The defaults live in a <code id="mwFQ">default.yml</code> that uses this same format; see <a rel="mw:WikiLink" href="#Defaults" class="mw-selflink-fragment" id="mwFg">#Defaults</a> below.</p>
+
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt2" id="mwFw" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nextensions:\n  - SyntaxHighlight_GeSHi\n  - ParserFunctions\nskins:\n  - MinervaNeue\nconfig:\n  Sitename: Wikven\n  WikvenEditUrl: https://github.com/yourname/some-repository/edit/branch-name/path/to/$1\n  WikvenHistoryUrl: https://github.com/yourname/some-repository/commits/branch-name/path/to/$1\n"}}'><pre id="mwGA"><span id="mwGQ"></span><span class="nt" id="mwGg">extensions</span><span class="p" id="mwGw">:</span>
+<span class="w" id="mwHA">  </span><span class="p p-Indicator" id="mwHQ">-</span><span class="w" id="mwHg"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwHw">SyntaxHighlight_GeSHi</span>
+<span class="w" id="mwIA">  </span><span class="p p-Indicator" id="mwIQ">-</span><span class="w" id="mwIg"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwIw">ParserFunctions</span>
+<span class="nt" id="mwJA">skins</span><span class="p" id="mwJQ">:</span>
+<span class="w" id="mwJg">  </span><span class="p p-Indicator" id="mwJw">-</span><span class="w" id="mwKA"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwKQ">MinervaNeue</span>
+<span class="nt" id="mwKg">config</span><span class="p" id="mwKw">:</span>
+<span class="w" id="mwLA">  </span><span class="nt" id="mwLQ">Sitename</span><span class="p" id="mwLg">:</span><span class="w" id="mwLw"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwMA">Wikven</span>
+<span class="w" id="mwMQ">  </span><span class="nt" id="mwMg">WikvenEditUrl</span><span class="p" id="mwMw">:</span><span class="w" id="mwNA"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwNQ">https://github.com/yourname/some-repository/edit/branch-name/path/to/$1</span>
+<span class="w" id="mwNg">  </span><span class="nt" id="mwNw">WikvenHistoryUrl</span><span class="p" id="mwOA">:</span><span class="w" id="mwOQ"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwOg">https://github.com/yourname/some-repository/commits/branch-name/path/to/$1</span>
+</pre></div>
+</section><section data-mw-section-id="1" id="mwOw" aria-labelledby="extensions"><div class="mw-heading mw-heading2"><h2 id="extensions"><code id="mwPA">extensions</code></h2></div>
+<p id="mwPQ">A list of extension names to load. An extension that ships inside <span about="#mwt3" typeof="mw:Transclusion" id="mwPg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> works by name alone; any other name is treated as third-party and fetched from a source you declare in the <a rel="mw:WikiLink" href="#WikvenRepositories" class="mw-selflink-fragment" id="mwPw"><code id="mwQA">WikvenRepositories</code> map</a>. See <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Extensions" title="Special:MyLanguage/Extensions" id="mwQQ">Extensions</a> for what ships and what does not.</p>
+
+</section><section data-mw-section-id="2" id="mwQg" aria-labelledby="skins"><div class="mw-heading mw-heading2"><h2 id="skins"><code id="mwQw">skins</code></h2></div>
+<p id="mwRA">A list of skin names to enable. Vector is built too, whatever else is listed, unless <a rel="mw:WikiLink" href="#WikvenBuildVector" class="mw-selflink-fragment" id="mwRQ"><code id="mwRg">WikvenBuildVector</code></a> is false; from 2.0 the list replaces it instead. Which one the site is read in is set with <code id="mwRw">DefaultSkin</code> under <code id="mwSA">config</code>, and without it the first skin built. As with extensions, a non-bundled name is fetched from the <a rel="mw:WikiLink" href="#WikvenRepositories" class="mw-selflink-fragment" id="mwSQ"><code id="mwSg">WikvenRepositories</code> map</a>. See <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Skins" title="Special:MyLanguage/Skins" id="mwSw">Skins</a>.</p>
+
+</section><section data-mw-section-id="3" id="mwTA" aria-labelledby="config"><div class="mw-heading mw-heading2"><h2 id="config"><code id="mwTQ">config</code></h2></div>
+
+<p id="mwTg">A map of configuration variables, each named without the <code id="mwTw">wg</code> prefix, just like in MediaWiki's YAML settings format. Any <a rel="mw:ExtLink" href="https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:Configuration_settings" class="external text" id="mwUA">configuration setting</a> can be defined here, and so can one an extension or skin you load declares for itself, and so can Wikven's own variables, which the sections below describe one by one.</p>
+
+<p id="mwUQ">Seven more exist and are not for you to set. <code id="mwUg">WikvenSourceDirectory</code>, <code id="mwUw">WikvenHtmlDirectory</code> and <code id="mwVA">WikvenSourceHistoryFile</code> are derived from <code id="mwVQ">WIKVEN_WORKDIR</code> by the build itself (see <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Commands" title="Special:MyLanguage/Commands" id="mwVg">Commands</a>). <code id="mwVw">WikvenSkins</code>, <code id="mwWA">WikvenMainSkin</code>, <code id="mwWQ">WikvenMissing</code> and <code id="mwWg">WikvenRefused</code> are worked out from the lists above: which skins the site builds, which of them it is read in, what it asked for that nothing here provides, and what it asked for that a build will not do. Setting any of them in your file does nothing useful, and the build overwrites them anyway.</p>
+
+<section data-mw-section-id="4" id="mwWw" aria-labelledby="WikvenLogos"><div class="mw-heading mw-heading3"><h3 id="WikvenLogos"><code id="mwXA">WikvenLogos</code></h3></div>
+
+<p id="mwXQ"><b id="mwXg">Default:</b> empty</p>
+
+<p id="mwXw">The site's header logos. It mirrors MediaWiki's <a rel="mw:ExtLink" href="https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgLogos" class="external text" id="mwYA">$wgLogos</a>, with the same keys (<code id="mwYQ">icon</code>, <code id="mwYg">1x</code>, <code id="mwYw">svg</code>, <code id="mwZA">wordmark</code>, and so on), except each value is the name of an image file in your source directory rather than a URL:</p>
+
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt4" id="mwZQ" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nconfig:\n  WikvenLogos:\n    icon: logo.svg\n"}}'><pre id="mwZg"><span id="mwZw"></span><span class="nt" id="mwaA">config</span><span class="p" id="mwaQ">:</span>
+<span class="w" id="mwag">  </span><span class="nt" id="mwaw">WikvenLogos</span><span class="p" id="mwbA">:</span>
+<span class="w" id="mwbQ">    </span><span class="nt" id="mwbg">icon</span><span class="p" id="mwbw">:</span><span class="w" id="mwcA"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwcQ">logo.svg</span>
+</pre></div>
+
+<p id="mwcg">The values are file names rather than URLs because the file's address is decided by the build, not by you. Each named file is uploaded into the <code id="mwcw">File:</code> namespace like any other source image, and Wikven points <code id="mwdA">$wgLogos</code> at the upload for you, so you only name the file. The export then copies the logo to a single shared file in the <a rel="mw:WikiLink" href="#WikvenAssetDirectory" class="mw-selflink-fragment" id="mwdQ">asset directory</a> and rewrites the reference to it, the same as for any other image, so the logo is not embedded into every page. Name none and the skin keeps whatever logo MediaWiki itself would show.</p>
+
+<p id="mwdg">Wikven also ships a small default favicon so browsers do not 404 on <code id="mwdw">/favicon.ico</code>; override it with <code id="mweA">config.Favicon</code> (a URL or a data URI).</p>
+
+<p id="mweQ"><span id="WikvenEditUrl"></span></p>
+</section><section data-mw-section-id="5" id="mweg" aria-labelledby="WikvenEditUrl,_WikvenHistoryUrl_and_WikvenViewSourceUrl"><div class="mw-heading mw-heading3"><h3 id="WikvenEditUrl,_WikvenHistoryUrl_and_WikvenViewSourceUrl"><span id="WikvenEditUrl.2C_WikvenHistoryUrl_and_WikvenViewSourceUrl" typeof="mw:FallbackId"></span><code id="mwew">WikvenEditUrl</code>, <code id="mwfA">WikvenHistoryUrl</code> and <code id="mwfQ">WikvenViewSourceUrl</code></h3></div>
+
+<p id="mwfg"><b id="mwfw">Default:</b> empty</p>
+
+<p id="mwgA">The targets the "Edit", "View history" and "View source" links point at, so a reader can jump from a rendered page to its source in your repository. In each URL, <code id="mwgQ">$1</code> is replaced with the page's source file name relative to your source directory, including its extension. A page whose title carries its own content model keeps its extension (<code id="mwgg">MediaWiki/Common.css</code>, <code id="mwgw">MediaWiki/Common.js</code>, a <code id="mwhA">.json</code> config page, a page in <code id="mwhQ">Module/</code>, ...); every other page is a <code id="mwhg">.wikitext</code> file, so a normal page becomes <code id="mwhw">Getting Started.wikitext</code>. Leave any of them unset to drop that link; a generated page (such as the <a rel="mw:WikiLink" href="#WikvenLicensesPage" class="mw-selflink-fragment" id="mwiA">Licenses</a> page, when the build writes it) has no source file, so these links are omitted for it.</p>
+
+</section><section data-mw-section-id="6" id="mwiQ" aria-labelledby="WikvenMainPage"><div class="mw-heading mw-heading3"><h3 id="WikvenMainPage"><code id="mwig">WikvenMainPage</code></h3></div>
+
+<p id="mwiw"><b id="mwjA">Default:</b> <code id="mwjQ">index</code></p>
+
+<p id="mwjg">The title of the page a static host serves at the top of the site. Every page is written as its own title with <code id="mwjw">.html</code> after it, so this is the one whose title has to be <code id="mwkA">index</code> -- naming your entry file <code id="mwkQ">index.wikitext</code> therefore takes no configuration at all. Point this at a page called something else and it is written as <code id="mwkg"><span typeof="mw:Entity" id="mwkw">&lt;</span>that title<span typeof="mw:Entity" id="mwlA">></span>.html</code>, and the site has no <code id="mwlQ">index.html</code> for a host to serve. The page must be one you imported; the build fails if it is missing.</p>
+
+<p id="mwlg"><span id="WikvenLicensesPage"></span></p>
+</section><section data-mw-section-id="7" id="mwlw" aria-labelledby="WikvenLicensesPage_2"><div class="mw-heading mw-heading3"><h3 id="WikvenLicensesPage_2"><code id="mwmA">WikvenLicensesPage</code></h3></div>
+
+<p id="mwmQ"><b id="mwmg">Default:</b> <code id="mwmw">Licenses</code></p>
+
+<p id="mwnA">The title of the page saying what your site publishes that is not your own, and under which licenses, which the footer links from every page. A built site publishes MediaWiki's own scripts and each skin's and extension's styles alongside your words, so something has to acknowledge them, and a page nothing links to does not. The build lists what it ran on — MediaWiki, PHP and the database — and then your extensions and skins with the version and license each declares for itself. Only MediaWiki's license is named among the first three: its scripts go out with the site, and PHP and the database do not, so naming a license beside them would read as a claim that your site ships them. On a site with translations it is written once per language, at <code id="mwnQ">Licenses/<span typeof="mw:Entity" id="mwng">&lt;</span>language<span typeof="mw:Entity" id="mwnw">></span></code>, so the footer link lands on a copy the reader can read; the languages are the ones your pages have translations in. Write a source page of that name and it is used exactly as written instead, and the build writes no language copies under it either. Set it empty to write no page at all, and the footer link goes with it.</p>
+
+<p id="mwoA">MediaWiki's own "About" footer link is a separate thing, and not one the build fills in: with no page where <code id="mwoQ">MediaWiki:Aboutpage</code> points, that entry is blanked along with the other dead ones. A site that wants it writes its own introduction and a <code id="mwog">MediaWiki/Aboutpage.wikitext</code> naming that page.</p>
+
+</section><section data-mw-section-id="8" id="mwow" aria-labelledby="WikvenFooterBadge"><div class="mw-heading mw-heading3"><h3 id="WikvenFooterBadge"><code id="mwpA">WikvenFooterBadge</code></h3></div>
+
+<p id="mwpQ"><b id="mwpg">Default:</b> <code id="mwpw">true</code></p>
+
+<figure class="mw-default-size" typeof="mw:File/Thumb" id="mwqA"><a href="https://chaotic-ground.github.io/index.php/File:Footer_badges.png" class="mw-file-description" id="mwqQ"><img resource="https://chaotic-ground.github.io/index.php/File:Footer_badges.png" src="../assets/img-c7d0966caa47.png" decoding="async" loading="lazy" srcset="../assets/img-6d70605eefdd.png 2x" data-file-width="1080" data-file-height="250" data-file-type="bitmap" height="116" width="500" class="mw-file-element mw-file-upright" style="--mw-file-upright: 2" id="mwqg"/></a><figcaption id="mwqw">A built page's footer in Vector: the wikven badge beside MediaWiki's own.</figcaption></figure>
+
+<p id="mwrA">Whether the footer of every page carries a wikven badge, drawn to match MediaWiki's own badge and shown beside it. Set it <code id="mwrQ">false</code> and the build writes none; what your site publishes alongside your own words is still acknowledged on the <a rel="mw:WikiLink" href="#WikvenLicensesPage" class="mw-selflink-fragment" id="mwrg">licenses page</a>, which the footer links from every page. That MediaWiki badge belongs to MediaWiki rather than to wikven and stays either way, and a <code id="mwrw">FooterIcons</code> you write for yourself is left alone whichever way this is set.</p>
+
+</section><section data-mw-section-id="9" id="mwsA" aria-labelledby="WikvenFooterUrl"><div class="mw-heading mw-heading3"><h3 id="WikvenFooterUrl"><code id="mwsQ">WikvenFooterUrl</code></h3></div>
+
+<p id="mwsg"><b id="mwsw">Default:</b> empty</p>
+
+<p id="mwtA">A link added to the site footer, pointing at your project (typically its repository). The footer shows the host name for known forges (GitHub, GitLab, Codeberg, ...). With no URL there is no such link.</p>
+
+<p id="mwtQ"><span id="WikvenSiteUrl"></span></p>
+</section><section data-mw-section-id="10" id="mwtg" aria-labelledby="WikvenSiteUrl_2"><div class="mw-heading mw-heading3"><h3 id="WikvenSiteUrl_2"><code id="mwtw">WikvenSiteUrl</code></h3></div>
+
+<p id="mwuA"><b id="mwuQ">Default:</b> empty</p>
+
+<p id="mwug">The address this site will be published at, path and all, ending in a slash — <code id="mwuw"><a rel="mw:ExtLink nofollow" href="https://example.org/wiki/" class="external free" id="mwvA">https://example.org/wiki/</a></code>. The build cannot work this out for itself: it installs against a local server, and it writes every page link as a file beside the one asking, which is exactly what lets an export work from any directory and any host. Anything that has to name a page from outside the site is built from this: given an address the bake writes <code id="mwvQ">sitemap.xml</code>, naming every page it exported, and where it is empty — the default — no sitemap is written, because a URL a reader cannot resolve is worse than none. Nothing about the pages changes either way: their links stay relative and the export still moves anywhere. The scheme and host also become <code id="mwvg">$wgCanonicalServer</code>, so an absolute URL that MediaWiki or an extension builds names the right host. A value that is not an http or https URL is reported and read as empty.</p>
+
+<p id="mwvw"><span id="WikvenSettingsPage"></span></p>
+</section><section data-mw-section-id="11" id="mwwA" aria-labelledby="WikvenSettingsPage_2"><div class="mw-heading mw-heading3"><h3 id="WikvenSettingsPage_2"><code id="mwwQ">WikvenSettingsPage</code></h3></div>
+
+<p id="mwwg"><b id="mwww">Default:</b> <code id="mwxA">Settings</code></p>
+
+<p id="mwxQ">The title of a page the build writes for the reader's own display choices: the colour theme, and, on a site built with more than one skin, which skin to read it in. The choices are kept in the reader's browser and apply to that site alone; no account is involved. It stands in for the preferences a live wiki would offer, which a static export has no server for.</p>
+
+<p id="mwxg">Write a source page of that name and it takes precedence, exactly as for the Licenses page. Set it empty to write no page at all, and the entries pointing at it go with it. See <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Skins#settings" title="Special:MyLanguage/Skins" id="mwxw">Skins</a> for what the page offers a reader.</p>
+
+<p id="mwyA"><span id="WikvenBundleWebfonts"></span></p>
+</section><section data-mw-section-id="12" id="mwyQ" aria-labelledby="WikvenBundleWebfonts_2"><div class="mw-heading mw-heading3"><h3 id="WikvenBundleWebfonts_2"><code id="mwyg">WikvenBundleWebfonts</code></h3></div>
+
+<p id="mwyw"><b id="mwzA">Default:</b> <code id="mwzQ">false</code></p>
+
+<p id="mwzg">When set, and UniversalLanguageSelector is enabled, the build bakes that extension's webfonts for the languages your pages use into a stylesheet the export serves itself, so a reader whose system has no font for a script sees the intended typeface instead of empty boxes. It is off unless asked for, because the fonts are extra payload for a site whose readers may not need them. It does nothing without UniversalLanguageSelector; see <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Translating" title="Special:MyLanguage/Translating" id="mwzw">Translating</a>.</p>
+
+</section><section data-mw-section-id="13" id="mw0A" aria-labelledby="WikvenFailOnCategories"><div class="mw-heading mw-heading3"><h3 id="WikvenFailOnCategories"><code id="mw0Q">WikvenFailOnCategories</code></h3></div>
+
+<p id="mw0g"><b id="mw0w">Default:</b> the faults MediaWiki and the bundled extensions already track</p>
+
+<p id="mw1A">Categories no page may be in when the build finishes. A build that puts a page in one of them stops and says which pages did.</p>
+
+<p id="mw1Q">MediaWiki does not refuse a page it cannot render properly; it renders what it can and files the page in a tracking category. A template used without a required argument draws its placeholder, a Lua error prints where the module's answer should be, a reference points at a source the page never gives, a page whose template expansion ran past its limit is cut short — and each of those is a page that builds, publishes, and reads as something nobody wrote. The category is the only thing that says so, and a static export does not carry it.</p>
+
+<p id="mw1g">The default is every one of those MediaWiki and the bundled extensions already track, so a site that sets nothing stops on them. Left out are the categories that record a choice rather than a fault — hidden categories, indexed and noindexed pages, magic links, and the counts of a deprecated syntax's remaining uses — none of which is a reason to refuse a build.</p>
+
+<p id="mw1w">Write an entry as the tracking category's message key, which is how MediaWiki names these: nothing in it says “Pages with template loops”, it says <code id="mw2A">template-loop-category</code>, and a wiki reading in another language answers that key with its own name. A key belonging to an extension the site does not load names nothing and is passed over. To drop one of the defaults, edit its message to <code id="mw2Q">-</code>, MediaWiki's own way of switching a tracking category off.</p>
+
+<p id="mw2g">Anything that is not a message key is read as a category name, with or without the <code id="mw2w">Category:</code> prefix, and what a site writes is added to the default rather than replacing it. A template can file a page itself:</p>
+
+<pre typeof="mw:Extension/pre" about="#mwt5" id="mw3A" data-mw='{"name":"pre","attrs":{},"body":{"extsrc":"{{#if:{{{1|}}}||[[Category:Pages with template errors]]}}"}}'>{{#if:{{{1|}}}||[[Category:Pages with template errors]]}}</pre>
+
+<span class="mw-empty-elt" about="#mwt6" typeof="mw:Transclusion" id="mw3Q" data-mw='{"parts":[{"template":{"target":{"wt":"note","href":"./Template:note"},"params":{"text":{"wt":"Give the category &lt;code>&lt;nowiki>__HIDDENCAT__&lt;/nowiki>&lt;/code>, so it stays off the page footer. The export does not include a category page, and a link to one it does not have is a link to nothing."}},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r124" typeof="mw:Extension/templatestyles" about="#mwt7" data-mw='{"name":"templatestyles","attrs":{"src":"note/styles.css"}}'>.mw-parser-output .wikven-note{display:flex;align-items:center;column-gap:0.75em;margin:1em 0;padding:0.75em 1em;border:1px solid var(--border-color-subtle,#c8ccd1);border-radius:2px;background-color:var(--background-color-neutral-subtle,#f8f9fa);color:var(--color-base,#202122)}.mw-parser-output .wikven-note-text p{margin:0}.mw-parser-output .wikven-note-warning{border:1px solid var(--border-color-warning,#ab7f2a);background-color:var(--background-color-warning-subtle,#fdf2d5)}</style></span><div class="wikven-note " about="#mwt6" id="mw3g"><div><span typeof="mw:File"><a href="https://chaotic-ground.github.io/index.php/File:Note_icon.svg" class="mw-file-description"><img resource="https://chaotic-ground.github.io/index.php/File:Note_icon.svg" src="../assets/img-62fcb86c2d5a.png" decoding="async" loading="lazy" srcset="../assets/img-40a5b8c47c42.png 2x" data-file-width="512" data-file-height="512" data-file-type="drawing" height="32" width="32" class="mw-file-element"/></a></span></div><div class="wikven-note-text"><p>Give the category <code>__HIDDENCAT__</code>, so it stays off the page footer. The export does not include a category page, and a link to one it does not have is a link to nothing.</p></div>
+</div>
+
+</section><section data-mw-section-id="14" id="mw3w" aria-labelledby="WikvenFileNames"><div class="mw-heading mw-heading3"><h3 id="WikvenFileNames"><code id="mw4A">WikvenFileNames</code></h3></div>
+
+<p id="mw4Q"><b id="mw4g">Default:</b> <code id="mw4w">readable</code></p>
+
+<p id="mw5A">How a page is named in the output, and so what every link to it says. The default names each page as its title is written — <code id="mw5Q">Vector_(skin).html</code>, <code id="mw5g">File:Bakery_oven.jpg.html</code> — which makes the plainest URLs, and is what this documentation site is published under. What a link carries is that name URL-encoded, since a static server decodes the path it is asked for before looking for the file.</p>
+
+<p id="mw5w">Set it to <code id="mw6A">encoded</code> where the output directory is a Windows filesystem. Windows cannot hold a file whose name has a colon in it, so a bind mount from Docker Desktop cannot take a page outside the main namespace under the default; <code id="mw6Q">encoded</code> leaves every escape the page cache made in place — <code id="mw6g">File%3ABakery_oven.jpg.html</code> — which any filesystem can hold. The cost is in the URLs, which carry that percent sign doubled: the link to that page reads <code id="mw6w">./File%253ABakery_oven.jpg.html</code>, because a link is the name URL-encoded and the name itself has a percent in it.</p>
+
+<p id="mw7A">Four characters a Windows path cannot hold either — a quote, an asterisk, a question mark and a backslash — stay escaped under both, so a page called <code id="mw7Q">What?</code> is written as <code id="mw7g">What%3F.html</code> either way. They are rare in a title and keeping them escaped costs nothing legible, which saves the sites that never have one from needing <code id="mw7w">encoded</code> at all.</p>
+
+<span class="mw-empty-elt" about="#mwt8" typeof="mw:Transclusion" id="mw8A" data-mw='{"parts":[{"template":{"target":{"wt":"note","href":"./Template:note"},"params":{"type":{"wt":"warning"},"text":{"wt":"Changing this changes every URL the site serves. A link somebody else made to a page keeps pointing at the old name, which is no longer there. Pick one before publishing rather than after."}},"i":0}}]}'><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r124" about="#mwt9" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"note/styles.css"}}'/></span><div class="wikven-note wikven-note-warning" about="#mwt8" id="mw8Q"><div><span typeof="mw:File"><a href="https://chaotic-ground.github.io/index.php/File:Warning_icon.svg" class="mw-file-description"><img resource="https://chaotic-ground.github.io/index.php/File:Warning_icon.svg" src="../assets/img-7d5aec1d57fa.png" decoding="async" loading="lazy" srcset="../assets/img-dda1bb901f55.png 2x" data-file-width="512" data-file-height="512" data-file-type="drawing" height="32" width="32" class="mw-file-element"/></a></span></div><div class="wikven-note-text"><p>Changing this changes every URL the site serves. A link somebody else made to a page keeps pointing at the old name, which is no longer there. Pick one before publishing rather than after.</p></div>
+</div>
+
+</section><section data-mw-section-id="15" id="mw8g" aria-labelledby="WikvenBuildFor"><div class="mw-heading mw-heading3"><h3 id="WikvenBuildFor"><code id="mw8w">WikvenBuildFor</code></h3></div>
+
+<p id="mw9A"><b id="mw9Q">Default:</b> <code id="mw9g">site</code></p>
+
+<p id="mw9w">Set it to <code id="mw-A">skin-preview</code> and the chrome is left as the skin drew it: the personal menu, the toolbox, the tabs and the footer are the skin's own work rather than <span about="#mwt10" typeof="mw:Transclusion" id="mw-Q" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span>'s reading of them, which is what a skin author baking a few pages wants to look at. Everything that makes the output a working set of files is unchanged.</p>
+
+<p id="mw-g"><b id="mw-w">This mode is experimental, and will stay so.</b> A skin is written against several MediaWiki releases; a bake renders on the one <span about="#mwt11" typeof="mw:Transclusion" id="mw_A" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> carries. What you get is your skin on that version and no evidence about any other, which is less than a skin author needs and more than this project can widen. <code id="mw_Q">examples/skin-preview</code> in the <span about="#mwt12" typeof="mw:Transclusion" id="mw_g" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> repository is a source tree to bake with it, and its README is where the mode is described.</p>
+
+<p id="mw_w"><span id="WikvenPreviewExtraPages"></span></p>
+</section><section data-mw-section-id="16" id="mwAQA" aria-labelledby="WikvenPreviewExtraPages_2"><div class="mw-heading mw-heading3"><h3 id="WikvenPreviewExtraPages_2"><code id="mwAQE">WikvenPreviewExtraPages</code></h3></div>
+
+<p id="mwAQI"><b id="mwAQM">Default:</b> empty</p>
+
+<p id="mwAQQ">Pages a skin preview renders beyond the source tree's own, read only where <code id="mwAQU">WikvenBuildFor</code> is <code id="mwAQY">skin-preview</code>. A bake renders the pages in the source tree and nothing else, so special pages, a page's history and its diffs never reach the output, and a skin change that only touches them shows nothing. Each entry is a title, followed by the query a link to it would carry where it needs one:</p>
+
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt13" id="mwAQc" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nconfig:\n  WikvenBuildFor: skin-preview\n  WikvenPreviewExtraPages:\n    - Special:RecentChanges\n    - Special:Version\n    - index?action=history\n    - index?diff=prev\n"}}'><pre id="mwAQg"><span id="mwAQk"></span><span class="nt" id="mwAQo">config</span><span class="p" id="mwAQs">:</span>
+<span class="w" id="mwAQw">  </span><span class="nt" id="mwAQ0">WikvenBuildFor</span><span class="p" id="mwAQ4">:</span><span class="w" id="mwAQ8"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwARA">skin-preview</span>
+<span class="w" id="mwARE">  </span><span class="nt" id="mwARI">WikvenPreviewExtraPages</span><span class="p" id="mwARM">:</span>
+<span class="w" id="mwARQ">    </span><span class="p p-Indicator" id="mwARU">-</span><span class="w" id="mwARY"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwARc">Special:RecentChanges</span>
+<span class="w" id="mwARg">    </span><span class="p p-Indicator" id="mwARk">-</span><span class="w" id="mwARo"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwARs">Special:Version</span>
+<span class="w" id="mwARw">    </span><span class="p p-Indicator" id="mwAR0">-</span><span class="w" id="mwAR4"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAR8">index?action=history</span>
+<span class="w" id="mwASA">    </span><span class="p p-Indicator" id="mwASE">-</span><span class="w" id="mwASI"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwASM">index?diff=prev</span>
+</pre></div>
+
+<p id="mwASQ">Each is written beside the pages, with its query after a <code id="mwASU">#</code> in its name — <code id="mwASY">index#action=history.html</code> — since no title can hold one. A link the rendered chrome makes to the same title with the same query reaches it, so the history tab of <code id="mwASc">index</code> opens its history. A bake imports one revision of each page, so a diff shows the diff's own header and navigation rather than changed lines.</p>
+
+<p id="mwASg">Only the listed ones are rendered. Rendering every page's history would cost a render per page that nobody reads, which is why a bake skips it to begin with.</p>
+
+<p id="mwASk"><span id="WikvenBuildVector"></span></p>
+</section><section data-mw-section-id="17" id="mwASo" aria-labelledby="WikvenBuildVector_2"><div class="mw-heading mw-heading3"><h3 id="WikvenBuildVector_2"><code id="mwASs">WikvenBuildVector</code></h3></div>
+
+<p id="mwASw"><b id="mwAS0">Default:</b> <code id="mwAS4">true</code></p>
+
+<p id="mwAS8">Set it to <code id="mwATA">false</code> to build without Vector, which the defaults otherwise add to every site's <code id="mwATE">skins</code>. Vector is still built if the site lists it itself, or lists no other skin, since a site needs one. It is a stopgap: in 2.0 a site's <code id="mwATI">skins</code> list replaces the default, so listing the skins you want is how to leave Vector out, and this setting is deprecated. See <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Skins" title="Special:MyLanguage/Skins" id="mwATM">Skins</a>.</p>
+
+<p id="mwATQ"><span id="WikvenStyleDirectory"></span>
+<span id="WikvenAssetDirectory"></span></p>
+</section><section data-mw-section-id="18" id="mwATU" aria-labelledby="WikvenAssetDirectory_2"><div class="mw-heading mw-heading3"><h3 id="WikvenAssetDirectory_2"><code id="mwATY">WikvenAssetDirectory</code></h3></div>
+
+<p id="mwATc"><b id="mwATg">Default:</b> <code id="mwATk">assets</code></p>
+
+<p id="mwATo">Where under the output directory the build writes everything it generates: the stylesheets and script bundles it dumps out of MediaWiki, and the images and webfont files their CSS names. The path is relative to the output directory and the build writes the links to match, so nothing else needs telling.</p>
+
+<p id="mwATs">One directory rather than one per kind, because a stylesheet reaches its images by a path relative to itself — they cannot be parted. Set it to <code id="mwATw">.</code> to put them all in the output root among your pages instead.</p>
+
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt14" id="mwAT0" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nconfig:\n  WikvenAssetDirectory: .\n"}}'><pre id="mwAT4"><span id="mwAT8"></span><span class="nt" id="mwAUA">config</span><span class="p" id="mwAUE">:</span>
+<span class="w" id="mwAUI">  </span><span class="nt" id="mwAUM">WikvenAssetDirectory</span><span class="p" id="mwAUQ">:</span><span class="w" id="mwAUU"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAUY">.</span>
+</pre></div>
+
+<p id="mwAUc"><span id="WikvenRepositories"></span></p>
+</section><section data-mw-section-id="19" id="mwAUg" aria-labelledby="WikvenRepositories_2"><div class="mw-heading mw-heading3"><h3 id="WikvenRepositories_2"><code id="mwAUk">WikvenRepositories</code></h3></div>
+
+<p id="mwAUo"><b id="mwAUs">Default:</b> empty</p>
+
+<p id="mwAUw">Sources for the third-party extensions and skins you list in <code id="mwAU0">extensions</code> and <code id="mwAU4">skins</code>. The lists stay plain names (the shape MediaWiki itself uses); this map says where to get the ones that are not bundled with wikven. They are fetched at build time, before MediaWiki loads them. Whether an entry is an extension or a skin is taken from which list its name appears in, so you never write the name twice. A name listed in <code id="mwAU8">extensions</code> or <code id="mwAVA">skins</code> that is neither bundled nor declared here fails the build, since a site published without what its author asked for is worse than one that did not build.</p>
+
+<p id="mwAVE">Each entry chooses one of three methods by the key it carries:</p>
+
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt15" id="mwAVI" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nconfig:\n  WikvenRepositories:\n    # 1. A tarball, e.g. from Special:ExtensionDistributor, whose archive already\n    #    bundles the extension&apos;s dependencies. Add sha256 to verify the download.\n    Foo:\n      tarball: https://extdist.wmflabs.org/dist/extensions/Foo-REL1_47-abc1234.tar.gz\n      sha256: 4f5e...  # 64 hex characters; the build aborts on a mismatch\n    # 2. A Git repository. Pin it with commit (an exact SHA, reproducible) or\n    #    reference (a tag or branch). Add composer: true to run Composer inside\n    #    the cloned directory.\n    Bar:\n      repository: https://github.com/example/Bar.git\n      commit: 1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b\n      composer: true\n    # 3. A Composer package, resolved through MediaWiki&apos;s composer.local.json.\n    SemanticMediaWiki:\n      package: mediawiki/semantic-media-wiki:~4.1\n"}}'><pre id="mwAVM"><span id="mwAVQ"></span><span class="nt" id="mwAVU">config</span><span class="p" id="mwAVY">:</span>
+<span class="w" id="mwAVc">  </span><span class="nt" id="mwAVg">WikvenRepositories</span><span class="p" id="mwAVk">:</span>
+<span class="w" id="mwAVo">    </span><span class="c1" id="mwAVs"># 1. A tarball, e.g. from Special:ExtensionDistributor, whose archive already</span>
+<span class="w" id="mwAVw">    </span><span class="c1" id="mwAV0">#    bundles the extension's dependencies. Add sha256 to verify the download.</span>
+<span class="w" id="mwAV4">    </span><span class="nt" id="mwAV8">Foo</span><span class="p" id="mwAWA">:</span>
+<span class="w" id="mwAWE">      </span><span class="nt" id="mwAWI">tarball</span><span class="p" id="mwAWM">:</span><span class="w" id="mwAWQ"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAWU">https://extdist.wmflabs.org/dist/extensions/Foo-REL1_47-abc1234.tar.gz</span>
+<span class="w" id="mwAWY">      </span><span class="nt" id="mwAWc">sha256</span><span class="p" id="mwAWg">:</span><span class="w" id="mwAWk"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAWo">4f5e...</span><span class="w" id="mwAWs">  </span><span class="c1" id="mwAWw"># 64 hex characters; the build aborts on a mismatch</span>
+<span class="w" id="mwAW0">    </span><span class="c1" id="mwAW4"># 2. A Git repository. Pin it with commit (an exact SHA, reproducible) or</span>
+<span class="w" id="mwAW8">    </span><span class="c1" id="mwAXA">#    reference (a tag or branch). Add composer: true to run Composer inside</span>
+<span class="w" id="mwAXE">    </span><span class="c1" id="mwAXI">#    the cloned directory.</span>
+<span class="w" id="mwAXM">    </span><span class="nt" id="mwAXQ">Bar</span><span class="p" id="mwAXU">:</span>
+<span class="w" id="mwAXY">      </span><span class="nt" id="mwAXc">repository</span><span class="p" id="mwAXg">:</span><span class="w" id="mwAXk"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAXo">https://github.com/example/Bar.git</span>
+<span class="w" id="mwAXs">      </span><span class="nt" id="mwAXw">commit</span><span class="p" id="mwAX0">:</span><span class="w" id="mwAX4"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAX8">1a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9a0b</span>
+<span class="w" id="mwAYA">      </span><span class="nt" id="mwAYE">composer</span><span class="p" id="mwAYI">:</span><span class="w" id="mwAYM"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAYQ">true</span>
+<span class="w" id="mwAYU">    </span><span class="c1" id="mwAYY"># 3. A Composer package, resolved through MediaWiki's composer.local.json.</span>
+<span class="w" id="mwAYc">    </span><span class="nt" id="mwAYg">SemanticMediaWiki</span><span class="p" id="mwAYk">:</span>
+<span class="w" id="mwAYo">      </span><span class="nt" id="mwAYs">package</span><span class="p" id="mwAYw">:</span><span class="w" id="mwAY0"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAY4">mediawiki/semantic-media-wiki:~4.1</span>
+</pre></div>
+
+<p id="mwAY8">A name in <code id="mwAZA">WikvenRepositories</code> that is already bundled with wikven is left untouched. A name that is not also listed in <code id="mwAZE">extensions</code> or <code id="mwAZI">skins</code> is an error.</p>
+
+<p id="mwAZM">With <code id="mwAZQ">package</code>, the name is Composer's to choose rather than yours: a <code id="mwAZU">mediawiki-extension</code> package is installed into a CamelCased directory with any trailing <code id="mwAZY">-extension</code> cut off (<code id="mwAZc">mediawiki/tabber-neue-extension</code> becomes <code id="mwAZg">extensions/TabberNeue</code>), while a <code id="mwAZk">mediawiki-skin</code> package is not CamelCased at all (<code id="mwAZo">mediawiki/chameleon-skin</code> becomes <code id="mwAZs">skins/chameleon</code>). The name you list has to be that directory, because that is what the build loads. It is checked after the install and named if it does not match, so this is a build that stops rather than a site published without the component.</p>
+
+<p id="mwAZw">A <code id="mwAZ0">package</code> constraint that is not an exact version — <code id="mwAZ4">~4.1</code>, <code id="mwAZ8">^4</code>, <code id="mwAaA">*</code> — is warned about in the build log for the reason the note below gives. It is not an error: taking whatever the registry serves is a bargain you are entitled to make, the same one a moving <code id="mwAaE">reference</code> makes, and the build only says you have made it.</p>
+
+<p id="mwAaI">Each method needs a host tool present at build time: <code id="mwAaM">tarball</code> uses <code id="mwAaQ">tar</code>, <code id="mwAaU">repository</code> uses <code id="mwAaY">git</code> (and <a rel="mw:ExtLink nofollow" href="https://getcomposer.org/" class="external text" id="mwAac">Composer</a> when <code id="mwAag">composer: true</code>), and <code id="mwAak">package</code> uses Composer. The Docker image bundles all of these; with the standalone <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary" id="mwAao">binary</a> they must be on your <code id="mwAas">PATH</code>.</p>
+
+<span class="mw-empty-elt" about="#mwt16" typeof="mw:Transclusion" id="mwAaw" data-mw='{"parts":[{"template":{"target":{"wt":"note","href":"./Template:note"},"params":{"type":{"wt":"warning"},"text":{"wt":"The build downloads and &apos;&apos;&apos;runs&apos;&apos;&apos; the code you name here, with network access: a cloned extension&apos;s PHP and any Composer scripts execute during the build. Only declare sources you trust. For a tamper-evident, reproducible build, pin a tarball with &lt;code>sha256&lt;/code> and a repository with &lt;code>commit&lt;/code> (an exact SHA); a mutable &lt;code>reference&lt;/code> tag/branch or a floating &lt;code>package&lt;/code> constraint can change underneath you."}},"i":0}}]}'><link rel="mw-deduplicated-inline-style" href="mw-data:TemplateStyles:r124" about="#mwt17" typeof="mw:Extension/templatestyles" data-mw='{"name":"templatestyles","attrs":{"src":"note/styles.css"}}'/></span><div class="wikven-note wikven-note-warning" about="#mwt16" id="mwAa0"><div><span typeof="mw:File"><a href="https://chaotic-ground.github.io/index.php/File:Warning_icon.svg" class="mw-file-description"><img resource="https://chaotic-ground.github.io/index.php/File:Warning_icon.svg" src="../assets/img-7d5aec1d57fa.png" decoding="async" loading="lazy" srcset="../assets/img-dda1bb901f55.png 2x" data-file-width="512" data-file-height="512" data-file-type="drawing" height="32" width="32" class="mw-file-element"/></a></span></div><div class="wikven-note-text"><p>The build downloads and <b>runs</b> the code you name here, with network access: a cloned extension's PHP and any Composer scripts execute during the build. Only declare sources you trust. For a tamper-evident, reproducible build, pin a tarball with <code>sha256</code> and a repository with <code>commit</code> (an exact SHA); a mutable <code>reference</code> tag/branch or a floating <code>package</code> constraint can change underneath you.</p></div>
+</div>
+
+<p id="mwAa4">Nothing moves an exact pin for you, though: this file belongs to no ecosystem a dependency bot reads, so a pin left alone is a pin left behind. See <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Deploying#keeping-pins-current" title="Special:MyLanguage/Deploying" id="mwAa8">Deploying</a> for keeping one current.</p>
+
+<p id="mwAbA">Moving wikven moves the core underneath these pins. A wikven major accompanies every bump of the bundled MediaWiki, which is about twice a year, and a site that declares <code id="mwAbE">WikvenRepositories</code> is carrying code wikven does not test, released on a calendar that is not wikven's. Crossing a major hands that code a MediaWiki it has never run on.</p>
+
+<p id="mwAbI">Two things can happen then, and only one of them is caught. A component that declares a core range excluding the new core stops the build: MediaWiki's <code id="mwAbM">VersionChecker</code> raises <code id="mwAbQ">incompatible-core</code>, naming the component and the range it asked for. A component that declares only a lower bound and breaks anyway is not detected at all. The second is the normal case rather than the exception — Citizen v3.21.0 and TabberNeue v4.0.2, both pinned by this site, require <code id="mwAbU">MediaWiki: >= 1.43.0</code> with nothing above it. That is the honest thing for them to declare: the requirement is written at release, before the core it would have to exclude exists, and the ecosystem has nowhere to record the incompatibility once someone finds it. No check can be written for what nobody can write down.</p>
+
+<p id="mwAbY">Re-check your pinned components yourself, then, whenever you move wikven across a major: build the site and read the pages they render. A green build says the pins resolved and the ranges they declared were satisfied; it is not evidence that anything still works.</p>
+
+<p id="mwAbc">This very site fetches <a rel="mw:ExtLink" href="https://www.mediawiki.org/wiki/Special:MyLanguage/Extension:TabberNeue" class="external text" id="mwAbg">TabberNeue</a> this way (see its <code id="mwAbk">.wikven.yaml</code>): the tabbed Docker/binary command examples on <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Getting_Started" title="Special:MyLanguage/Getting Started" id="mwAbo">Getting Started</a> are rendered by the fetched extension. (TemplateStyles, used by this site's templates, is bundled in MediaWiki and so needs no source here.)</p>
+
+<p id="mwAbs"><span id="ContentNamespaces"></span></p>
+</section><section data-mw-section-id="20" id="mwAbw" aria-labelledby="ContentNamespaces_2"><div class="mw-heading mw-heading3"><h3 id="ContentNamespaces_2"><code id="mwAb0">ContentNamespaces</code></h3></div>
+
+<p id="mwAb4"><b id="mwAb8">Default:</b> <code id="mwAcA">[0, 6]</code></p>
+
+<p id="mwAcE">A standard MediaWiki setting (<a rel="mw:ExtLink" href="https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgContentNamespaces" class="external text" id="mwAcI"><code id="mwAcM">$wgContentNamespaces</code></a>) that decides which pages wikven exports: only pages in a content namespace are written to the static site. Wikven sets the main and File: namespaces, so file description pages are exported without dumping every <code id="mwAcQ">Template:</code> or <code id="mwAcU">MediaWiki:</code> page. Add the Category namespace (<code id="mwAcY">14</code>) to export category pages too; see <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Pages#categories" title="Special:MyLanguage/Pages" id="mwAcc">Pages#Categories</a>. Because a <code id="mwAcg">config</code> value replaces the default rather than extending it, list the full set you want, including the defaults you keep.</p>
+
+<p id="mwAck"><span id="RawHtml"></span></p>
+</section><section data-mw-section-id="21" id="mwAco" aria-labelledby="RawHtml_2"><div class="mw-heading mw-heading3"><h3 id="RawHtml_2"><code id="mwAcs">RawHtml</code></h3></div>
+
+<p id="mwAcw"><b id="mwAc0">Default:</b> <code id="mwAc4">false</code></p>
+
+<p id="mwAc8">Another standard MediaWiki setting (<a rel="mw:ExtLink" href="https://www.mediawiki.org/wiki/Special:MyLanguage/Manual:$wgRawHtml" class="external text" id="mwAdA"><code id="mwAdE">$wgRawHtml</code></a>), and one wikven leaves off but a site can turn on. Set it <code id="mwAdI">true</code> and a page can carry HTML of its own inside an <code id="mwAdM"><span typeof="mw:Entity" id="mwAdQ">&lt;</span>html<span typeof="mw:Entity" id="mwAdU">></span></code> tag, which the build writes into the page exactly as given: elements and attributes wikitext does not allow, <code id="mwAdY"><span typeof="mw:Entity" id="mwAdc">&lt;</span>script<span typeof="mw:Entity" id="mwAdg">></span></code> and event handlers included.</p>
+
+<div class="mw-highlight mw-highlight-lang-yaml mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt18" id="mwAdk" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"yaml","copy":""},"body":{"extsrc":"\nconfig:\n  RawHtml: true\n"}}'><pre id="mwAdo"><span id="mwAds"></span><span class="nt" id="mwAdw">config</span><span class="p" id="mwAd0">:</span>
+<span class="w" id="mwAd4">  </span><span class="nt" id="mwAd8">RawHtml</span><span class="p" id="mwAeA">:</span><span class="w" id="mwAeE"> </span><span class="l l-Scalar l-Scalar-Plain" id="mwAeI">true</span>
+</pre></div>
+
+<div class="mw-highlight mw-highlight-lang-wikitext mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt19" id="mwAeM" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"wikitext","copy":""},"body":{"extsrc":"\n&lt;html>&lt;iframe src=\"https://example.org/embed\" width=\"560\" height=\"315\">&lt;/iframe>&lt;/html>\n"}}'><pre id="mwAeQ"><span id="mwAeU"></span>&lt;html>&lt;iframe src="<span class="nl" id="mwAeY">https://example.org/embed</span>" width="560" height="315">&lt;/iframe>&lt;/html>
+</pre></div>
+
+<p id="mwAec">A live wiki keeps it off because anyone who can edit a page could then run script in every reader's browser. A <span about="#mwt20" typeof="mw:Transclusion" id="mwAeg" data-mw='{"parts":[{"template":{"target":{"wt":"SITENAME","function":"sitename"},"params":{},"i":0}}]}'>Wikven</span> site has no editors but the people who can change its source directory, and they can already change its <code id="mwAek">MediaWiki:Common.js</code>, so turning it on hands nobody anything they did not have. What it does hand you is the whole of what that HTML says: nothing checks it, and it reaches readers unchanged.</p>
+
+<p id="mwAeo">Unchanged also means not rewritten. A link in wikitext becomes the relative path of the file it builds to; a link inside <code id="mwAes"><span typeof="mw:Entity" id="mwAew">&lt;</span>html<span typeof="mw:Entity" id="mwAe0">></span></code> stays exactly as you wrote it, so write the built file's name (<code id="mwAe4">Getting_Started.html</code>, with the underscore) and, from a subpage, the path back up to it. The tag works in pages and in the templates they use, but not in interface messages: a <code id="mwAe8">MediaWiki:</code> page the skin draws, such as <code id="mwAfA">MediaWiki:Sitenotice</code>, shows an error in its place.</p>
+
+</section></section><section data-mw-section-id="22" id="mwAfE" aria-labelledby="Defaults"><div class="mw-heading mw-heading2"><h2 id="Defaults">Defaults</h2></div>
+
+<p id="mwAfI">Before reading your <code id="mwAfM">.wikven.yaml</code>, Wikven applies its own defaults from a <code id="mwAfQ">default.yml</code> bundled with wikven. It is written in the same format as your configuration, so it doubles as a reference for what Wikven sets for you: the site name, page titles kept as written, InstantCommons, local image uploads (including SVG), the Vector 2022 skin options, and so on. It also ships an <code id="mwAfU">extensions</code> and a <code id="mwAfY">skins</code> default, so every site gets <a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Searching" title="Special:MyLanguage/Searching" id="mwAfc">SifterSearch</a> search and the Vector skin without listing them. Your <code id="mwAfg">.wikven.yaml</code> is merged on top, with your <code id="mwAfk">config</code> keys overriding the defaults and your <code id="mwAfo">extensions</code> and <code id="mwAfs">skins</code> appended.</p>
+
+<p id="mwAfw">Titles are kept as written (rather than first-letter-capitalized, MediaWiki's default) so the entry page can be the lowercase <code id="mwAf0">index</code>, which the build writes as <code id="mwAf4">index.html</code>, the file a static host serves at the site root. The file is otherwise commented; each comment notes why Wikven sets that value.</p>
+
+<p id="mwAf8">To see the current defaults, read the bundled <code id="mwAgA">default.yml</code>. From the Docker image:</p>
+
+<div class="mw-highlight mw-highlight-lang-shell mw-content-ltr mw-highlight-copy" dir="ltr" typeof="mw:Extension/syntaxhighlight" about="#mwt21" id="mwAgE" data-mw='{"name":"syntaxhighlight","attrs":{"lang":"shell","copy":""},"body":{"extsrc":"\ndocker run --rm --entrypoint cat ghcr.io/chaotic-ground/wikven extensions/Wikven/default.yml\n"}}'><pre id="mwAgI"><span id="mwAgM"></span>docker<span class="w" id="mwAgQ"> </span>run<span class="w" id="mwAgU"> </span>--rm<span class="w" id="mwAgY"> </span>--entrypoint<span class="w" id="mwAgc"> </span>cat<span class="w" id="mwAgg"> </span>ghcr.io/chaotic-ground/wikven<span class="w" id="mwAgk"> </span>extensions/Wikven/default.yml
+</pre></div>
+
+<p id="mwAgo">It is also in the <a rel="mw:ExtLink nofollow" href="https://github.com/chaotic-ground/wikven/blob/main/default.yml" class="external text" id="mwAgs">repository</a>.</p>
+
+<span class="mw-empty-elt" about="#mwt22" typeof="mw:Transclusion" id="mwAgw" data-mw='{"parts":[{"template":{"target":{"wt":"prevnext","href":"./Template:prevnext"},"params":{},"i":0}}]}'><style data-mw-deduplicate="TemplateStyles:r128" typeof="mw:Extension/templatestyles" about="#mwt23" data-mw='{"name":"templatestyles","attrs":{"src":"prevnext/styles.css"}}'>.mw-parser-output .wikven-prevnext{clear:both;overflow:hidden}.mw-parser-output .wikven-prevnext-prev{float:left}.mw-parser-output .wikven-prevnext-next{float:right}</style></span><div class="wikven-prevnext" about="#mwt22" id="mwAg0"><div class="wikven-prevnext-prev"><span typeof="mw:Entity">←</span><span typeof="mw:Entity"> </span><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Why_wikitext" title="Special:MyLanguage/Why wikitext">Why wikitext</a></div><div class="wikven-prevnext-next"><a rel="mw:WikiLink" href="https://chaotic-ground.github.io/index.php/Special:MyLanguage/Standalone_binary" title="Special:MyLanguage/Standalone binary">Standalone binary</a><span typeof="mw:Entity"> </span><span typeof="mw:Entity">→</span></div></div></section>
+
+<!-- Parsoid 0.24.2.0 -->
+</div><!--
+Post‐processing cache key my_wiki:postproc‐pcache:1420:|#|:idhash:postproc=1!skin=minerva!useParsoid=1, generated at 20261205103402
+-->
+<div class="printfooter" data-nosnippet="">Retrieved from "<a dir="ltr" href="https://chaotic-ground.github.io/wikven/Configuration/en.html">https://chaotic-ground.github.io/wikven/Configuration/en.html</a>"</div></div>
+				
+			</div>
+			<div class="post-content" id="page-secondary-actions">
+			</div>
+		</main>
+		<footer id="footer" class="mw-footer minerva-footer" role="contentinfo">
+		  <a class="last-modified-bar" href="https://github.com/chaotic-ground/wikven/commits/main/docs/Configuration/en.wikitext">
+  	<div class="post-content last-modified-bar__content">
+  		 <span class="minerva-icon minerva-icon-size-medium minerva-icon--modified-history"></span>
+ 
+  		<span class="last-modified-bar__text modified-enhancement"
+  				data-user-name="Claude"
+  				data-user-gender="unknown"
+  				data-timestamp="1796464374">
+  				<span>Last edited on 5 December 2026, at 09:52</span>
+  		</span>
+  		 <span class="minerva-icon minerva-icon-size-small minerva-icon--expand"></span>
+ 
+  	</div>
+  </a>
+	<div class="post-content footer-content">
+			
+			<div id="p-lang">
+	    <h4>Languages</h4>
+	    <section>
+	        <ul id="p-variants" class="minerva-languages"></ul>
+	        <p>This page is not available in other languages.</p>
+	    </section>
+	</div>
+	<div class="minerva-footer-logo">
+				
+Wikven
+
+				<ul id="footer-icons" class="footer-icons">
+			<li id="footer-poweredbyico"><a href="https://www.mediawiki.org/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="../assets/img-8a482a3be80b.svg" width="88" height="31"><img src="../assets/img-927df56b7f04.svg" alt="Powered by MediaWiki" lang="en" width="25" height="25" loading="lazy"></picture></a><a href="https://chaotic-ground.github.io/wikven/" class="cdx-button cdx-button--fake-button cdx-button--size-large cdx-button--fake-button--enabled"><picture><source media="(min-width: 500px)" srcset="../assets/img-47dbe07cd516.svg" width="88" height="31"><img src="../assets/img-9c8019424ff1.svg" width="25" height="25" alt="Built with wikven" lang="en" loading="lazy"></picture></a></li>
+		</ul>	</div>
+			<ul id="footer-info" class="footer-info hlist hlist-separated">
+		<li id="footer-info-lastmod"> This page was last edited on 5 December 2026, at 09:52.</li>
+		<li id="footer-info-renderedwith">Page was rendered with <a href="https://www.mediawiki.org/wiki/Special:MyLanguage/Parsoid" class="extiw" title="mw:Special:MyLanguage/Parsoid">Parsoid</a>.</li>
+	</ul>
+	<ul id="footer-places" class="footer-places hlist hlist-separated">
+		<li id="footer-places-source"><a href="https://github.com/chaotic-ground/wikven">View project on GitHub</a></li>
+		<li id="footer-places-wikven-licenses"><a href="../Licenses.html">Licenses</a></li>
+		<li id="footer-places-mobileview"><a href="https://chaotic-ground.github.io/wikven/Configuration/en.html" class="noprint stopMobileRedirectToggle">Mobile view</a></li>
+	</ul>
+	</div>
+		</footer>
+	</div>
+</div>
+<div class="mw-portlet mw-portlet-dock-bottom emptyPortlet" id="p-dock-bottom">
+        <ul>
+                
+        </ul>
+</div>
+<div class="mw-notification-area" data-mw-interface></div>
+<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set({"wgHostname":"4371a228f4f6","wgBackendResponseTime":0});});</script>
+</body>
+</html>
