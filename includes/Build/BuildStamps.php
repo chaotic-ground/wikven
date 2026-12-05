@@ -14,6 +14,9 @@ class BuildStamps {
 		// A fresh id per request, and how long that request took.
 		'/"wgRequestId":"[0-9a-f]+"/' => '"wgRequestId":""',
 		'/"wgBackendResponseTime":\d+/' => '"wgBackendResponseTime":0',
+		// The machine that rendered it: Maintenance::finalSetup() turns $wgShowHostnames on for every
+		// script, so a page names the container that baked it, a new one each bake.
+		'/"wgHostname":"[^"]*"/' => '"wgHostname":""',
 		// Page and revision ids: stable within a bake, but not across bakes (see #269).
 		'/"wgArticleId":\d+/' => '"wgArticleId":0',
 		'/"wgRelevantArticleId":\d+/' => '"wgRelevantArticleId":0',
