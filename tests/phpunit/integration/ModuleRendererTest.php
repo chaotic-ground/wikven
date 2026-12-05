@@ -85,9 +85,10 @@ class ModuleRendererTest extends MediaWikiIntegrationTestCase {
 	}
 
 	/**
-	 * The point of the change: respond() calls header() for Content-Type, ETag, Cache-Control and
-	 * Expires, which warns once per call under a maintenance script that has already written to
-	 * stdout. render() must not reach any of them.
+	 * The point of the change: respond() sent Content-Type, ETag, Cache-Control and Expires with
+	 * header(), which warned once per call under a maintenance script that had already written to
+	 * stdout. MediaWiki 1.47 sends them through HttpHeader and no longer warns, so respond() can no
+	 * longer stand witness here; render() still must not send them.
 	 */
 	public function testRenderSendsNoHeaders() {
 		$rl = $this->getServiceContainer()->getResourceLoader();
@@ -120,22 +121,6 @@ class ModuleRendererTest extends MediaWikiIntegrationTestCase {
 		$this->assertSame('', $printed, 'nothing written to the output stream');
 		$this->assertNotSame('', $body, 'the response came back as a return value');
 		$this->assertSame([], $warnings, 'no PHP warning raised while rendering');
-
-		// Under PHPUnit the response is buffered, so header() has nothing to complain about and the
-		// check above cannot tell a fixed call from a lucky one. Where output has really been flushed,
-		// respond() warns and render() does not.
-		if (!headers_sent()) {
-			return;
-		}
-		set_error_handler($collect, E_WARNING);
-		try {
-			ob_start();
-			$rl->respond(new Context($rl, new FauxRequest($query)));
-			ob_end_clean();
-		} finally {
-			restore_error_handler();
-		}
-		$this->assertNotSame([], $warnings, 'respond() is what used to warn');
 	}
 
 	/**
