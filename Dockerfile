@@ -40,7 +40,7 @@ ARG CURL_AGENT="Wikven image build (+https://github.com/chaotic-ground/wikven)"
 # before extracting rather than piped: a retried transfer restarts, and tar reading one has already
 # been fed the first attempt's bytes.
 ARG TARGETARCH
-ARG SIFTERSEARCH_VERSION=v0.8.2
+ARG SIFTERSEARCH_VERSION=v0.8.3
 RUN arch="$TARGETARCH" \
  && if [ "$arch" = amd64 ]; then arch=x64; fi \
  && curl -fsSL $CURL_RETRY -A "$CURL_AGENT" -o /tmp/siftersearch.tar.gz \
