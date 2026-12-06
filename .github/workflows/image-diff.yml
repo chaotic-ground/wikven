@@ -8,7 +8,10 @@ name: Image diff
 # stops dependabot rebasing the pull request.
 
 on:
-  pull_request_target:  # zizmor: ignore[dangerous-triggers]
+  # pull_request rather than pull_request_target, which GitHub blocks by default on public
+  # repositories since 2026-12-02. Dependabot's runs take the write scope the job asks for; a fork's
+  # get a read-only token and cannot comment, so the job skips them.
+  pull_request:
     types:
       - opened
       - synchronize
@@ -25,8 +28,7 @@ on:
 
 permissions: {}
 
-# Cancel superseded runs, keyed on the pull request rather than github.ref: under
-# pull_request_target that is the base branch, so every pull request would share one group.
+# Cancel superseded runs, keyed on the pull request, which a dispatch names in its input.
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || inputs.pull-request }}
   cancel-in-progress: true
@@ -35,6 +37,9 @@ jobs:
   # Nothing from the pull request is checked out or run here. The two Dockerfiles are read through
   # the API and the rest is registry metadata, so a fork's branch cannot execute anything.
   image-diff:
+    if: >-
+      github.event_name == 'workflow_dispatch'
+      || github.event.pull_request.head.repo.full_name == github.repository
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -51,7 +56,7 @@ jobs:
         run: |
           set -euo pipefail
 
-          # The event carries these on a pull_request_target run but not on a dispatch, so both
+          # The event carries these on a pull_request run but not on a dispatch, so both
           # are read here and the rest has one path through it.
           read -r base head <<< "$(gh api "repos/$REPOSITORY/pulls/$NUMBER" \
             --jq '"\(.base.sha) \(.head.sha)"')"
