@@ -1,8 +1,12 @@
 ---
 name: Semantic pull request
 
+# On pull_request rather than pull_request_target, which GitHub blocks by default on public
+# repositories since 2026-12-02. A fork's run gets a read-only token, so only the comment below is
+# skipped there; the check itself, and its message in the log, are the same for everyone.
+# Dependabot's runs take the write scope the job asks for.
 on:
-  pull_request_target:  # zizmor: ignore[dangerous-triggers]
+  pull_request:
     types:
       - opened
       - edited
@@ -13,8 +17,7 @@ on:
 
 permissions: {}
 
-# Cancel superseded runs. Keyed on the pull request number, not github.ref: under
-# pull_request_target that is the base branch, so every pull request would share one group.
+# Cancel superseded runs, one group per pull request.
 concurrency:
   group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
   cancel-in-progress: ${{ github.event_name != 'push' }}
@@ -31,7 +34,9 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - if: always() && (steps.lint_pr_title.outputs.error_message != null)
+      - if: >-
+          always() && steps.lint_pr_title.outputs.error_message != null
+          && github.event.pull_request.head.repo.full_name == github.repository
         uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88  # v3.0.5
         with:
           header: pr-title-lint-error
@@ -44,7 +49,9 @@ jobs:
             ${{ steps.lint_pr_title.outputs.error_message }}
             ```
 
-      - if: ${{ steps.lint_pr_title.outputs.error_message == null }}
+      - if: >-
+          steps.lint_pr_title.outputs.error_message == null
+          && github.event.pull_request.head.repo.full_name == github.repository
         uses: marocchino/sticky-pull-request-comment@5770ad5eb8f42dd2c4f34da00c94c5381e49af88  # v3.0.5
         with:
           header: pr-title-lint-error
