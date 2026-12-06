@@ -620,15 +620,17 @@ class Build extends Maintenance {
 	 */
 	private function selfCommand(string $script): array {
 		$self = PHP_BINARY;
-		$prefix = [$self];
-		// Embedded FrankenPHP leaves PHP_BINARY empty; re-run the binary itself as "<self> php-cli".
+		// Embedded FrankenPHP is re-run as "<self> php-cli". Before 1.13 it left PHP_BINARY empty;
+		// from 1.13 PHP_BINARY names the binary, and its php-cli loads the frankenphp-cli module.
+		$embedded = extension_loaded('frankenphp-cli');
 		if ($self === '' || !is_executable($self)) {
 			$self = is_link('/proc/self/exe') ? ( readlink('/proc/self/exe') ?: '' ) : '';
-			$prefix = [$self, 'php-cli'];
+			$embedded = true;
 		}
 		if ($self === '' || !is_executable($self)) {
 			$this->fatalError('Wikven: cannot locate the PHP executable to render skins');
 		}
+		$prefix = $embedded ? [$self, 'php-cli'] : [$self];
 		return array_merge($prefix, ['maintenance/run.php', $script]);
 	}
 

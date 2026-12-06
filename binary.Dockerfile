@@ -22,20 +22,21 @@ RUN find /var/www/html -type d -name tests -prune -exec rm -rf {} + \
 # Stage 2: a static PHP + FrankenPHP with the app embedded. curl is left out -- its HTTP/3 static
 # libs fail to link and nothing needs it, Guzzle going through PHP's stream wrappers. Pinned like
 # the base above, though build-static.sh fetches a nightly static-php-cli that picks the libraries.
-FROM dunglas/frankenphp:static-builder-musl-1.12.7@sha256:1e4aac5fee762c57e029c5d81fbbe70011f7a03fc1ce0e80a359636b9a7f225f AS builder
+FROM dunglas/frankenphp:static-builder-musl-1.13.3@sha256:30e83214dcd19b1c772d5b05920b759d1c502af52b390b4e37217c66abb7b53d AS builder
 WORKDIR /go/src/app
 COPY --from=app /var/www/html ./dist/app
 # A small Caddy module registers the build, serve and translate subcommands, so the binary is run
 # as `./wikven build` rather than `./wikven php-cli build.php`.
 #
-# This replaces FrankenPHP's default module list rather than adding to it, so it is also the list of
+# build-static.sh writes XCADDY_ARGS over craft.yml's default module list (since FrankenPHP 1.13 it
+# ignores the SPC_CMD_VAR_ variable from the environment), so this is also the list of
 # what the binary leaves out. Vulcain is out because nothing here reaches a REST push gateway and it
 # is AGPL-3.0; binary.yml asserts it is gone.
 # Mercure, the other AGPL default, cannot be dropped -- frankenphp's own Caddy package imports it --
 # so every FrankenPHP binary carries it and the licenses page names it. cbrotli is what
 # `wikven serve` compresses with.
 COPY caddy /go/wikven-caddy
-ENV SPC_CMD_VAR_FRANKENPHP_XCADDY_MODULES="--with github.com/dunglas/caddy-cbrotli --with github.com/chaotic-ground/wikven/caddy=/go/wikven-caddy"
+ENV XCADDY_ARGS="--with github.com/dunglas/caddy-cbrotli --with github.com/chaotic-ground/wikven/caddy=/go/wikven-caddy"
 ENV PHP_VERSION=8.3
 ENV PHP_EXTENSIONS="gd,intl,pdo_sqlite,sqlite3,mbstring,dom,xml,simplexml,xmlreader,xmlwriter,fileinfo,iconv,ctype,filter,tokenizer,phar,session,calendar,opcache,openssl,sodium,zlib,bcmath,exif"
 ENV PHP_EXTENSION_LIBS="libpng,libjpeg,freetype,libwebp"
