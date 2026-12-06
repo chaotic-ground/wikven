@@ -1,5 +1,17 @@
 # Changelog
 
+## [1.5.0](https://github.com/chaotic-ground/wikven/compare/v1.4.3...v1.5.0) (2026-12-06)
+
+
+### Features
+
+* build on MediaWiki 1.47 ([#885](https://github.com/chaotic-ground/wikven/issues/885)) ([9f17f73](https://github.com/chaotic-ground/wikven/commit/9f17f7308a2398462ed2f9f634d61f6c12b1e3d3))
+
+
+### Bugfixes
+
+* build the standalone binary's SQLite with FTS3 ([#889](https://github.com/chaotic-ground/wikven/issues/889)) ([f2d043f](https://github.com/chaotic-ground/wikven/commit/f2d043fb44f63763bf11e3b290e7273dd0bf1718))
+
 ## [1.4.3](https://github.com/chaotic-ground/wikven/compare/v1.4.2...v1.4.3) (2026-10-13)
 
 
