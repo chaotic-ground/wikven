@@ -5,7 +5,7 @@ FROM composer:2.11.0@sha256:278dfc7bd35169965d03f87194816f43bf4e6b6ea61707c2114e
 # The alpine variant: nothing here serves over HTTP, so the default variant's Apache never starts.
 # Same extensions, 873MB against 1.5GB. A bump onto a new release branch has to take the bundled
 # extensions with it; their branch is in updatecli/updatecli.d/mediawiki-extensions.yaml.
-FROM mediawiki:1.46.2-fpm-alpine@sha256:92a3873b338c76c8b116930ce6c758c32d8801013fd98c6236d4150340dfd5c4
+FROM mediawiki:1.46.3-fpm-alpine@sha256:7362e3ea81cf837b5fff3d002d8d61fb190564b95c86618932a76ddb99fb2f98
 
 # composer installs third-party extensions at bake time. rsvg-convert renders SVG thumbnails, and
 # alpine splits ImageMagick's delegates out, so its convert reads only the PNG family without these.
