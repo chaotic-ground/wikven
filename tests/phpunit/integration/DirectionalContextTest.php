@@ -40,11 +40,11 @@ class DirectionalContextTest extends MediaWikiIntegrationTestCase {
 
 	/** @return array{0:ResourceLoader,1:FauxRequest} A loader with one module to flip, and a request for its styles. */
 	private function flippable(): array {
-		$directory = $this->getNewTempDirectory();
-		file_put_contents("$directory/flip.css", ".wikven-flip { margin-left: 1px; }\n");
+		// A file in the extension tree: MediaWiki after 1.47 refuses module files outside the
+		// extension, skin and core directories, which a temporary directory is.
 		$rl = $this->getServiceContainer()->getResourceLoader();
 		$rl->register('wikven.test.flip', [
-			'localBasePath' => $directory,
+			'localBasePath' => dirname(__DIR__) . '/data',
 			'remoteBasePath' => '/',
 			'styles' => ['flip.css']
 		]);
