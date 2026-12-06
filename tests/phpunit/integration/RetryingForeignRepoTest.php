@@ -4,13 +4,11 @@ namespace MediaWiki\Extension\Wikven\Tests\Integration;
 
 use MediaWiki\Extension\Wikven\Fetching\RetryingForeignRepo;
 use MediaWiki\FileRepo\File\ForeignAPIFile;
-use MediaWiki\FileRepo\ForeignAPIRepo;
 use MediaWiki\Http\MWHttpRequest;
 use MediaWiki\Status\Status;
 use MediaWiki\Title\Title;
 use MediaWikiIntegrationTestCase;
 use MockHttpTrait;
-use ReflectionMethod;
 use RuntimeException;
 use Wikimedia\FileBackend\FSFileBackend;
 use Wikimedia\ObjectCache\WANObjectCache;
@@ -104,25 +102,18 @@ class RetryingForeignRepoTest extends MediaWikiIntegrationTestCase {
 		return $response;
 	}
 
-	/**
-	 * Look a thumbnail up as core does: from MediaWiki 1.47 with the file, fetched with its
-	 * thumbnail URLs, and before that with its name.
-	 */
+	/** Look a thumbnail up as core does: with the file, fetched with its thumbnail URLs. */
 	private function thumbUrl(RetryingForeignRepo $repo, string $name, int $width, int $height): string|false {
-		$takesFile = ( new ReflectionMethod(
-			ForeignAPIRepo::class,
-			'getThumbUrlFromCache'
-		) )->getParameters()[0]->hasType();
-		$file = $takesFile ? ForeignAPIFile::newFromTitle(Title::newFromText($name, NS_FILE), $repo) : $name;
+		$file = ForeignAPIFile::newFromTitle(Title::newFromText($name, NS_FILE), $repo);
 		return $repo->getThumbUrlFromCache($file, $width, $height);
 	}
 
 	/** An imageinfo response body, with a thumbnail URL unless $thumbUrl is null. */
 	private function imageInfo(?string $thumbUrl): string {
-		// Both shapes: core up to 1.46 reads the one url asked for, later core the list (T56037).
+		// Core reads the list of thumbnail URLs, keyed by width (T56037).
 		$info = ['timestamp' => '2026-08-03T00:00:00Z'];
 		if ($thumbUrl !== null) {
-			$info += ['thumburl' => $thumbUrl, 'thumburls' => [32 => ['url' => $thumbUrl]]];
+			$info += ['thumburls' => [32 => ['url' => $thumbUrl]]];
 		}
 		return json_encode(['query' => ['pages' => [['imageinfo' => [$info]]]]]);
 	}

@@ -7,8 +7,8 @@
 <!--T:2 @fd20e987-->
 이 문서가 하나를 새깁니다:
 
-<!--T:3 @a020024f-->
-올라가는 음계이고, 문서 안에서는 <code>&lt;svg&gt;</code>입니다. PNG를 원하는 브라우저를 위해 그것도 옆에 있습니다. 둘 다 이 빌드가 쓴 파일이라 읽는 동안 받아오는 것이 없습니다.
+<!--T:3 @978e23ee-->
+올라가는 음계이고, 문서 안에서는 이 빌드가 쓴 <code>&lt;svg&gt;</code> 파일이라 읽는 동안 받아오는 것이 없습니다.
 
 <!--T:4 @da0a2a31-->
 == 사이트가 선언하는 것 ==
@@ -21,9 +21,6 @@
 
 <!--T:7 @55dab49b-->
 Score는 [<tvar name="1">https://lilypond.org/</tvar> LilyPond]을 직접 돌리지 않습니다. 명령을 [<tvar name="2">https://www.mediawiki.org/wiki/Special:MyLanguage/Shellbox</tvar> Shellbox]에 보냅니다. 위키가 있는 곳이 아닌 데서 명령을 돌리는 것만이 일인 작은 서비스이고, LilyPond은 거기 삽니다. 그래서 사이트 곁에 필요한 것은 LilyPond이 든 Shellbox 하나와 그 주소입니다. [[<tvar name="3">Special:MyLanguage/Charts</tvar>|차트에 렌더러가 필요한 것]]과 똑같습니다.
-
-<!--T:8 @a3e1ffe7-->
-<code>ScoreSafeMode</code>의 답도 그것입니다. LilyPond은 2.23.12부터 안전 모드가 없고 <code>&lt;score&gt;</code>는 LilyPond이 실행할 프로그램이라, Score는 여러분이 알고 있다고 말하기 전까지 아무것도 그리지 않습니다. LilyPond이 자기 컨테이너 안에 있을 때 <code>false</code>로 두는 것은 정직한 선택이고, 샌드박스가 있는 이유가 그것입니다.
 
 <!--T:9 @b923034b-->
 <code>ShellboxSecretKey</code>는 MediaWiki가 빼도 된다고 하지만 여기서는 아닙니다. 이게 없으면 빌드가 명령을 보내지 않고 조용히 자기가 돌리는데, 베이크에는 LilyPond이 없으니 문서가 음악 대신 오류로 찹니다. 같은 문자열이 Shellbox 쪽 설정 파일에도 들어갑니다.

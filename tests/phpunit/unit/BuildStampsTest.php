@@ -10,7 +10,14 @@ use MediaWikiUnitTestCase;
  */
 class BuildStampsTest extends MediaWikiUnitTestCase {
 	/** A page as the file cache wrote it, with every stamp a real bake produced. */
-	private function page(string $request, string $render, string $stamp, int $id, int $ms): string {
+	private function page(
+		string $request,
+		string $render,
+		string $stamp,
+		int $id,
+		int $ms,
+		string $host
+	): string {
 		return (
 			"<!DOCTYPE html>\n<html><head><script>RLCONF={\"wgRequestId\":\"$request\","
 			. "\"wgPageName\":\"index\",\"wgCurRevisionId\":$id,\"wgRevisionId\":$id,"
@@ -21,7 +28,7 @@ class BuildStampsTest extends MediaWikiUnitTestCase {
 			. '<!-- Saved in parser cache with key my_wiki:pcache:75:|#|:idhash:canonical and '
 			. "timestamp $stamp and revision id $id. Rendering was triggered because: page_view\n -->\n"
 			. '<script>(RLQ=window.RLQ||[]).push(function(){mw.config.set('
-			. "{\"wgBackendResponseTime\":$ms,\"wgHostname\":\"runner\"});});</script>\n"
+			. "{\"wgBackendResponseTime\":$ms,\"wgHostname\":\"$host\"});});</script>\n"
 			. "<!-- Cached $stamp -->\n</html>\n"
 		);
 	}
@@ -33,7 +40,8 @@ class BuildStampsTest extends MediaWikiUnitTestCase {
 			'9f9a68fb-95a6-11f1-abf7-999c0f47f1e8',
 			'20260811170350',
 			629,
-			34
+			34,
+			'f14a671d7311'
 		);
 	}
 
@@ -43,7 +51,8 @@ class BuildStampsTest extends MediaWikiUnitTestCase {
 			'e18ba777-9404-11f1-b2fd-015fcea9a1a3',
 			'20260809151331',
 			631,
-			28
+			28,
+			'1dceaf93fa67'
 		);
 	}
 
@@ -73,7 +82,6 @@ class BuildStampsTest extends MediaWikiUnitTestCase {
 		$this->assertStringContainsString('<p>The page itself.</p>', $stripped);
 		$this->assertStringContainsString('"wgPageName":"index"', $stripped);
 		$this->assertStringContainsString('"wgIsArticle":true', $stripped);
-		$this->assertStringContainsString('"wgHostname":"runner"', $stripped);
 		$this->assertStringEndsWith("</html>\n", $stripped);
 		// Blanked, not deleted: mw.config.get() would return null for a key that is not there.
 		$this->assertStringContainsString('"wgArticleId":0', $stripped);
@@ -82,6 +90,7 @@ class BuildStampsTest extends MediaWikiUnitTestCase {
 		$this->assertStringContainsString('"wgRequestId":""', $stripped);
 		$this->assertStringContainsString('"wgBackendResponseTime":0', $stripped);
 		$this->assertStringContainsString('"wgRelevantArticleId":0', $stripped);
+		$this->assertStringContainsString('"wgHostname":""', $stripped);
 		// The footer is not this class's business; the dates in it are frozen in the database.
 		$this->assertStringContainsString('footer-info-copyright', $stripped);
 	}

@@ -26,60 +26,60 @@ actions:
 # installs them.
 sources:
   translate:
-    name: Head of Translate's REL1_46
+    name: Head of Translate's REL1_47
     kind: gitcommit
     spec:
       url: https://github.com/wikimedia/mediawiki-extensions-Translate
-      branch: REL1_46
+      branch: REL1_47
       depth: 1
   uls:
-    name: Head of UniversalLanguageSelector's REL1_46
+    name: Head of UniversalLanguageSelector's REL1_47
     kind: gitcommit
     spec:
       url: https://github.com/wikimedia/mediawiki-extensions-UniversalLanguageSelector
-      branch: REL1_46
+      branch: REL1_47
       depth: 1
   mobilefrontend:
-    name: Head of MobileFrontend's REL1_46
+    name: Head of MobileFrontend's REL1_47
     kind: gitcommit
     spec:
       url: https://github.com/wikimedia/mediawiki-extensions-MobileFrontend
-      branch: REL1_46
+      branch: REL1_47
       depth: 1
   wikiseo:
-    name: Head of WikiSEO's REL1_46
+    name: Head of WikiSEO's REL1_47
     kind: gitcommit
     spec:
       url: https://github.com/wikimedia/mediawiki-extensions-WikiSEO
-      branch: REL1_46
+      branch: REL1_47
       depth: 1
   chart:
-    name: Head of Chart's REL1_46
+    name: Head of Chart's REL1_47
     kind: gitcommit
     spec:
       url: https://github.com/wikimedia/mediawiki-extensions-Chart
-      branch: REL1_46
+      branch: REL1_47
       depth: 1
   jsonconfig:
-    name: Head of JsonConfig's REL1_46
+    name: Head of JsonConfig's REL1_47
     kind: gitcommit
     spec:
       url: https://github.com/wikimedia/mediawiki-extensions-JsonConfig
-      branch: REL1_46
+      branch: REL1_47
       depth: 1
   wikihiero:
-    name: Head of WikiHiero's REL1_46
+    name: Head of WikiHiero's REL1_47
     kind: gitcommit
     spec:
       url: https://github.com/wikimedia/mediawiki-extensions-wikihiero
-      branch: REL1_46
+      branch: REL1_47
       depth: 1
   score:
-    name: Head of Score's REL1_46
+    name: Head of Score's REL1_47
     kind: gitcommit
     spec:
       url: https://github.com/wikimedia/mediawiki-extensions-Score
-      branch: REL1_46
+      branch: REL1_47
       depth: 1
 
 targets:

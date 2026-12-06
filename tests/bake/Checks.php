@@ -659,7 +659,8 @@ class Checks {
 				continue;
 			}
 			$found = [];
-			preg_match_all('~skins\.[a-z0-9-]*~', $site->read($manifest), $found);
+			// Not core's own mediawiki.skins.* modules (mediawiki.skins.legacy, from 1.47).
+			preg_match_all('~(?<![\w.])skins\.[a-z0-9-]*~', $site->read($manifest), $found);
 			$names = array_values(array_unique($found[0]));
 			sort($names, SORT_STRING);
 			if ($names !== $expected) {
@@ -717,13 +718,14 @@ class Checks {
 	/** @return string[] */
 	private static function scores(Site $site): array {
 		// Score writes an error box where the music should be when it cannot reach its Shellbox.
-		// The drawing in the page is what says the engraving happened.
+		// The drawing in the page is what says the engraving happened: an SVG in src, or in srcset
+		// beside a PNG before Score REL1_47.
 		$problems = [];
 		foreach ((array)$site->expect['score_pages'] as $page) {
 			$path = $site->path((string)$page);
 			if (!is_file($path)) {
 				$problems[] = "$path is not in the export";
-			} elseif (!preg_match('/<img[^>]*srcset="[^"]*\.svg/', $site->read($path))) {
+			} elseif (!preg_match('/<img[^>]*\ssrc(?:set)?="[^"]*\.svg/', $site->read($path))) {
 				$problems[] = "$path carries no engraving; the Shellbox was not reachable";
 			}
 		}

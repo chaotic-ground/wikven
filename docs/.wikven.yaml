@@ -116,9 +116,7 @@ config:
   ChartServiceUrl: http://host.docker.internal:6284/v1/chart/render
   # Score sends LilyPond to a Shellbox rather than running it in the bake, which is what its own
   # message asks for. Two services beside the bake means two names, so this one is not
-  # host.docker.internal; see Special:MyLanguage/Scores. Safe mode is a refusal on any LilyPond
-  # since 2.23.12, which is every LilyPond now.
-  ScoreSafeMode: false
+  # host.docker.internal; see Special:MyLanguage/Scores.
   ScoreUseSvg: true
   ShellboxUrls:
     score: http://score-shellbox:8080
@@ -128,7 +126,7 @@ config:
   WikvenRepositories:
     # TabberNeue is not bundled in the image; clone it from Git to show off
     # third-party fetching. (TemplateStyles, which the templates use, is bundled
-    # in MediaWiki 1.46, so it needs no source here.) Pinned to a release tag,
+    # in MediaWiki 1.47, so it needs no source here.) Pinned to a release tag,
     # which updatecli moves.
     TabberNeue:
       repository: https://github.com/StarCitizenTools/mediawiki-extensions-TabberNeue.git
@@ -143,36 +141,36 @@ config:
     # the skin skips initMobile.js entirely (see its setup.js). This site builds the pair so the
     # configuration wikven recommends for Minerva is the one CI renders. Mirrored from Gerrit,
     # which throttles Actions runners.
-    # Pinned to a commit rather than to REL1_46's tip, so a build of a given revision of this
+    # Pinned to a commit rather than to REL1_47's tip, so a build of a given revision of this
     # repository fetches the code that revision was tested against. updatecli moves the pin.
     MobileFrontend:
       repository: https://github.com/wikimedia/mediawiki-extensions-MobileFrontend.git
-      commit: e56b6d66ac7df35979b23ae170d06397918003b5
+      commit: 5680e200b2c505a87b903fbd903b16c5c49eb091
     # Chart draws the chart on Special:MyLanguage/Charts, and JsonConfig is what holds the two
     # Data: pages it reads. Neither tags this branch, so both are pinned to a commit on it for the
     # reason MobileFrontend is. updatecli moves the pins.
     Chart:
       repository: https://github.com/wikimedia/mediawiki-extensions-Chart.git
-      commit: 3685a6cef996b4ee7d627a85c37355bd32542366
+      commit: e20b245c46434a8029327b366aa1f1c8b5e04bdc
     JsonConfig:
       repository: https://github.com/wikimedia/mediawiki-extensions-JsonConfig.git
-      commit: bfbd60c16585798d5a50b58dc77e341aa6e1454f
+      commit: f09124dbd2eeff68142e669ba31e9f9832fbb5b8
     # Draws the hieroglyphs on Special:MyLanguage/Hieroglyphs. Its newest tag is two releases
     # behind this branch, so it is pinned to a commit on the branch, as the others here are.
     wikihiero:
       repository: https://github.com/wikimedia/mediawiki-extensions-wikihiero.git
-      commit: 8e3309f9d97320052878f28f117059136ec3409f
+      commit: f5adcbb2ceb4c867a834b9798b358978ebca6bce
     # Draws the music on Special:MyLanguage/Scores. No release tag for this branch either.
     Score:
       repository: https://github.com/wikimedia/mediawiki-extensions-Score.git
-      commit: 151dae2fc84f9eaf386915b81e6d2a8359aaf3bd
+      commit: 841cfffc91ee62dfd85230baadab716b8de9836f
     # WikiSEO writes the head tags a static export cannot get any other way: the site
     # verification token above, and later the canonical and hreflang links. Not bundled in the
     # image, so it is fetched here.
     #
-    # Pinned to REL1_46's head, like MobileFrontend and for the same reason, rather than to the
+    # Pinned to REL1_47's head, like MobileFrontend and for the same reason, rather than to the
     # v2.7.0 tag: that tag carries a manifest reading 2.6.6 and MediaWiki >= 1.39, while the branch
     # reads 2.7.0 and >= 1.42. The tag is mis-stamped, so its name promises code it does not hold.
     WikiSEO:
       repository: https://github.com/wikimedia/mediawiki-extensions-WikiSEO.git
-      commit: a9fe0f4b7a68521b27db6e1d0a56334890630c3d
+      commit: 25302acbefe846debf762409dc175bfb8a0689af
