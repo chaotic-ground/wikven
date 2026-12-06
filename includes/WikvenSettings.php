@@ -111,13 +111,14 @@ if ($wikvenWorkEnv !== false && $wikvenWorkEnv !== '') {
 }
 
 // Built-in favicon so browsers do not 404; overridable via config.Favicon.
-$wgFavicon = 'data:image/svg+xml,'
-. rawurlencode(
-	'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
-	. '<rect width="32" height="32" rx="6" fill="#157f93"/>'
-	. '<text x="16" y="23" font-family="sans-serif" font-size="20" font-weight="700"'
-	. ' fill="#ffffff" text-anchor="middle">W</text></svg>'
-);
+$wgFavicon =
+	'data:image/svg+xml,'
+	. rawurlencode(
+		'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">'
+		. '<rect width="32" height="32" rx="6" fill="#157f93"/>'
+		. '<text x="16" y="23" font-family="sans-serif" font-size="20" font-weight="700"'
+		. ' fill="#ffffff" text-anchor="middle">W</text></svg>'
+	);
 
 // Detect image backend at run time; SVG never via ImageMagick (IM7 lacks `convert`).
 $wikvenFindExe = static function (array $names) {
