@@ -1,4 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 20 20"><title>
 		image gallery
-	</title><g fill="#000"><path d="M3 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2zm0 11 3.5-4.5 2.5 3 3.5-4.5 4.5 6zM16 2a2 2 0 0 1 2 2H2a2 2 0 0 1 2-2z"/></g></svg>
+	</title><g fill="#000"><path d="M12 16H4l3-3 1 1 4-4z"/><path d="M16 20H0V4h16zM2 18h12V6H2z"/><path d="M20 16h-2V2H6V0h14z"/><circle cx="5.5" cy="9.5" r="1.5"/></g></svg>
