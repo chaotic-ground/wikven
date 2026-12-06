@@ -40,6 +40,10 @@ ENV XCADDY_ARGS="--with github.com/dunglas/caddy-cbrotli --with github.com/chaot
 ENV PHP_VERSION=8.3
 ENV PHP_EXTENSIONS="gd,intl,pdo_sqlite,sqlite3,mbstring,dom,xml,simplexml,xmlreader,xmlwriter,fileinfo,iconv,ctype,filter,tokenizer,phar,session,calendar,opcache,openssl,sodium,zlib,bcmath,exif"
 ENV PHP_EXTENSION_LIBS="libpng,libjpeg,freetype,libwebp"
+# MediaWiki's installer refuses an SQLite without FTS3, which it searches with. SQLite 3.54's
+# configure no longer turns the full-text modules on by itself, and static-php-cli builds it with
+# only the flags it passes plus <library>_CFLAGS, so name them here.
+ENV sqlite_CFLAGS="-DSQLITE_ENABLE_FTS3=1 -DSQLITE_ENABLE_FTS3_PARENTHESIS=1 -DSQLITE_ENABLE_FTS4=1 -DSQLITE_ENABLE_FTS5=1"
 # static-php-cli resolves sources through api.github.com: 60 requests an hour per IP anonymously,
 # shared with every runner on it. The token raises that to 1000.
 RUN --mount=type=secret,id=github-token \
