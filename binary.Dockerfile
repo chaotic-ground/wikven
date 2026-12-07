@@ -22,7 +22,7 @@ RUN find /var/www/html -type d -name tests -prune -exec rm -rf {} + \
 # Stage 2: a static PHP + FrankenPHP with the app embedded. curl is left out -- its HTTP/3 static
 # libs fail to link and nothing needs it, Guzzle going through PHP's stream wrappers. Pinned like
 # the base above, though build-static.sh fetches a nightly static-php-cli that picks the libraries.
-FROM dunglas/frankenphp:static-builder-musl-1.13.3@sha256:30e83214dcd19b1c772d5b05920b759d1c502af52b390b4e37217c66abb7b53d AS builder
+FROM dunglas/frankenphp:static-builder-musl-1.13.6@sha256:568d8fb964d22795dbc553bb897d0bc4f367002dda0eb5197562f84e7f8357a1 AS builder
 WORKDIR /go/src/app
 COPY --from=app /var/www/html ./dist/app
 # A small Caddy module registers the build, serve and translate subcommands, so the binary is run
