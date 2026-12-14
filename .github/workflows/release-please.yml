@@ -2,7 +2,16 @@
 name: Release please
 
 # The release pull request is opened with GITHUB_TOKEN, so no workflow starts on it: close and
-# reopen it to run CI. Every merge to main rewrites its head, which drops those results again.
+# reopen it to run CI. Every merge to main rewrites its head (always-update in the config), which
+# drops those results again.
+#
+# The bake and check-translations actions default to the release's image by digest, not by a tag
+# anyone with push access to the package could move (#901). The tagged commit cannot name the image
+# built from it, so the image is built first: every push to main builds the release pull request's
+# head as the release candidate and writes its digest into both action.yml files on that branch.
+# Merging it tags that commit, and the release publishes that image under its version tags rather
+# than building another. The commit that writes the digest changes only actions/, which the image
+# does not carry, so the image is the tagged tree's all the same; docker-image.yml checks that.
 
 on:
   push:
@@ -21,12 +30,92 @@ jobs:
     outputs:
       release_created: ${{ steps.release.outputs.release_created }}
       tag_name: ${{ steps.release.outputs.tag_name }}
+      pr_branch: ${{ steps.candidate.outputs.branch }}
+      pr_head: ${{ steps.candidate.outputs.head }}
     steps:
       - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7  # v5.0.0
         id: release
         with:
           # Dotfile config to match the dot-prefixed manifest; config-file points the action at it.
           config-file: .release-please-config.json
+
+      # Where the release pull request's head now is, release-please having just rewritten it. With
+      # always-update that is every run that leaves one open.
+      - name: Find the release candidate
+        id: candidate
+        if: steps.release.outputs.prs_created == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
+          BRANCH: ${{ fromJSON(steps.release.outputs.pr).headBranchName }}
+        run: |
+          set -euo pipefail
+          head=$(gh api "repos/$REPOSITORY/git/ref/heads/$BRANCH" --jq .object.sha)
+          echo "Release candidate: $BRANCH at $head"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+          echo "head=$head" >> "$GITHUB_OUTPUT"
+
+  candidate-image:
+    needs: release-please
+    if: needs.release-please.outputs.pr_head != ''
+    permissions:
+      contents: read
+      packages: write
+      id-token: write  # quay.io robot token, and the build provenance attestation
+      attestations: write  # write the build provenance attestation
+    uses: $/.github/workflows/docker-image.yml
+    with:
+      tag: release-candidate
+      ref: ${{ needs.release-please.outputs.pr_head }}
+
+  # Pushed with GITHUB_TOKEN, so it starts no workflow, this one included. Not forced: if the branch
+  # moved since the candidate was built, a newer run of this workflow is already building its own.
+  pin-candidate:
+    needs: [release-please, candidate-image]
+    if: needs.candidate-image.outputs.digest != ''
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write  # push to the release pull request's branch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+          ref: ${{ needs.release-please.outputs.pr_head }}
+
+      - name: Pin both actions to the candidate image
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          REPOSITORY: ${{ github.repository }}
+          BRANCH: ${{ needs.release-please.outputs.pr_branch }}
+          CANDIDATE: ${{ needs.release-please.outputs.pr_head }}
+          DIGEST: ${{ needs.candidate-image.outputs.digest }}
+        run: |
+          set -euo pipefail
+          image='ghcr\.io/chaotic-ground/wikven'
+          marker=x-release-please-version
+          for file in actions/bake/action.yml actions/check-translations/action.yml; do
+            sed -Ei "s#^( *default: $image:[^@ ]+)(@sha256:[0-9a-f]{64})?( .*$marker)\$#\1@$DIGEST\3#" "$file"
+            grep -q "^ *default: $image:[^@ ]*@$DIGEST " "$file" || {
+              echo "::error::$file has no image default line to pin."
+              exit 1
+            }
+          done
+          if git diff --quiet; then
+            echo "Both actions already pin $DIGEST."
+            exit 0
+          fi
+          git -c user.name='github-actions[bot]' \
+            -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+            commit -qam "chore: pin the actions to the release candidate image" -m "$DIGEST"
+          if ! git push "https://x-access-token:$GH_TOKEN@github.com/$REPOSITORY.git" "HEAD:refs/heads/$BRANCH"; then
+            now=$(gh api "repos/$REPOSITORY/git/ref/heads/$BRANCH" --jq .object.sha)
+            if [ "$now" != "$CANDIDATE" ]; then
+              echo "::notice::$BRANCH moved on to $now; the run that moved it pins its own candidate."
+              exit 0
+            fi
+            exit 1
+          fi
 
   # release-please drafts the release (immutable releases lock assets at publish), so binaries attach first.
   binary:
@@ -40,7 +129,8 @@ jobs:
     with:
       tag: ${{ needs.release-please.outputs.tag_name }}
 
-  # Publish a versioned, pinnable image (:1.0.0, :1.0, :1, :latest) so the install path matches the release.
+  # Publish the image the actions pin under versioned, pinnable tags (:1.0.0, :1.0, :1, :latest), so
+  # the install path matches the release.
   docker:
     needs: release-please
     if: needs.release-please.outputs.release_created == 'true'
@@ -54,6 +144,7 @@ jobs:
     uses: $/.github/workflows/docker-image.yml
     with:
       tag: ${{ needs.release-please.outputs.tag_name }}
+      promote: true
 
   publish:
     needs: [release-please, binary, docker]

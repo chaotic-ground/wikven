@@ -19,9 +19,27 @@ on:
       tag:
         description: >-
           The tag to publish this build under, and the only thing that makes this workflow publish
-          at all: a release tag (v1.0.0), or a nightly tag (nightly-YYYY-MM-DD).
+          at all: a release tag (v1.0.0), a nightly tag (nightly-YYYY-MM-DD), or release-candidate
+          for the release pull request's head, which the actions are then pinned to.
         type: string
         required: true
+      ref:
+        description: >-
+          The commit to build, when it is not the one that triggered the run: release-please.yml
+          builds the release pull request's head from a push to main.
+        type: string
+        default: ''
+      promote:
+        description: >-
+          Build nothing. Publish the image the actions at this commit pin by digest under the
+          release tag's names, after checking it was built from this commit's tree. A release is
+          tagged on the commit that writes that digest in, so it cannot rebuild its own image.
+        type: boolean
+        default: false
+    outputs:
+      digest:
+        description: The digest of the image built and pushed, empty when nothing was pushed.
+        value: ${{ jobs.docker-image.outputs.digest }}
 
 # Only what every job here needs. What the build itself needs to publish is granted on that job
 # alone, now that it is not the only one in the workflow.
@@ -29,8 +47,10 @@ permissions:
   contents: read
 
 # Cancel superseded runs; pushes to main (including release-please's workflow_call) are left alone.
+# The tag is in the group because release-please.yml calls this on every push to main for the
+# release candidate, and a pending candidate build must never stand in for a pending release.
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}-${{ inputs.tag }}
   cancel-in-progress: ${{ github.event_name != 'push' }}
 
 jobs:
@@ -77,6 +97,8 @@ jobs:
       id-token: write
       attestations: write  # write the build provenance attestation
     needs: changes
+    outputs:
+      digest: ${{ steps.build.outputs.digest }}
     # Runs whatever the job above concluded, including nothing: see it for why.
     if: ${{ !cancelled() }}
     env:
@@ -97,6 +119,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
+          ref: ${{ inputs.ref }}
 
       - if: needs.changes.outputs.docs-only != 'true'
         uses: docker/setup-qemu-action@99012661954931238ded8c8b007157a8430204e1  # v4.4.0
@@ -172,11 +195,15 @@ jobs:
           # latest is handled explicitly below; the default "auto" keys off a tag push, and releases
           # reach this workflow through workflow_call with the tag as an input instead.
           flavor: latest=false
+          # The revision label names the commit built, which the promote step below reads back. A
+          # release candidate is not the commit that triggered the run, so take it from the checkout.
+          context: ${{ inputs.ref && 'git' || 'workflow' }}
           tags: |
             type=semver,pattern={{version}},value=${{ inputs.tag }},enable=${{ env.RELEASE }}
             type=semver,pattern={{major}}.{{minor}},value=${{ inputs.tag }},enable=${{ env.RELEASE }}
             type=semver,pattern={{major}},value=${{ inputs.tag }},enable=${{ env.RELEASE }}
             type=raw,value=${{ inputs.tag }},enable=${{ startsWith(inputs.tag, 'nightly-') }}
+            type=raw,value=release-candidate,enable=${{ inputs.tag == 'release-candidate' }}
             type=raw,value=latest,enable=${{ env.TAG_LATEST }}
             # A build that publishes nothing still names its image, so every run is the same shape.
             # Nothing is pushed under this name and nothing outside the job reads it.
@@ -184,7 +211,7 @@ jobs:
 
       - name: Build and push the image
         id: build
-        if: needs.changes.outputs.docs-only != 'true'
+        if: needs.changes.outputs.docs-only != 'true' && !inputs.promote
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
         with:
           context: .
@@ -204,12 +231,64 @@ jobs:
       # check answers for the quay.io address. The copy pushed next to the image goes to ghcr only,
       # where this job already holds packages: write.
       - name: Attest the image
-        if: env.PUBLISH == 'true'
+        if: env.PUBLISH == 'true' && !inputs.promote
         uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8  # v4.2.2
         with:
           subject-name: ghcr.io/chaotic-ground/wikven
           subject-digest: ${{ steps.build.outputs.digest }}
           push-to-registry: true
+
+      # A release does not build. The actions at the tagged commit pin an image by digest, built from
+      # the release pull request's head before that digest was written in, and the release publishes
+      # exactly that image under its version tags -- the image a pinned action runs is then the one
+      # the version tags name. Check first that it was built from this tree: the commit that pins it
+      # may only differ in actions/, which the image does not carry (.dockerignore). A release merged
+      # before release-please.yml wrote the candidate's digest in, or over a candidate main has moved
+      # past, stops here, before any tag moves.
+      - name: Check the pinned image was built from this commit
+        id: pinned
+        if: inputs.promote
+        run: |
+          set -euo pipefail
+          image='ghcr\.io/chaotic-ground/wikven'
+          pin() {
+            sed -En "s#^ *default: $image:[^@ ]+@(sha256:[0-9a-f]{64}) .*x-release-please-version\$#\1#p" "$1"
+          }
+          bake=$(pin actions/bake/action.yml)
+          translations=$(pin actions/check-translations/action.yml)
+          if [ -z "$bake" ] || [ "$bake" != "$translations" ]; then
+            echo "::error::The two actions must pin the same image by digest; they pin '$bake' and '$translations'."
+            exit 1
+          fi
+          # .Image is one config for a single-platform image and a map of them for a multi-platform one.
+          revision=$(docker buildx imagetools inspect "ghcr.io/chaotic-ground/wikven@$bake" \
+            --format '{{ json .Image }}' | jq -er '
+              (if has("config") then . else first(.[]) end).config.Labels["org.opencontainers.image.revision"]')
+          git fetch --no-tags --depth=1 origin "$revision"
+          if ! git diff --quiet "$revision" HEAD -- . ':(exclude)actions'; then
+            echo "::error::The pinned image $bake was built from $revision," \
+              "which differs from this commit outside actions/."
+            git diff --stat "$revision" HEAD -- . ':(exclude)actions'
+            exit 1
+          fi
+          echo "Pinned image $bake was built from $revision."
+          echo "digest=$bake" >> "$GITHUB_OUTPUT"
+
+      # One source and no new annotations, so imagetools copies the index as it is: every tag, quay's
+      # included, names the same digest, and the attestation pushed with the candidate still refers
+      # to it.
+      - name: Publish the pinned image under the release's tags
+        if: inputs.promote && env.PUBLISH == 'true'
+        env:
+          TAGS: ${{ steps.meta.outputs.tags }}
+          DIGEST: ${{ steps.pinned.outputs.digest }}
+        run: |
+          set -euo pipefail
+          args=()
+          for tag in $TAGS; do
+            args+=(--tag "$tag")
+          done
+          docker buildx imagetools create "${args[@]}" "ghcr.io/chaotic-ground/wikven@$DIGEST"
 
       # A second registry is only worth having if it actually answers, and buildx pushing both in
       # one call does not prove that it did: a push that reached ghcr and not quay would otherwise
