@@ -72,8 +72,10 @@ jobs:
       contents: read
       packages: write
       # The OIDC token exchanged for a quay.io robot token below. ghcr takes GITHUB_TOKEN instead,
-      # so this is the only registry credential in the job, and it lasts an hour.
+      # so this is the only registry credential in the job, and it lasts an hour. The attestation
+      # step signs with it as well.
       id-token: write
+      attestations: write  # write the build provenance attestation
     needs: changes
     # Runs whatever the job above concluded, including nothing: see it for why.
     if: ${{ !cancelled() }}
@@ -181,6 +183,7 @@ jobs:
             type=raw,value=main,enable=${{ env.PUBLISH != 'true' }}
 
       - name: Build and push the image
+        id: build
         if: needs.changes.outputs.docs-only != 'true'
         uses: docker/build-push-action@c3c9e263c25d99ce0380d002d59b67737d91b0dc  # v7.4.0
         with:
@@ -192,6 +195,21 @@ jobs:
           # Layer cache shared with the other image builds, so a PR reuses main's cached layers.
           cache-from: type=gha,scope=wikven-image
           cache-to: type=gha,mode=max,scope=wikven-image
+
+      # Sign the build provenance, as binary.yml does for the binaries, so whoever runs the image,
+      # directly or through the bake and check-translations actions, can check that this
+      # repository's workflow built it:
+      #   gh attestation verify oci://ghcr.io/chaotic-ground/wikven:<version> -R chaotic-ground/wikven
+      # GitHub stores the attestation against the digest, which both registries serve, so the same
+      # check answers for the quay.io address. The copy pushed next to the image goes to ghcr only,
+      # where this job already holds packages: write.
+      - name: Attest the image
+        if: env.PUBLISH == 'true'
+        uses: actions/attest-build-provenance@4d101475d8b20a2381f78447822ac1eab6504dd8  # v4.2.2
+        with:
+          subject-name: ghcr.io/chaotic-ground/wikven
+          subject-digest: ${{ steps.build.outputs.digest }}
+          push-to-registry: true
 
       # A second registry is only worth having if it actually answers, and buildx pushing both in
       # one call does not prove that it did: a push that reached ghcr and not quay would otherwise

@@ -29,6 +29,47 @@ sources:
       repository: SifterSearch
       versionfilter:
         kind: semver
+  # The Dockerfile checks each tarball against these before extracting it, so they move with the
+  # version or the next image build fails. GitHub records a sha256 digest for every release asset;
+  # read it rather than downloading the tarball to hash it.
+  sha256-x64:
+    name: SifterSearch linux-x64 tarball checksum
+    kind: shell
+    dependson:
+      - release
+    spec:
+      # Naming any variable here replaces updatecli's defaults, so PATH and HOME go back in by hand.
+      environments:
+        - name: PATH
+        - name: HOME
+        - name: UPDATECLI_GITHUB_TOKEN
+      command: |
+        set -eu
+        digest=$(GH_TOKEN="$UPDATECLI_GITHUB_TOKEN" gh api \
+          'repos/chaotic-ground/SifterSearch/releases/tags/{{ source "release" }}' \
+          --jq '.assets[] | select(.name == "SifterSearch-linux-x64.tar.gz") | .digest')
+        digest=${digest#sha256:}
+        # An asset with no recorded digest, or none of that name, must stop the bump, not empty the pin.
+        printf '%s\n' "$digest" | grep -Eqx '[0-9a-f]{64}'
+        printf '%s\n' "$digest"
+  sha256-arm64:
+    name: SifterSearch linux-arm64 tarball checksum
+    kind: shell
+    dependson:
+      - release
+    spec:
+      environments:
+        - name: PATH
+        - name: HOME
+        - name: UPDATECLI_GITHUB_TOKEN
+      command: |
+        set -eu
+        digest=$(GH_TOKEN="$UPDATECLI_GITHUB_TOKEN" gh api \
+          'repos/chaotic-ground/SifterSearch/releases/tags/{{ source "release" }}' \
+          --jq '.assets[] | select(.name == "SifterSearch-linux-arm64.tar.gz") | .digest')
+        digest=${digest#sha256:}
+        printf '%s\n' "$digest" | grep -Eqx '[0-9a-f]{64}'
+        printf '%s\n' "$digest"
 
 targets:
   dockerfile:
@@ -41,3 +82,23 @@ targets:
       instruction:
         keyword: ARG
         matcher: SIFTERSEARCH_VERSION
+  sha256-x64:
+    name: 'build(deps): bump SifterSearch to {{ source "release" }}'
+    kind: dockerfile
+    scmid: default
+    sourceid: sha256-x64
+    spec:
+      file: Dockerfile
+      instruction:
+        keyword: ARG
+        matcher: SIFTERSEARCH_SHA256_X64
+  sha256-arm64:
+    name: 'build(deps): bump SifterSearch to {{ source "release" }}'
+    kind: dockerfile
+    scmid: default
+    sourceid: sha256-arm64
+    spec:
+      file: Dockerfile
+      instruction:
+        keyword: ARG
+        matcher: SIFTERSEARCH_SHA256_ARM64

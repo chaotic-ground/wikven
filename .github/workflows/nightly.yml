@@ -91,6 +91,7 @@ jobs:
       packages: write
       # Exchanged for a quay.io robot token. A called workflow can only lower what its caller grants.
       id-token: write
+      attestations: write  # write the build provenance attestation
     uses: $/.github/workflows/docker-image.yml
     with:
       tag: ${{ needs.prepare.outputs.tag }}
