@@ -68,7 +68,7 @@ ARG ULS_VERSION=da6d30dcb0d5b1981885999ebf3690c8a616339f
 # Translate asks for both by range, so an unpinned install takes whatever Packagist serves that day.
 # Exact versions, as temporary constraints rather than written into Translate's manifest.
 ARG SPYC_VERSION=0.6.3
-ARG COMPOSER_INSTALLERS_VERSION=v2.3.0
+ARG COMPOSER_INSTALLERS_VERSION=v2.4.0
 # Composer refuses to resolve at all while anything in the tree carries an advisory, including a
 # require-dev one --no-dev never installs -- which Translate's pinned phpcs has. The audit still
 # reports; only the hard stop is off.
