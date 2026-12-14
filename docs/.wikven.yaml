@@ -151,7 +151,7 @@ config:
     # reason MobileFrontend is. updatecli moves the pins.
     Chart:
       repository: https://github.com/wikimedia/mediawiki-extensions-Chart.git
-      commit: e20b245c46434a8029327b366aa1f1c8b5e04bdc
+      commit: 05dee59a41a692e111a2cb8c9fb4b83f5907a050
     JsonConfig:
       repository: https://github.com/wikimedia/mediawiki-extensions-JsonConfig.git
       commit: f09124dbd2eeff68142e669ba31e9f9832fbb5b8
