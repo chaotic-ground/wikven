@@ -16,6 +16,7 @@ actions:
   default:
     kind: github/pullrequest
     scmid: default
+    title: 'build(deps): bump biome from {{ source "current" }} to {{ source "npm" }}'
     spec:
       labels:
         - dependencies
@@ -28,6 +29,18 @@ sources:
       name: "@biomejs/biome"
       versionfilter:
         kind: semver
+  # The pin being replaced, for the title. With no scmid it is read from the checkout the
+  # workflow runs in, which is main, and not from the branch updatecli has already bumped.
+  current:
+    name: biome version on main
+    kind: file
+    spec:
+      file: .biome.json
+      matchpattern: 'biomejs\.dev/schemas/([^/]+)/schema\.json'
+    transformers:
+      - findsubmatch:
+          pattern: 'biomejs\.dev/schemas/([^/]+)/schema\.json'
+          captureindex: 1
 
 targets:
   # The $schema URL is the only place the version appears; Lint reads the binary version from it.

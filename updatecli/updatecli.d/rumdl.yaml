@@ -16,6 +16,7 @@ actions:
   default:
     kind: github/pullrequest
     scmid: default
+    title: 'build(deps): bump rumdl from {{ source "current" }} to {{ source "release" }}'
     spec:
       labels:
         - dependencies
@@ -33,6 +34,18 @@ sources:
     # without the "v" the release carries.
     transformers:
       - trimprefix: v
+  # The pin being replaced, for the title. With no scmid it is read from the checkout the
+  # workflow runs in, which is main, and not from the branch updatecli has already bumped.
+  current:
+    name: rumdl version on main
+    kind: file
+    spec:
+      file: .tool-versions
+      matchpattern: '(?m)^rumdl (.*)$'
+    transformers:
+      - findsubmatch:
+          pattern: '(?m)^rumdl (.*)$'
+          captureindex: 1
 
 targets:
   # Which rumdl the action installs. Dependabot moves the action beside it; the two are the same

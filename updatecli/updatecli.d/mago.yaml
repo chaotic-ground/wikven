@@ -16,6 +16,7 @@ actions:
   default:
     kind: github/pullrequest
     scmid: default
+    title: 'build(deps): bump mago from {{ source "current" }} to {{ source "release" }}'
     spec:
       labels:
         - dependencies
@@ -29,6 +30,18 @@ sources:
       repository: mago
       versionfilter:
         kind: semver
+  # The pin being replaced, for the title. With no scmid it is read from the checkout the
+  # workflow runs in, which is main, and not from the branch updatecli has already bumped.
+  current:
+    name: mago version on main
+    kind: file
+    spec:
+      file: composer.json
+      matchpattern: '"mago-version": "([^"]*)"'
+    transformers:
+      - findsubmatch:
+          pattern: '"mago-version": "([^"]*)"'
+          captureindex: 1
 
 targets:
   # Not the json kind: it reserialises the whole file, indentation and key order included.

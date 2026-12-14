@@ -16,6 +16,7 @@ actions:
   default:
     kind: github/pullrequest
     scmid: default
+    title: 'build(deps): bump SifterSearch from {{ source "current" }} to {{ source "release" }}'
     spec:
       labels:
         - dependencies
@@ -70,6 +71,18 @@ sources:
         digest=${digest#sha256:}
         printf '%s\n' "$digest" | grep -Eqx '[0-9a-f]{64}'
         printf '%s\n' "$digest"
+  # The pin being replaced, for the title. With no scmid it is read from the checkout the
+  # workflow runs in, which is main, and not from the branch updatecli has already bumped.
+  current:
+    name: SifterSearch version on main
+    kind: file
+    spec:
+      file: Dockerfile
+      matchpattern: '(?m)^ARG SIFTERSEARCH_VERSION=(.*)$'
+    transformers:
+      - findsubmatch:
+          pattern: '(?m)^ARG SIFTERSEARCH_VERSION=(.*)$'
+          captureindex: 1
 
 targets:
   dockerfile:
