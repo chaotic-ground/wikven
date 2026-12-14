@@ -50,6 +50,7 @@ jobs:
       # Exchanged for a quay.io robot token. A called workflow can only lower what its caller grants,
       # so leaving this off here fails the release with a permissions error rather than skipping quay.
       id-token: write
+      attestations: write  # write the build provenance attestation
     uses: $/.github/workflows/docker-image.yml
     with:
       tag: ${{ needs.release-please.outputs.tag_name }}
