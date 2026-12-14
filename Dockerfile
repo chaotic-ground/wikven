@@ -39,12 +39,21 @@ ARG CURL_AGENT="Wikven image build (+https://github.com/chaotic-ground/wikven)"
 # SifterSearch's release tarball carries the per-arch Pagefind binary a clone omits. Downloaded
 # before extracting rather than piped: a retried transfer restarts, and tar reading one has already
 # been fed the first attempt's bytes.
+# The checksums are what pins it: a release asset can be replaced under the same tag, and the next
+# build would ship whatever is there. updatecli moves all three together, reading each checksum from
+# the digest GitHub records for that asset.
 ARG TARGETARCH
 ARG SIFTERSEARCH_VERSION=v0.8.4
-RUN arch="$TARGETARCH" \
- && if [ "$arch" = amd64 ]; then arch=x64; fi \
+ARG SIFTERSEARCH_SHA256_X64=cdbcb1d23cf2eda5a9a4e68bf3e6da2ded8ae26ea17294c010530eae01b76715
+ARG SIFTERSEARCH_SHA256_ARM64=0ca0500daf63ccb935091667c0d26b508521058de220634209fd0c9d919c51e8
+RUN case "$TARGETARCH" in \
+      amd64) arch=x64 sum="$SIFTERSEARCH_SHA256_X64" ;; \
+      arm64) arch=arm64 sum="$SIFTERSEARCH_SHA256_ARM64" ;; \
+      *) echo "no SifterSearch checksum for $TARGETARCH" >&2; exit 1 ;; \
+    esac \
  && curl -fsSL $CURL_RETRY -A "$CURL_AGENT" -o /tmp/siftersearch.tar.gz \
       "https://github.com/chaotic-ground/SifterSearch/releases/download/${SIFTERSEARCH_VERSION}/SifterSearch-linux-${arch}.tar.gz" \
+ && echo "$sum  /tmp/siftersearch.tar.gz" | sha256sum -c - \
  && tar -xzf /tmp/siftersearch.tar.gz -C /var/www/html/extensions/ \
  && rm /tmp/siftersearch.tar.gz
 
