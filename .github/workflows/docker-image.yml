@@ -195,10 +195,8 @@ jobs:
           # latest is handled explicitly below; the default "auto" keys off a tag push, and releases
           # reach this workflow through workflow_call with the tag as an input instead.
           flavor: latest=false
-          # The revision label names the commit built, which the promote step below reads back. A
-          # release candidate is not the commit that triggered the run, so name it here; a custom
-          # label replaces the generated one. Not context: git, which wants a branch checked out and
-          # a commit checkout leaves HEAD detached.
+          # Promote reads this label back. A custom one replaces the generated github.sha; context: git
+          # would read the checkout instead, but fails on the detached HEAD a commit checkout leaves.
           labels: ${{ case(inputs.ref != '', format('org.opencontainers.image.revision={0}', inputs.ref), '') }}
           annotations: ${{ case(inputs.ref != '', format('org.opencontainers.image.revision={0}', inputs.ref), '') }}
           tags: |
