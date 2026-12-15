@@ -196,8 +196,11 @@ jobs:
           # reach this workflow through workflow_call with the tag as an input instead.
           flavor: latest=false
           # The revision label names the commit built, which the promote step below reads back. A
-          # release candidate is not the commit that triggered the run, so take it from the checkout.
-          context: ${{ inputs.ref && 'git' || 'workflow' }}
+          # release candidate is not the commit that triggered the run, so name it here; a custom
+          # label replaces the generated one. Not context: git, which wants a branch checked out and
+          # a commit checkout leaves HEAD detached.
+          labels: ${{ inputs.ref && format('org.opencontainers.image.revision={0}', inputs.ref) || '' }}
+          annotations: ${{ inputs.ref && format('org.opencontainers.image.revision={0}', inputs.ref) || '' }}
           tags: |
             type=semver,pattern={{version}},value=${{ inputs.tag }},enable=${{ env.RELEASE }}
             type=semver,pattern={{major}}.{{minor}},value=${{ inputs.tag }},enable=${{ env.RELEASE }}
