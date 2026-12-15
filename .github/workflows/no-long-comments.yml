@@ -23,4 +23,4 @@ jobs:
         with:
           persist-credentials: false
           fetch-depth: 0
-      - uses: chaotic-ground/no-long-comments@0724d1a7326910e31b85546019b315157fa1b3be  # v1.0.0
+      - uses: chaotic-ground/no-long-comments@92e547bb52207ba8763a9c96ceda7bb485517f51  # v1.0.1
