@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.5.1](https://github.com/chaotic-ground/wikven/compare/v1.5.0...v1.5.1) (2026-12-15)
+
+
+### Bugfixes
+
+* pin the actions' default image by digest ([#908](https://github.com/chaotic-ground/wikven/issues/908)) ([a24f9e0](https://github.com/chaotic-ground/wikven/commit/a24f9e0af281a62f37904669a3bf2a4e5d8770ea))
+
 ## [1.5.0](https://github.com/chaotic-ground/wikven/compare/v1.4.3...v1.5.0) (2026-12-06)
 
 
