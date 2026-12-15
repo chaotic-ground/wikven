@@ -68,7 +68,8 @@ inputs:
 runs:
   using: composite
   steps:
-    # The image ref is immutable per tag, so a cache hit needs no re-pull.
+    # The default ref pins a digest, so a cache hit needs no re-pull. A tag passed in its place is
+    # trusted not to move.
     - if: inputs.cache == 'true'
       uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9  # v6.1.0
       with:
@@ -103,14 +104,24 @@ runs:
         require_boolean gate "$GATE"
         require_boolean comment "$COMMENT"
         tar="$HOME/.cache/wikven/image.tar"
+        # A tarball keeps an image's tags but not its digest, so an image pulled by digest -- the
+        # default is one -- would load back nameless, and docker run would pull it all over again.
+        # It is saved under a local name instead, and run by that name once loaded. A tarball an
+        # older version of this action saved still carries the image's own name, and runs by it.
+        run_image=$IMAGE
+        cached_name=wikven-action:cached
         if [ "$CACHE" = "true" ] && [ -f "$tar" ]; then
           docker load -i "$tar"
+          if ! docker image inspect "$IMAGE" >/dev/null 2>&1; then
+            run_image=$cached_name
+          fi
         elif ! docker image inspect "$IMAGE" >/dev/null 2>&1; then
           # Not cached and not already local (a registry ref): pull it. A local build is used as-is.
           docker pull "$IMAGE"
           if [ "$CACHE" = "true" ]; then
             mkdir -p "$(dirname "$tar")"
-            docker save "$IMAGE" -o "$tar"
+            docker tag "$IMAGE" "$cached_name"
+            docker save "$cached_name" -o "$tar"
           fi
         fi
         gate=()
@@ -160,7 +171,7 @@ runs:
         docker run --rm \
           -v "$PWD/$SOURCE:/workspace/src:ro" \
           "${mounts[@]}" \
-          "$IMAGE" translate check "${gate[@]}" --path-prefix "$SOURCE" "${comment[@]}" || status=$?
+          "$run_image" translate check "${gate[@]}" --path-prefix "$SOURCE" "${comment[@]}" || status=$?
 
         if [ "$COMMENT" = "true" ] && [ -s "$body" ]; then
           if [ -z "$PULL_REQUEST" ]; then
