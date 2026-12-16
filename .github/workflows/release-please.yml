@@ -17,6 +17,13 @@ on:
   push:
     branches:
       - main
+  # Finishes a release whose tag exists but whose binaries, image or publishing did not run.
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: The existing release tag to finish, such as v1.5.1.
+        required: true
+        type: string
 
 permissions: {}
 
@@ -28,13 +35,16 @@ jobs:
       contents: write
       pull-requests: write
     outputs:
-      release_created: ${{ steps.release.outputs.release_created }}
-      tag_name: ${{ steps.release.outputs.tag_name }}
+      release_created: >-
+        ${{ case(github.event_name == 'workflow_dispatch', 'true', steps.release.outputs.release_created) }}
+      tag_name: >-
+        ${{ case(github.event_name == 'workflow_dispatch', inputs.tag, steps.release.outputs.tag_name) }}
       pr_branch: ${{ steps.candidate.outputs.branch }}
       pr_head: ${{ steps.candidate.outputs.head }}
     steps:
       - uses: googleapis/release-please-action@45996ed1f6d02564a971a2fa1b5860e934307cf7  # v5.0.0
         id: release
+        if: github.event_name == 'push'
         with:
           # Dotfile config to match the dot-prefixed manifest; config-file points the action at it.
           config-file: .release-please-config.json
@@ -47,9 +57,11 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           REPOSITORY: ${{ github.repository }}
-          BRANCH: ${{ fromJSON(steps.release.outputs.pr).headBranchName }}
+          # Parsed here: a skipped step's env is still evaluated, and fromJSON('') fails the job.
+          PR: ${{ steps.release.outputs.pr }}
         run: |
           set -euo pipefail
+          BRANCH=$(jq -er .headBranchName <<< "$PR")
           head=$(gh api "repos/$REPOSITORY/git/ref/heads/$BRANCH" --jq .object.sha)
           echo "Release candidate: $BRANCH at $head"
           echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
@@ -144,6 +156,8 @@ jobs:
     uses: $/.github/workflows/docker-image.yml
     with:
       tag: ${{ needs.release-please.outputs.tag_name }}
+      # The tagged commit, which a dispatch run's main may have moved past.
+      ref: ${{ needs.release-please.outputs.tag_name }}
       promote: true
 
   publish:
