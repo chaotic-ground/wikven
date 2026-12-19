@@ -85,6 +85,11 @@ resource "github_repository_ruleset" "default" {
   }
 }
 
+import {
+  id = "wikven:23599626"
+  to = github_repository_ruleset.pages
+}
+
 # What the published site is made of. gh-pages holds what a push to main baked; previews holds
 # what each open pull request baked, under pr-preview/. Neither is served -- publish-pages.yml
 # lays the second over the first and hands that to Pages -- but a deletion is still the site gone
