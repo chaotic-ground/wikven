@@ -71,42 +71,13 @@ jobs:
     permissions:
       pull-requests: read
     steps:
-      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3  # v9.0.0
+      - uses: chaotic-ground/repository-only-action@2a3cb3c255bac49452e21e09863137373e046d03  # v1.0.0
         with:
-          # The title is read from the event payload as data. Interpolating it into the script with
-          # an expression would be running whatever the author typed.
-          script: |
-            const pr = context.payload.pull_request;
-
-            // The type is what comes before the first "(", "!" or ":", as in "fix(build):" or "feat!:".
-            // A title too malformed to have one is the sibling job's to complain about.
-            const type = pr.title.split(/[(!:]/)[0].replace(/\s/g, '').toLowerCase();
-            if (type !== 'feat' && type !== 'fix') {
-              core.info(`wikven: '${type}' neither bumps the version nor reaches the changelog; nothing to check.`);
-              return;
-            }
-
-            const files = await github.paginate(github.rest.pulls.listFiles, {
-              ...context.repo,
-              pull_number: pr.number,
-            });
-            if (files.length === 0) {
-              core.info('wikven: this pull request touches no files; nothing to check.');
-              return;
-            }
-
-            // The repository, not the program: site source, readmes, licence, GitHub settings and CI.
-            // A superset of release-please's exclude-paths; one file outside these makes it wikven's.
-            const repositoryOnly = [/^docs\//, /\.md$/, /^LICENSE$/, /^\.tf\//, /^\.github\//];
-            const own = files.find(({ filename }) => !repositoryOnly.some((re) => re.test(filename)));
-            if (own) {
-              core.info(`wikven: '${own.filename}' is wikven's own; '${type}' is fine here.`);
-              return;
-            }
-
-            core.setFailed(
-              `wikven: this pull request changes the repository and not wikven, so it cannot be '${type}'. ` +
-              `A '${type}' title becomes the squash commit's subject, which release-please reads: the change ` +
-              `would be listed in the changelog and would move wikven's version, and neither is true of it. ` +
-              `Use 'docs:', 'ci:' or 'chore:'.`,
-            );
+          # The repository, not the program: site source, readmes, licence, GitHub settings and CI.
+          # A superset of release-please's exclude-paths; one file outside these makes it wikven's.
+          paths: |
+            docs/*
+            *.md
+            LICENSE
+            .tf/*
+            .github/*
