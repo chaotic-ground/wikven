@@ -160,6 +160,18 @@ jobs:
       # No composer install: this reads source files with the tokenizer PHP already ships.
       - run: php tests/comments/assert-comments.php --github includes maintenance tests
 
+  no-long-comments:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+      - uses: chaotic-ground/no-long-comments@92e547bb52207ba8763a9c96ceda7bb485517f51  # v1.0.1
+
   zizmor:
     runs-on: ubuntu-latest
     timeout-minutes: 10
