@@ -61,6 +61,7 @@ resource "github_repository_ruleset" "default" {
           "coverage",
           "docker-image",
           "mago",
+          "no-long-comments",
           "phan (REL1_47)",
           "phan (master)",
           "phpcs",
