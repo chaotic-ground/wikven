@@ -145,25 +145,25 @@ config:
     # repository fetches the code that revision was tested against. updatecli moves the pin.
     MobileFrontend:
       repository: https://github.com/wikimedia/mediawiki-extensions-MobileFrontend.git
-      commit: 1f70747956c39fcc760ba09bd63411cb2898f4ad
+      commit: 79c87554b2c501e981766b18cb5be2a3c319d959
     # Chart draws the chart on Special:MyLanguage/Charts, and JsonConfig is what holds the two
     # Data: pages it reads. Neither tags this branch, so both are pinned to a commit on it for the
     # reason MobileFrontend is. updatecli moves the pins.
     Chart:
       repository: https://github.com/wikimedia/mediawiki-extensions-Chart.git
-      commit: 05dee59a41a692e111a2cb8c9fb4b83f5907a050
+      commit: 9e5475ad96b7d096cb00d36e6970287e205053a6
     JsonConfig:
       repository: https://github.com/wikimedia/mediawiki-extensions-JsonConfig.git
-      commit: 9336bfe4b3c531141571a9964d7b36cc0402b156
+      commit: 276755ceca928610bffbc12505e5c72ae7bb2984
     # Draws the hieroglyphs on Special:MyLanguage/Hieroglyphs. Its newest tag is two releases
     # behind this branch, so it is pinned to a commit on the branch, as the others here are.
     wikihiero:
       repository: https://github.com/wikimedia/mediawiki-extensions-wikihiero.git
-      commit: 307c2574d4a9ddbe7362b45e2db6feca8a24929a
+      commit: fc398501b90ad290d92d1471bafe84cdc220951b
     # Draws the music on Special:MyLanguage/Scores. No release tag for this branch either.
     Score:
       repository: https://github.com/wikimedia/mediawiki-extensions-Score.git
-      commit: 7dfee00ece286f39617282540302c080a45d34a6
+      commit: f04ee6a2b5ad9e4a00544ab974e13dbd7ffe2eac
     # WikiSEO writes the head tags a static export cannot get any other way: the site
     # verification token above, and later the canonical and hreflang links. Not bundled in the
     # image, so it is fetched here.
