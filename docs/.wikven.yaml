@@ -154,7 +154,7 @@ config:
       commit: 05dee59a41a692e111a2cb8c9fb4b83f5907a050
     JsonConfig:
       repository: https://github.com/wikimedia/mediawiki-extensions-JsonConfig.git
-      commit: 9336bfe4b3c531141571a9964d7b36cc0402b156
+      commit: 276755ceca928610bffbc12505e5c72ae7bb2984
     # Draws the hieroglyphs on Special:MyLanguage/Hieroglyphs. Its newest tag is two releases
     # behind this branch, so it is pinned to a commit on the branch, as the others here are.
     wikihiero:
