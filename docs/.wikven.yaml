@@ -159,7 +159,7 @@ config:
     # behind this branch, so it is pinned to a commit on the branch, as the others here are.
     wikihiero:
       repository: https://github.com/wikimedia/mediawiki-extensions-wikihiero.git
-      commit: 307c2574d4a9ddbe7362b45e2db6feca8a24929a
+      commit: fc398501b90ad290d92d1471bafe84cdc220951b
     # Draws the music on Special:MyLanguage/Scores. No release tag for this branch either.
     Score:
       repository: https://github.com/wikimedia/mediawiki-extensions-Score.git
