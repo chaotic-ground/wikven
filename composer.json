@@ -27,7 +27,7 @@
 		}
 	],
 	"extra": {
-		"mago-version": "1.66.3"
+		"mago-version": "1.68.0"
 	},
 	"config": {
 		"allow-plugins": {
