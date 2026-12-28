@@ -163,7 +163,7 @@ config:
     # Draws the music on Special:MyLanguage/Scores. No release tag for this branch either.
     Score:
       repository: https://github.com/wikimedia/mediawiki-extensions-Score.git
-      commit: f04ee6a2b5ad9e4a00544ab974e13dbd7ffe2eac
+      commit: 49d7251a9c3894c273268a96b58b68c2735a829b
     # WikiSEO writes the head tags a static export cannot get any other way: the site
     # verification token above, and later the canonical and hreflang links. Not bundled in the
     # image, so it is fetched here.
