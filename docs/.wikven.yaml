@@ -145,25 +145,25 @@ config:
     # repository fetches the code that revision was tested against. updatecli moves the pin.
     MobileFrontend:
       repository: https://github.com/wikimedia/mediawiki-extensions-MobileFrontend.git
-      commit: 79c87554b2c501e981766b18cb5be2a3c319d959
+      commit: ae6e5dcf3e1d9795a038ac4979fd248537eed060
     # Chart draws the chart on Special:MyLanguage/Charts, and JsonConfig is what holds the two
     # Data: pages it reads. Neither tags this branch, so both are pinned to a commit on it for the
     # reason MobileFrontend is. updatecli moves the pins.
     Chart:
       repository: https://github.com/wikimedia/mediawiki-extensions-Chart.git
-      commit: 9e5475ad96b7d096cb00d36e6970287e205053a6
+      commit: 850492287f1372f5f5fb510495420d7f19117da3
     JsonConfig:
       repository: https://github.com/wikimedia/mediawiki-extensions-JsonConfig.git
-      commit: 276755ceca928610bffbc12505e5c72ae7bb2984
+      commit: b75e250423fefdf6b9a8201b0243368611b36d4a
     # Draws the hieroglyphs on Special:MyLanguage/Hieroglyphs. Its newest tag is two releases
     # behind this branch, so it is pinned to a commit on the branch, as the others here are.
     wikihiero:
       repository: https://github.com/wikimedia/mediawiki-extensions-wikihiero.git
-      commit: fc398501b90ad290d92d1471bafe84cdc220951b
+      commit: 6ee9a7148a786d117aeebf2e293dd8d7f689d588
     # Draws the music on Special:MyLanguage/Scores. No release tag for this branch either.
     Score:
       repository: https://github.com/wikimedia/mediawiki-extensions-Score.git
-      commit: f04ee6a2b5ad9e4a00544ab974e13dbd7ffe2eac
+      commit: 49d7251a9c3894c273268a96b58b68c2735a829b
     # WikiSEO writes the head tags a static export cannot get any other way: the site
     # verification token above, and later the canonical and hreflang links. Not bundled in the
     # image, so it is fetched here.
@@ -173,4 +173,4 @@ config:
     # reads 2.7.0 and >= 1.42. The tag is mis-stamped, so its name promises code it does not hold.
     WikiSEO:
       repository: https://github.com/wikimedia/mediawiki-extensions-WikiSEO.git
-      commit: 25302acbefe846debf762409dc175bfb8a0689af
+      commit: c90a3a95b61ea3b1e24d765e774cc96fd1dddad0
