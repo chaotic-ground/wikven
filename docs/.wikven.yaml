@@ -173,4 +173,4 @@ config:
     # reads 2.7.0 and >= 1.42. The tag is mis-stamped, so its name promises code it does not hold.
     WikiSEO:
       repository: https://github.com/wikimedia/mediawiki-extensions-WikiSEO.git
-      commit: 25302acbefe846debf762409dc175bfb8a0689af
+      commit: c90a3a95b61ea3b1e24d765e774cc96fd1dddad0
