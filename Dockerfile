@@ -63,7 +63,7 @@ RUN case "$TARGETARCH" in \
 ENV COMPOSER_ALLOW_SUPERUSER=1
 # Commits, not the branch tip: REL1_47 takes translatewiki updates weekly, so a branch pin would
 # build a different Translate from the same wikven commit a week later. updatecli moves them.
-ARG TRANSLATE_VERSION=c3cae32b5f9aaaa6d26468b6655c0982e71e1c4e
+ARG TRANSLATE_VERSION=c7422afa19e1bbb8c41b9cb9662a63baa4f70d6e
 ARG ULS_VERSION=1c1bb31f5e7688d24cacbec24b9974d2bc22df66
 # Translate asks for both by range, so an unpinned install takes whatever Packagist serves that day.
 # Exact versions, as temporary constraints rather than written into Translate's manifest.
