@@ -1,6 +1,6 @@
 # Digest-pinned and version-tagged, so dependabot's bumps read as versions. The pin fixes the base
 # images alone: apk below resolves against the current Alpine index, so the image is not reproducible.
-FROM composer:2.11.3@sha256:7300b1d7254fa3d1db0d6b30f006f7898fc768f28db6720607cb66e59566032f AS composer
+FROM composer:2.11.4@sha256:e9b7acaf51666397cca0df2e570b7e1bf01a3bb8154737244025b6e215baaa0e AS composer
 
 # The alpine variant: nothing here serves over HTTP, so the default variant's Apache never starts.
 # Same extensions, 873MB against 1.5GB. A bump onto a new release branch has to take the bundled
